@@ -1,0 +1,86 @@
+[info] benchmarking llada2.1-mini (inclusionAI/LLaDA2.1-mini)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] inclusionAI/LLaDA2.1-mini (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:00<00:00,  8.22it/s]Loading checkpoint shards:  25%|██▌       | 2/8 [00:00<00:00,  8.49it/s]Loading checkpoint shards:  38%|███▊      | 3/8 [00:00<00:00,  8.03it/s]Loading checkpoint shards:  50%|█████     | 4/8 [00:00<00:00,  8.00it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:00<00:00,  8.20it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:00<00:00,  8.30it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:00<00:00,  8.14it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:00<00:00,  8.34it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:00<00:00,  8.24it/s]
+[warn] pynvml unavailable, GPU util will not be sampled: No module named 'pynvml'
+[run] model=llada2.1-mini bs=1 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 251668.35 ms
+[iter 2/10] 251560.33 ms
+[iter 3/10] 251682.20 ms
+[iter 4/10] 252099.04 ms
+[iter 5/10] 251514.17 ms
+[iter 6/10] 250944.97 ms
+[iter 7/10] 250962.81 ms
+[iter 8/10] 250486.54 ms
+[iter 9/10] 250368.09 ms
+[iter 10/10] 250325.65 ms
+[run] model=llada2.1-mini bs=2 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 499483.52 ms
+[iter 2/10] 499272.81 ms
+[iter 3/10] 498993.89 ms
+[iter 4/10] 498781.97 ms
+[iter 5/10] 497579.09 ms
+[iter 6/10] 498691.85 ms
+[iter 7/10] 498637.80 ms
+[iter 8/10] 500921.16 ms
+[iter 9/10] 500879.58 ms
+[iter 10/10] 501083.35 ms
+[run] model=llada2.1-mini bs=4 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 1021426.86 ms
+[iter 2/10] 1021001.23 ms
+[iter 3/10] 1022093.89 ms
+[iter 4/10] 1021570.60 ms
+[iter 5/10] 1020893.54 ms
+[iter 6/10] 1021887.03 ms
+[iter 7/10] 1021214.96 ms
+[iter 8/10] 1021133.72 ms
+[iter 9/10] 1022113.71 ms
+[iter 10/10] 1021058.93 ms
+[run] model=llada2.1-mini bs=8 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 2049082.50 ms
+[iter 2/10] 2048252.01 ms
+[iter 3/10] 2051358.28 ms
+[iter 4/10] 2048695.62 ms
+[iter 5/10] 2049640.50 ms
+[iter 6/10] 2052406.95 ms
+[iter 7/10] 2050333.07 ms
+[iter 8/10] 2048752.62 ms
+[iter 9/10] 2041035.82 ms
+[iter 10/10] 2053329.15 ms
+[run] model=llada2.1-mini bs=16 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 4071951.97 ms
+[iter 2/10] 4079938.58 ms
+[iter 3/10] 4075882.37 ms
+[iter 4/10] 4085218.54 ms
+[iter 5/10] 4077936.08 ms
+[iter 6/10] 4070244.34 ms
+[iter 7/10] 4085110.18 ms
+[iter 8/10] 4077004.55 ms
+[iter 9/10] 4084158.94 ms
+[iter 10/10] 4079051.41 ms
+[run] model=llada2.1-mini bs=32 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 8098169.36 ms
+[iter 2/10] 8124756.97 ms
+[iter 3/10] 8140090.42 ms
+[iter 4/10] 8155320.71 ms
+[iter 5/10] 8129239.68 ms
+slurmstepd: error: *** JOB 6185594 ON serval08 CANCELLED AT 2026-05-08T22:22:15 DUE TO TIME LIMIT ***

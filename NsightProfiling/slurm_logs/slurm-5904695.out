@@ -1,0 +1,73 @@
+[error] --target-block 15 is out of range; with output-len=32 and block-length=32 there are only 1 blocks (0..0).
+==ERROR== The application returned an error code (1).
+[error] --target-block 15 is out of range; with output-len=96 and block-length=32 there are only 3 blocks (0..2).
+==ERROR== The application returned an error code (1).
+[error] --target-block 15 is out of range; with output-len=224 and block-length=32 there are only 7 blocks (0..6).
+==ERROR== The application returned an error code (1).
+[error] --target-block 15 is out of range; with output-len=480 and block-length=32 there are only 15 blocks (0..14).
+==ERROR== The application returned an error code (1).
+==PROF== Connected to process 1341733 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 32
+  output_len     : 992
+  block_length   : 32
+  num_blocks     : 31
+  profile_mode   : single-step
+  target_block   : 15  (seq_len seen by model = 544)
+  captured step  : first diffusion step of target block
+
+  NOTE: In block-diffusion, each block processes a different
+  sequence length:
+    block   0  seq_len = 64
+    block   1  seq_len = 96
+    block   2  seq_len = 128
+    block   3  seq_len = 160
+    block   4  seq_len = 192
+    block   5  seq_len = 224
+    block   6  seq_len = 256
+    block   7  seq_len = 288
+    block   8  seq_len = 320
+    block   9  seq_len = 352
+    block  10  seq_len = 384
+    block  11  seq_len = 416
+    block  12  seq_len = 448
+    block  13  seq_len = 480
+    block  14  seq_len = 512
+    block  15  seq_len = 544  <-- THIS BLOCK
+    block  16  seq_len = 576
+    block  17  seq_len = 608
+    block  18  seq_len = 640
+    block  19  seq_len = 672
+    block  20  seq_len = 704
+    block  21  seq_len = 736
+    block  22  seq_len = 768
+    block  23  seq_len = 800
+    block  24  seq_len = 832
+    block  25  seq_len = 864
+    block  26  seq_len = 896
+    block  27  seq_len = 928
+    block  28  seq_len = 960
+    block  29  seq_len = 992
+    block  30  seq_len = 1024
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:53<06:14, 53.44s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [01:30<04:23, 43.86s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [02:06<03:22, 40.44s/it]Loading checkpoint shards:  50%|█████     | 4/8 [02:43<02:34, 38.71s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [03:17<01:51, 37.22s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [03:54<01:13, 37.00s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [04:30<00:36, 36.74s/it]Loading checkpoint shards: 100%|██████████| 8/8 [05:05<00:00, 36.38s/it]Loading checkpoint shards: 100%|██████████| 8/8 [05:05<00:00, 38.25s/it]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=15, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 15, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 15, first step)
+[profiler] cudaProfilerStart — block 15, first diffusion step  (seq_len = 544)
+slurmstepd: error: *** JOB 5904695 ON serval03 CANCELLED AT 2026-04-25T12:16:29 ***
+==PROF== Trying to shutdown target application

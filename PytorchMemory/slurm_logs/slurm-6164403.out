@@ -1,0 +1,109 @@
+abe6fq
+ahk2dn
+as8hu
+atk9sb
+bgc9yp
+bmz5ds
+byd5ur
+czm5kz
+dda7pk
+dke5td
+duh6ae
+dxj2ut
+ewe4gy
+ewe4gy_huggingface
+ewe4gy_torch_home
+ewe4gy_vllm_cache
+fjy3ws
+fkm5yp
+fvc9ch
+fyy2ws
+fzv6en
+hfhub_cache
+hhu4zu
+hkm4ef
+hqr4gx
+jht9sy
+jrg4wx
+jrp5td
+jrs6qe
+keg9ve
+lgm4xn
+local_cache
+mpc5ya
+mww5pz
+mww5pz_apptainer
+mww5pz_maniskill
+mzw2cu
+ncd9cf
+nfk4ky
+ngx6sg
+njs4nu
+nkp2mr
+nkw3mr
+pyt9dp
+qgg5se
+qux3ac
+qxc4fh
+rge3gq
+rhm4nj
+rry4fg
+rsq3ta
+sgr4vf
+ss7mu
+szq2sj
+torch_compile_debug
+trv3px
+tsx4zn
+wds8wd
+wff7ad
+wff7ad_math_300perlevel
+wff7ad_math_40perlevel
+wjq8vw
+xna8aw
+xtc9nt
+xtu4kp
+yc4dx
+yer2gt
+yg9bq
+zgr3et
+zqe3cg
+zur3hn
+[info] model=llada hf_id=GSAI-ML/LLaDA-8B-Base dtype=bf16 device=cuda batch_size=1
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:00<00:00,  9.71it/s]Loading checkpoint shards:  50%|█████     | 3/6 [00:00<00:00,  7.72it/s]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:00<00:00,  6.57it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00,  8.51it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00,  8.10it/s]
+[info] weights allocated: 14.930 GB (snapshot of cur_alloc post-load minus pre-load)
+[info] warming up...
+[info] warmup done.
+[info] starting sequence-length sweep over 8 (in, out) pairs
+[sweep] in=32 out=32 peak=15.163 GB weights=14.930 kv=0.035 act=0.197
+[sweep] in=64 out=64 peak=15.359 GB weights=14.930 kv=0.035 act=0.393
+[sweep] in=128 out=128 peak=15.752 GB weights=14.930 kv=0.035 act=0.787
+[sweep] in=256 out=256 peak=16.534 GB weights=14.930 kv=0.035 act=1.568
+[sweep] in=512 out=512 peak=18.102 GB weights=14.930 kv=0.035 act=3.137
+[sweep] in=1024 out=1024 peak=21.237 GB weights=14.930 kv=0.035 act=6.272
+[sweep] in=2048 out=2048 peak=27.508 GB weights=14.930 kv=0.035 act=12.543
+[sweep] in=4096 out=4096 peak=40.056 GB weights=14.930 kv=0.039 act=25.086
+[info] wrote profile_out/llada_seq_sweep.csv
+[info] running per-step trace at in=1024 out=1024
+[info] wrote profile_out/llada_step_trace.csv (1024 step records, reported total_steps=1024)
+[info] done.
+[info] model=llada2 hf_id=inclusionAI/LLaDA2.1-mini dtype=bf16 device=cuda batch_size=1
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [02:04<14:32, 124.66s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [04:40<14:17, 142.91s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [06:28<10:34, 126.88s/it]Loading checkpoint shards:  50%|█████     | 4/8 [07:18<06:27, 96.78s/it] Loading checkpoint shards:  62%|██████▎   | 5/8 [08:47<04:41, 93.92s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [10:12<03:01, 90.74s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [11:50<01:33, 93.18s/it]Loading checkpoint shards: 100%|██████████| 8/8 [12:47<00:00, 81.77s/it]Loading checkpoint shards: 100%|██████████| 8/8 [12:47<00:00, 95.97s/it]
+[info] weights allocated: 30.279 GB (snapshot of cur_alloc post-load minus pre-load)
+[info] warming up...
+[info] warmup done.
+[info] starting sequence-length sweep over 8 (in, out) pairs
+[sweep] in=32 out=32 peak=30.405 GB weights=30.279 kv=0.037 act=0.089
+[sweep] in=64 out=64 peak=30.498 GB weights=30.279 kv=0.093 act=0.126
+[sweep] in=128 out=128 peak=30.687 GB weights=30.279 kv=0.207 act=0.201
+[sweep] in=256 out=256 peak=31.064 GB weights=30.279 kv=0.433 act=0.352
+[sweep] in=512 out=512 peak=31.815 GB weights=30.279 kv=0.881 act=0.655
+[sweep] in=1024 out=1024 peak=33.323 GB weights=30.279 kv=1.779 act=1.266
+[sweep] in=2048 out=2048 peak=36.353 GB weights=30.279 kv=3.578 act=2.496
+[sweep] in=4096 out=4096 peak=42.459 GB weights=30.279 kv=7.176 act=5.004
+[info] wrote profile_out/llada2_seq_sweep.csv
+[info] running per-step trace at in=1024 out=1024
+[info] wrote profile_out/llada2_step_trace.csv (1056 step records, reported total_steps=1024)
+[info] done.

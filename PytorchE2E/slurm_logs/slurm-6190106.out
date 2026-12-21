@@ -1,0 +1,60 @@
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+usage: benchmark.py [-h] --model {dream-7b,llada-8b,llada2.1-mini,llama3-8b}
+                    --sweep {batch,seqlen} [--batch-sizes BATCH_SIZES]
+                    [--in-len IN_LEN] [--out-len OUT_LEN]
+                    [--io-pairs IO_PAIRS] [--batch-size BATCH_SIZE]
+                    [--warmup WARMUP] [--iters ITERS]
+                    [--block-size BLOCK_SIZE] [--steps STEPS]
+                    [--temperature TEMPERATURE] [--dtype {bf16,fp16,fp32}]
+                    [--device-index DEVICE_INDEX] [--out-dir OUT_DIR]
+                    [--out-csv OUT_CSV]
+benchmark.py: error: unrecognized arguments: 4, 16
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+usage: benchmark.py [-h] --model {dream-7b,llada-8b,llada2.1-mini,llama3-8b}
+                    --sweep {batch,seqlen} [--batch-sizes BATCH_SIZES]
+                    [--in-len IN_LEN] [--out-len OUT_LEN]
+                    [--io-pairs IO_PAIRS] [--batch-size BATCH_SIZE]
+                    [--warmup WARMUP] [--iters ITERS]
+                    [--block-size BLOCK_SIZE] [--steps STEPS]
+                    [--temperature TEMPERATURE] [--dtype {bf16,fp16,fp32}]
+                    [--device-index DEVICE_INDEX] [--out-dir OUT_DIR]
+                    [--out-csv OUT_CSV]
+benchmark.py: error: unrecognized arguments: 4, 16
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+usage: benchmark.py [-h] --model {dream-7b,llada-8b,llada2.1-mini,llama3-8b}
+                    --sweep {batch,seqlen} [--batch-sizes BATCH_SIZES]
+                    [--in-len IN_LEN] [--out-len OUT_LEN]
+                    [--io-pairs IO_PAIRS] [--batch-size BATCH_SIZE]
+                    [--warmup WARMUP] [--iters ITERS]
+                    [--block-size BLOCK_SIZE] [--steps STEPS]
+                    [--temperature TEMPERATURE] [--dtype {bf16,fp16,fp32}]
+                    [--device-index DEVICE_INDEX] [--out-dir OUT_DIR]
+                    [--out-csv OUT_CSV]
+benchmark.py: error: unrecognized arguments: 4, 16
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+usage: benchmark.py [-h] --model {dream-7b,llada-8b,llada2.1-mini,llama3-8b}
+                    --sweep {batch,seqlen} [--batch-sizes BATCH_SIZES]
+                    [--in-len IN_LEN] [--out-len OUT_LEN]
+                    [--io-pairs IO_PAIRS] [--batch-size BATCH_SIZE]
+                    [--warmup WARMUP] [--iters ITERS]
+                    [--block-size BLOCK_SIZE] [--steps STEPS]
+                    [--temperature TEMPERATURE] [--dtype {bf16,fp16,fp32}]
+                    [--device-index DEVICE_INDEX] [--out-dir OUT_DIR]
+                    [--out-csv OUT_CSV]
+benchmark.py: error: unrecognized arguments: 4, 16
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+usage: benchmark.py [-h] --model {dream-7b,llada-8b,llada2.1-mini,llama3-8b}
+                    --sweep {batch,seqlen} [--batch-sizes BATCH_SIZES]
+                    [--in-len IN_LEN] [--out-len OUT_LEN]
+                    [--io-pairs IO_PAIRS] [--batch-size BATCH_SIZE]
+                    [--warmup WARMUP] [--iters ITERS]
+                    [--block-size BLOCK_SIZE] [--steps STEPS]
+                    [--temperature TEMPERATURE] [--dtype {bf16,fp16,fp32}]
+                    [--device-index DEVICE_INDEX] [--out-dir OUT_DIR]
+                    [--out-csv OUT_CSV]
+benchmark.py: error: unrecognized arguments: 4, 16

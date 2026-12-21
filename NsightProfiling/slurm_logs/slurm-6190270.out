@@ -1,0 +1,407 @@
+[profile] llada21-mini b=1 in=32 out=0 block=32
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+==PROF== Connected to process 3879486 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 32
+  output_len     : 0
+  block_length   : 32
+  num_blocks     : 0
+  profile_mode   : single-step
+  target_block   : -1  (kv_cache_len = 0, query_len M = 32)
+  captured step  : single forward pass of target block (KV-cache mode)
+
+  NOTE: KV-cache is used — M = block_length for every block.
+  KV-cache length grows with block index:
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:09,  1.39s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.10s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:05,  1.01s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:04<00:03,  1.04it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.08it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.10it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.10it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.05it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=-1, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block -1, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block -1, first step)
+[profiler] cudaProfilerStart — block -1, kv_cache_len = 0, query_len (M) = 32
+[profiler] cudaProfilerStop — captured 1 forward pass.
+[timing] Average latency: 6525999.32 ms  (single-step (block -1, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 3879486
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in32_out0_block32_single_step_roofline_memory.ncu-rep
+[profile] llada21-mini b=1 in=32 out=32 block=32
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+==PROF== Connected to process 4036799 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 32
+  output_len     : 32
+  block_length   : 32
+  num_blocks     : 1
+  profile_mode   : single-step
+  target_block   : 0  (kv_cache_len = 32, query_len M = 32)
+  captured step  : single forward pass of target block (KV-cache mode)
+
+  NOTE: KV-cache is used — M = block_length for every block.
+  KV-cache length grows with block index:
+    block   0  kv_cache_len =    32, M = 32  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:09,  1.41s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.11s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:05,  1.02s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:04<00:03,  1.04it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.08it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.10it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.09it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.04it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=0, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 0, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 0, first step)
+[profiler] cudaProfilerStart — block 0, kv_cache_len = 32, query_len (M) = 32
+[profiler] cudaProfilerStop — captured 1 forward pass.
+[timing] Average latency: 6471942.50 ms  (single-step (block 0, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 4036799
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory.ncu-rep
+[profile] llada21-mini b=1 in=32 out=96 block=32
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+==PROF== Connected to process 4193943 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 32
+  output_len     : 96
+  block_length   : 32
+  num_blocks     : 3
+  profile_mode   : single-step
+  target_block   : 2  (kv_cache_len = 96, query_len M = 32)
+  captured step  : single forward pass of target block (KV-cache mode)
+
+  NOTE: KV-cache is used — M = block_length for every block.
+  KV-cache length grows with block index:
+    block   0  kv_cache_len =    32, M = 32
+    block   1  kv_cache_len =    64, M = 32
+    block   2  kv_cache_len =    96, M = 32  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:10,  1.47s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.14s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:05,  1.03s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:04<00:03,  1.03it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:05<00:02,  1.07it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.09it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.04it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=2, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 2, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 2, first step)
+[profiler] cudaProfilerStart — block 2, kv_cache_len = 96, query_len (M) = 32
+[profiler] cudaProfilerStop — captured 1 forward pass.
+[timing] Average latency: 6521362.33 ms  (single-step (block 2, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 4193943
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory.ncu-rep
+[profile] llada21-mini b=1 in=32 out=224 block=32
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+==PROF== Connected to process 155199 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 32
+  output_len     : 224
+  block_length   : 32
+  num_blocks     : 7
+  profile_mode   : single-step
+  target_block   : 6  (kv_cache_len = 224, query_len M = 32)
+  captured step  : single forward pass of target block (KV-cache mode)
+
+  NOTE: KV-cache is used — M = block_length for every block.
+  KV-cache length grows with block index:
+    block   0  kv_cache_len =    32, M = 32
+    block   1  kv_cache_len =    64, M = 32
+    block   2  kv_cache_len =    96, M = 32
+    block   3  kv_cache_len =   128, M = 32
+    block   4  kv_cache_len =   160, M = 32
+    block   5  kv_cache_len =   192, M = 32
+    block   6  kv_cache_len =   224, M = 32  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:10,  1.43s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.12s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:05,  1.02s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:04<00:03,  1.04it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.08it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.10it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.10it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.05it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=6, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 6, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 6, first step)
+[profiler] cudaProfilerStart — block 6, kv_cache_len = 224, query_len (M) = 32
+[profiler] cudaProfilerStop — captured 1 forward pass.
+[timing] Average latency: 6559715.83 ms  (single-step (block 6, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 155199
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory.ncu-rep
+[profile] llada21-mini b=1 in=32 out=480 block=32
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+==PROF== Connected to process 310270 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 32
+  output_len     : 480
+  block_length   : 32
+  num_blocks     : 15
+  profile_mode   : single-step
+  target_block   : 14  (kv_cache_len = 480, query_len M = 32)
+  captured step  : single forward pass of target block (KV-cache mode)
+
+  NOTE: KV-cache is used — M = block_length for every block.
+  KV-cache length grows with block index:
+    block   0  kv_cache_len =    32, M = 32
+    block   1  kv_cache_len =    64, M = 32
+    block   2  kv_cache_len =    96, M = 32
+    block   3  kv_cache_len =   128, M = 32
+    block   4  kv_cache_len =   160, M = 32
+    block   5  kv_cache_len =   192, M = 32
+    block   6  kv_cache_len =   224, M = 32
+    block   7  kv_cache_len =   256, M = 32
+    block   8  kv_cache_len =   288, M = 32
+    block   9  kv_cache_len =   320, M = 32
+    block  10  kv_cache_len =   352, M = 32
+    block  11  kv_cache_len =   384, M = 32
+    block  12  kv_cache_len =   416, M = 32
+    block  13  kv_cache_len =   448, M = 32
+    block  14  kv_cache_len =   480, M = 32  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:10,  1.56s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:07,  1.17s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:05,  1.05s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:04<00:03,  1.02it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:05<00:02,  1.06it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.09it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.04it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=14, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 14, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 14, first step)
+[profiler] cudaProfilerStart — block 14, kv_cache_len = 480, query_len (M) = 32
+[profiler] cudaProfilerStop — captured 1 forward pass.
+[timing] Average latency: 5895172.97 ms  (single-step (block 14, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 310270
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory.ncu-rep
+[profile] llada21-mini b=1 in=32 out=992 block=32
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+==PROF== Connected to process 437108 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 32
+  output_len     : 992
+  block_length   : 32
+  num_blocks     : 31
+  profile_mode   : single-step
+  target_block   : 30  (kv_cache_len = 992, query_len M = 32)
+  captured step  : single forward pass of target block (KV-cache mode)
+
+  NOTE: KV-cache is used — M = block_length for every block.
+  KV-cache length grows with block index:
+    block   0  kv_cache_len =    32, M = 32
+    block   1  kv_cache_len =    64, M = 32
+    block   2  kv_cache_len =    96, M = 32
+    block   3  kv_cache_len =   128, M = 32
+    block   4  kv_cache_len =   160, M = 32
+    block   5  kv_cache_len =   192, M = 32
+    block   6  kv_cache_len =   224, M = 32
+    block   7  kv_cache_len =   256, M = 32
+    block   8  kv_cache_len =   288, M = 32
+    block   9  kv_cache_len =   320, M = 32
+    block  10  kv_cache_len =   352, M = 32
+    block  11  kv_cache_len =   384, M = 32
+    block  12  kv_cache_len =   416, M = 32
+    block  13  kv_cache_len =   448, M = 32
+    block  14  kv_cache_len =   480, M = 32
+    block  15  kv_cache_len =   512, M = 32
+    block  16  kv_cache_len =   544, M = 32
+    block  17  kv_cache_len =   576, M = 32
+    block  18  kv_cache_len =   608, M = 32
+    block  19  kv_cache_len =   640, M = 32
+    block  20  kv_cache_len =   672, M = 32
+    block  21  kv_cache_len =   704, M = 32
+    block  22  kv_cache_len =   736, M = 32
+    block  23  kv_cache_len =   768, M = 32
+    block  24  kv_cache_len =   800, M = 32
+    block  25  kv_cache_len =   832, M = 32
+    block  26  kv_cache_len =   864, M = 32
+    block  27  kv_cache_len =   896, M = 32
+    block  28  kv_cache_len =   928, M = 32
+    block  29  kv_cache_len =   960, M = 32
+    block  30  kv_cache_len =   992, M = 32  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:09,  1.35s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.08s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:04,  1.01it/s]Loading checkpoint shards:  50%|█████     | 4/8 [00:03<00:03,  1.06it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.10it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.12it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.14it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.14it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.08it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=30, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 30, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 30, first step)
+[profiler] cudaProfilerStart — block 30, kv_cache_len = 992, query_len (M) = 32
+[profiler] cudaProfilerStop — captured 1 forward pass.
+[timing] Average latency: 4600237.41 ms  (single-step (block 30, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 437108
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory.ncu-rep
+[profile] llada21-mini b=1 in=32 out=2016 block=32
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+==PROF== Connected to process 514483 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 32
+  output_len     : 2016
+  block_length   : 32
+  num_blocks     : 63
+  profile_mode   : single-step
+  target_block   : 62  (kv_cache_len = 2016, query_len M = 32)
+  captured step  : single forward pass of target block (KV-cache mode)
+
+  NOTE: KV-cache is used — M = block_length for every block.
+  KV-cache length grows with block index:
+    block   0  kv_cache_len =    32, M = 32
+    block   1  kv_cache_len =    64, M = 32
+    block   2  kv_cache_len =    96, M = 32
+    block   3  kv_cache_len =   128, M = 32
+    block   4  kv_cache_len =   160, M = 32
+    block   5  kv_cache_len =   192, M = 32
+    block   6  kv_cache_len =   224, M = 32
+    block   7  kv_cache_len =   256, M = 32
+    block   8  kv_cache_len =   288, M = 32
+    block   9  kv_cache_len =   320, M = 32
+    block  10  kv_cache_len =   352, M = 32
+    block  11  kv_cache_len =   384, M = 32
+    block  12  kv_cache_len =   416, M = 32
+    block  13  kv_cache_len =   448, M = 32
+    block  14  kv_cache_len =   480, M = 32
+    block  15  kv_cache_len =   512, M = 32
+    block  16  kv_cache_len =   544, M = 32
+    block  17  kv_cache_len =   576, M = 32
+    block  18  kv_cache_len =   608, M = 32
+    block  19  kv_cache_len =   640, M = 32
+    block  20  kv_cache_len =   672, M = 32
+    block  21  kv_cache_len =   704, M = 32
+    block  22  kv_cache_len =   736, M = 32
+    block  23  kv_cache_len =   768, M = 32
+    block  24  kv_cache_len =   800, M = 32
+    block  25  kv_cache_len =   832, M = 32
+    block  26  kv_cache_len =   864, M = 32
+    block  27  kv_cache_len =   896, M = 32
+    block  28  kv_cache_len =   928, M = 32
+    block  29  kv_cache_len =   960, M = 32
+    block  30  kv_cache_len =   992, M = 32
+    block  31  kv_cache_len =  1024, M = 32
+    block  32  kv_cache_len =  1056, M = 32
+    block  33  kv_cache_len =  1088, M = 32
+    block  34  kv_cache_len =  1120, M = 32
+    block  35  kv_cache_len =  1152, M = 32
+    block  36  kv_cache_len =  1184, M = 32
+    block  37  kv_cache_len =  1216, M = 32
+    block  38  kv_cache_len =  1248, M = 32
+    block  39  kv_cache_len =  1280, M = 32
+    block  40  kv_cache_len =  1312, M = 32
+    block  41  kv_cache_len =  1344, M = 32
+    block  42  kv_cache_len =  1376, M = 32
+    block  43  kv_cache_len =  1408, M = 32
+    block  44  kv_cache_len =  1440, M = 32
+    block  45  kv_cache_len =  1472, M = 32
+    block  46  kv_cache_len =  1504, M = 32
+    block  47  kv_cache_len =  1536, M = 32
+    block  48  kv_cache_len =  1568, M = 32
+    block  49  kv_cache_len =  1600, M = 32
+    block  50  kv_cache_len =  1632, M = 32
+    block  51  kv_cache_len =  1664, M = 32
+    block  52  kv_cache_len =  1696, M = 32
+    block  53  kv_cache_len =  1728, M = 32
+    block  54  kv_cache_len =  1760, M = 32
+    block  55  kv_cache_len =  1792, M = 32
+    block  56  kv_cache_len =  1824, M = 32
+    block  57  kv_cache_len =  1856, M = 32
+    block  58  kv_cache_len =  1888, M = 32
+    block  59  kv_cache_len =  1920, M = 32
+    block  60  kv_cache_len =  1952, M = 32
+    block  61  kv_cache_len =  1984, M = 32
+    block  62  kv_cache_len =  2016, M = 32  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:09,  1.36s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.09s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:04,  1.00it/s]Loading checkpoint shards:  50%|█████     | 4/8 [00:04<00:03,  1.06it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.09it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.11it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.13it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.14it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.07it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=62, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 62, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 62, first step)
+[profiler] cudaProfilerStart — block 62, kv_cache_len = 2016, query_len (M) = 32
+[profiler] cudaProfilerStop — captured 1 forward pass.
+[timing] Average latency: 4731893.38 ms  (single-step (block 62, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 514483
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory.ncu-rep

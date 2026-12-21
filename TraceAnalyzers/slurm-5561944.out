@@ -1,0 +1,115 @@
+Found 3 trace file(s) in: /bigtemp/fjy3ws/diffusion_models/Mistral-7B-v0.1/traces
+Output directory: /bigtemp/fjy3ws/diffusion_models/Mistral-7B-v0.1/nnlayerbreakdown
+
+
+Processing: mistral_7b_v0.1_bs1_in1024_out1024.json
+Loading trace: /bigtemp/fjy3ws/diffusion_models/Mistral-7B-v0.1/traces/mistral_7b_v0.1_bs1_in1024_out1024.json
+Total events: 26593098
+  python_functions : 8912602
+  cpu_ops          : 6434884
+  kernel launches  : 1784647 (cuda_runtime + cuda_driver)
+  gpu kernels      : 1785671
+  External ids with GPU kernels: 1587206
+  Inferred main tid: 2116718
+  Prefill window: 4714280564874 – 4714280631174 (66.30 ms)
+  Decode iterations: 1023
+  MistralDecoderLayer invocations: 32768
+
+Analysis written to: /bigtemp/fjy3ws/diffusion_models/Mistral-7B-v0.1/nnlayerbreakdown/mistral_7b_v0.1_bs1_in1024_out1024_nnlayer.json
+
+=== PREFILL ===
+  MistralRMSNorm        invocations=  64  cpu=  11.86 ms  gpu=   4.60 ms  unique_kernel_types=8
+  Attention_QKV         invocations=  96  cpu=   6.02 ms  gpu=   3.06 ms  unique_kernel_types=2
+  Attention_Core        invocations=  32  cpu=  31.24 ms  gpu=   6.41 ms  unique_kernel_types=12
+  Attention_OProj       invocations=  32  cpu=   2.59 ms  gpu=   1.74 ms  unique_kernel_types=1
+  Residual              invocations=  64  cpu=   1.05 ms  gpu=   0.47 ms  unique_kernel_types=1
+  MLP_Gate              invocations=  32  cpu=   2.67 ms  gpu=   7.27 ms  unique_kernel_types=1
+  SiLUActivation        invocations=  32  cpu=   0.93 ms  gpu=   0.75 ms  unique_kernel_types=1
+  MLP_UpDown            invocations=  64  cpu=   4.20 ms  gpu=  14.98 ms  unique_kernel_types=2
+
+=== DECODE ===
+  MistralRMSNorm        invocations=65472  cpu=10798.26 ms  gpu=1097.97 ms  unique_kernel_types=8
+  Attention_QKV         invocations=98208  cpu=6029.79 ms  gpu=1028.71 ms  unique_kernel_types=3
+  Attention_Core        invocations=32736  cpu=27645.46 ms  gpu=2305.25 ms  unique_kernel_types=13
+  Attention_OProj       invocations=32736  cpu=2634.73 ms  gpu= 530.12 ms  unique_kernel_types=2
+  Residual              invocations=65472  cpu= 931.65 ms  gpu= 117.78 ms  unique_kernel_types=1
+  MLP_Gate              invocations=32736  cpu=2124.14 ms  gpu=1244.98 ms  unique_kernel_types=1
+  SiLUActivation        invocations=32736  cpu= 820.66 ms  gpu=  67.32 ms  unique_kernel_types=1
+  MLP_UpDown            invocations=65472  cpu=3668.46 ms  gpu=2420.09 ms  unique_kernel_types=3
+
+Processing: mistral_7b_v0.1_bs1_in128_out2048.json
+Loading trace: /bigtemp/fjy3ws/diffusion_models/Mistral-7B-v0.1/traces/mistral_7b_v0.1_bs1_in128_out2048.json
+Total events: 53182091
+  python_functions : 17820723
+  cpu_ops          : 12869700
+  kernel launches  : 3569575 (cuda_runtime + cuda_driver)
+  gpu kernels      : 3571623
+  External ids with GPU kernels: 3174406
+  Inferred main tid: 2116718
+  Prefill window: 4708924189619 – 4708924242446 (52.83 ms)
+  Decode iterations: 2047
+  MistralDecoderLayer invocations: 65536
+
+Analysis written to: /bigtemp/fjy3ws/diffusion_models/Mistral-7B-v0.1/nnlayerbreakdown/mistral_7b_v0.1_bs1_in128_out2048_nnlayer.json
+
+=== PREFILL ===
+  MistralRMSNorm        invocations=  64  cpu=   8.80 ms  gpu=   1.93 ms  unique_kernel_types=8
+  Attention_QKV         invocations=  96  cpu=   5.15 ms  gpu=   1.19 ms  unique_kernel_types=3
+  Attention_Core        invocations=  32  cpu=  25.36 ms  gpu=   2.33 ms  unique_kernel_types=12
+  Attention_OProj       invocations=  32  cpu=   2.14 ms  gpu=   0.48 ms  unique_kernel_types=1
+  Residual              invocations=  64  cpu=   0.80 ms  gpu=   0.16 ms  unique_kernel_types=1
+  MLP_Gate              invocations=  32  cpu=   1.88 ms  gpu=   1.34 ms  unique_kernel_types=1
+  SiLUActivation        invocations=  32  cpu=   0.74 ms  gpu=   0.15 ms  unique_kernel_types=1
+  MLP_UpDown            invocations=  64  cpu=   3.32 ms  gpu=   2.77 ms  unique_kernel_types=3
+
+=== DECODE ===
+  MistralRMSNorm        invocations=131008  cpu=19192.14 ms  gpu=2211.31 ms  unique_kernel_types=8
+  Attention_QKV         invocations=196512  cpu=11346.56 ms  gpu=2059.34 ms  unique_kernel_types=3
+  Attention_Core        invocations=65504  cpu=52790.09 ms  gpu=4388.48 ms  unique_kernel_types=17
+  Attention_OProj       invocations=65504  cpu=5034.43 ms  gpu=1041.37 ms  unique_kernel_types=2
+  Residual              invocations=131008  cpu=1610.27 ms  gpu= 235.20 ms  unique_kernel_types=1
+  MLP_Gate              invocations=65504  cpu=4073.88 ms  gpu=2468.57 ms  unique_kernel_types=1
+  SiLUActivation        invocations=65504  cpu=1607.31 ms  gpu= 133.93 ms  unique_kernel_types=1
+  MLP_UpDown            invocations=131008  cpu=6811.52 ms  gpu=4844.31 ms  unique_kernel_types=3
+
+Processing: mistral_7b_v0.1_bs1_in2048_out128.json
+Loading trace: /bigtemp/fjy3ws/diffusion_models/Mistral-7B-v0.1/traces/mistral_7b_v0.1_bs1_in2048_out128.json
+Total events: 3327796
+  python_functions : 1117953
+  cpu_ops          : 804420
+  kernel launches  : 222919 (cuda_runtime + cuda_driver)
+  gpu kernels      : 223047
+  External ids with GPU kernels: 198406
+  Inferred main tid: 2116718
+  Prefill window: 4715593606628 – 4715593695732 (89.10 ms)
+  Decode iterations: 127
+  MistralDecoderLayer invocations: 4096
+
+Analysis written to: /bigtemp/fjy3ws/diffusion_models/Mistral-7B-v0.1/nnlayerbreakdown/mistral_7b_v0.1_bs1_in2048_out128_nnlayer.json
+
+=== PREFILL ===
+  MistralRMSNorm        invocations=  64  cpu=  11.97 ms  gpu=   9.40 ms  unique_kernel_types=8
+  Attention_QKV         invocations=  96  cpu=   6.27 ms  gpu=   5.79 ms  unique_kernel_types=2
+  Attention_Core        invocations=  32  cpu=  53.37 ms  gpu=  14.58 ms  unique_kernel_types=12
+  Attention_OProj       invocations=  32  cpu=   2.71 ms  gpu=   4.10 ms  unique_kernel_types=1
+  Residual              invocations=  64  cpu=   1.05 ms  gpu=   0.87 ms  unique_kernel_types=1
+  MLP_Gate              invocations=  32  cpu=   2.69 ms  gpu=  13.73 ms  unique_kernel_types=1
+  SiLUActivation        invocations=  32  cpu=   0.93 ms  gpu=   1.36 ms  unique_kernel_types=1
+  MLP_UpDown            invocations=  64  cpu=   4.34 ms  gpu=  28.15 ms  unique_kernel_types=1
+
+=== DECODE ===
+  MistralRMSNorm        invocations=8128  cpu=1429.91 ms  gpu= 138.03 ms  unique_kernel_types=8
+  Attention_QKV         invocations=12192  cpu= 806.97 ms  gpu= 127.88 ms  unique_kernel_types=3
+  Attention_Core        invocations=4064  cpu=3632.02 ms  gpu= 318.44 ms  unique_kernel_types=13
+  Attention_OProj       invocations=4064  cpu= 344.83 ms  gpu=  67.36 ms  unique_kernel_types=2
+  Residual              invocations=8128  cpu= 121.06 ms  gpu=  14.71 ms  unique_kernel_types=1
+  MLP_Gate              invocations=4064  cpu= 280.01 ms  gpu= 155.83 ms  unique_kernel_types=1
+  SiLUActivation        invocations=4064  cpu= 106.84 ms  gpu=   8.35 ms  unique_kernel_types=1
+  MLP_UpDown            invocations=8128  cpu= 490.69 ms  gpu= 300.02 ms  unique_kernel_types=3
+
+============================================================
+Done.
+  Processed : 3
+  Skipped   : 0  (output already existed)
+  Failed    : 0
+============================================================

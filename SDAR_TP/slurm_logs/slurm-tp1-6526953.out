@@ -1,0 +1,41 @@
+HF_HOME=/bigtemp/fjy3ws/huggingface_cache
+Allocated GPU (Slurm view): 0
+Node: serval06
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_processes` was set to a value of `1`
+	`--num_machines` was set to a value of `1`
+	`--mixed_precision` was set to a value of `'no'`
+	`--dynamo_backend` was set to a value of `'no'`
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[KVCache] Estimating 8,192 blocks (192.00 GiB) for up to 512 active sequences of length 4,096 tokens.
+[rank 0][KVCache] Allocated 206 blocks (4.83 GiB) based on peak memory usage.
+[flashinfer] Created 128 wrappers (CUDA graph mode), page_size=256
+[TP=1] block_length=4 L=256 ...
+  -> wallclock=17.249ms compute=12.646ms memory=0.911ms nccl=0.000ms sync/other=3.692ms
+[TP=1] block_length=4 L=1024 ...
+  -> wallclock=19.396ms compute=14.580ms memory=0.994ms nccl=0.000ms sync/other=3.822ms
+[TP=1] block_length=4 L=4096 ...
+  -> wallclock=24.157ms compute=19.233ms memory=0.997ms nccl=0.000ms sync/other=3.926ms
+[KVCache] Estimating 8,192 blocks (192.00 GiB) for up to 512 active sequences of length 4,096 tokens.
+[rank 0][KVCache] Allocated 173 blocks (4.05 GiB) based on peak memory usage.
+[flashinfer] Created 128 wrappers (CUDA graph mode), page_size=256
+[TP=1] block_length=64 L=256 ...
+  -> wallclock=33.396ms compute=28.059ms memory=1.962ms nccl=0.000ms sync/other=3.374ms
+[TP=1] block_length=64 L=1024 ...
+  -> wallclock=34.789ms compute=29.278ms memory=1.959ms nccl=0.000ms sync/other=3.552ms
+[TP=1] block_length=64 L=4096 ...
+  -> wallclock=39.911ms compute=34.238ms memory=1.991ms nccl=0.000ms sync/other=3.682ms
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+[rank0]:[W728 18:24:02.597986232 ProcessGroupNCCL.cpp:5072] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()
+[rank done] wrote ./results/results_tp1_rank0.csv
+[rank0]:[W728 18:24:04.360564705 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+[rank0]:[W728 18:24:05.711404675 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())
+[W728 18:24:07.262556791 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())
+Done. CSV in ./results/:
+-rw------- 1 fjy3ws csgrad 103330 Jul 28 18:24 ./results/kernel_breakdown_tp1_rank0.csv
+-rw------- 1 fjy3ws csgrad    830 Jul 28 18:24 ./results/results_tp1_rank0.csv

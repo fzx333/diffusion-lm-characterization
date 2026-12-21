@@ -1,0 +1,114 @@
+abe6fq
+ahk2dn
+as8hu
+atk9sb
+bgc9yp
+bmz5ds
+byd5ur
+dda7pk
+duh6ae
+dxj2ut
+ewe4gy
+ewe4gy_huggingface
+ewe4gy_torch_home
+ewe4gy_vllm_cache
+fkm5yp
+fzv6en
+hhu4zu
+hqr4gx
+jht9sy
+jrg4wx
+jrp5td
+jrs6qe
+keg9ve
+local_cache
+mpc5ya
+mzw2cu
+ncd9cf
+ngx6sg
+njs4nu
+nkp2mr
+nkw3mr
+pyt9dp
+qgg5se
+qux3ac
+qxc4fh
+rge3gq
+rhm4nj
+rry4fg
+rsq3ta
+sgr4vf
+ss7mu
+szq2sj
+torch_compile_debug
+trv3px
+tsx4zn
+wds8wd
+wff7ad
+wff7ad_math_300perlevel
+wff7ad_math_40perlevel
+wjq8vw
+xna8aw
+xtc9nt
+xtu4kp
+yc4dx
+yer2gt
+zgr3et
+zqe3cg
+zur3hn
+[info] model=llada hf_id=GSAI-ML/LLaDA-8B-Base dtype=bf16 device=cuda batch_size=1
+A new version of the following files was downloaded from https://huggingface.co/GSAI-ML/LLaDA-8B-Base:
+- configuration_llada.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+`torch_dtype` is deprecated! Use `dtype` instead!
+A new version of the following files was downloaded from https://huggingface.co/GSAI-ML/LLaDA-8B-Base:
+- modeling_llada.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  17%|█▋        | 1/6 [06:26<32:12, 386.45s/it]Fetching 6 files: 100%|██████████| 6/6 [06:26<00:00, 64.41s/it] 
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:01<00:05,  1.20s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:02<00:05,  1.32s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:03<00:03,  1.28s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:05<00:02,  1.25s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:06<00:01,  1.16s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:07<00:00,  1.12s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:07<00:00,  1.18s/it]
+[info] weights allocated: 14.930 GB (snapshot of cur_alloc post-load minus pre-load)
+[info] warming up...
+[info] warmup done. baseline_residual=0.0352 GB (persistent above-weights footprint after warmup)
+[info] starting sequence-length sweep over 8 (in, out) pairs
+[sweep] in=32 out=32 peak=15.163 GB weights=14.930 kv=0.000 act=0.232
+[sweep] in=64 out=64 peak=15.359 GB weights=14.930 kv=0.000 act=0.429
+[sweep] in=128 out=128 peak=15.752 GB weights=14.930 kv=0.000 act=0.822
+[sweep] in=256 out=256 peak=16.534 GB weights=14.930 kv=0.000 act=1.604
+[sweep] in=512 out=512 peak=18.102 GB weights=14.930 kv=0.000 act=3.172
+[sweep] in=1024 out=1024 peak=21.237 GB weights=14.930 kv=0.000 act=6.307
+[sweep] in=2048 out=2048 peak=27.508 GB weights=14.930 kv=0.000 act=12.578
+[sweep] in=4096 out=4096 peak=40.056 GB weights=14.930 kv=0.004 act=25.121
+[info] wrote profile_out/llada_seq_sweep.csv
+[info] running per-step trace at in=1024 out=1024
+[info] wrote profile_out/llada_step_trace.csv (1024 step records, reported total_steps=1024)
+[info] done.
+[info] model=llada2 hf_id=inclusionAI/LLaDA2.1-mini dtype=bf16 device=cuda batch_size=1
+A new version of the following files was downloaded from https://huggingface.co/inclusionAI/LLaDA2.1-mini:
+- configuration_llada2_moe.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+`torch_dtype` is deprecated! Use `dtype` instead!
+A new version of the following files was downloaded from https://huggingface.co/inclusionAI/LLaDA2.1-mini:
+- modeling_llada2_moe.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+Traceback (most recent call last):
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 1059, in <module>
+    main()
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 911, in main
+    runner = Llada2Runner(info["hf_id"], dtype, device)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 556, in __init__
+    self.model = AutoModelForCausalLM.from_pretrained(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 586, in from_pretrained
+    model_class = get_class_from_dynamic_module(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/dynamic_module_utils.py", line 616, in get_class_from_dynamic_module
+    return get_class_in_module(class_name, final_module, force_reload=force_download)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/dynamic_module_utils.py", line 311, in get_class_in_module
+    module_spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/bigtemp/fjy3ws/huggingface_cache/modules/transformers_modules/inclusionAI/LLaDA2_dot_1_hyphen_mini/20e64e2ad21644d0e5248586ed9c942cdd45de0f/modeling_llada2_moe.py", line 31, in <module>
+    from transformers.masking_utils import create_bidirectional_mask
+ImportError: cannot import name 'create_bidirectional_mask' from 'transformers.masking_utils' (/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/masking_utils.py)

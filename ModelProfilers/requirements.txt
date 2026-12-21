@@ -1,0 +1,26 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.45.0  # Required for Llama 3 and Flash Attention 2 support
+accelerate=1.12.0
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# Flash Attention 2 (optional but highly recommended for performance)
+# Install with: pip install flash-attn --no-build-isolation
+# Or use pre-built wheel from: https://github.com/Dao-AILab/flash-attention/releases
+# flash-attn>=2.5.0
+
+# Flash Attention dependencies
+psutil>=5.9.0
+packaging>=23.0
+ninja>=1.11.0
+
+# Profiling and analysis (optional but recommended)
+tensorboard>=2.14.0
+torch-tb-profiler>=0.4.0
+
+# Additional utilities
+numpy>=1.24.0
+
+# DeepSpeed
+deepspeed>=0.11.0

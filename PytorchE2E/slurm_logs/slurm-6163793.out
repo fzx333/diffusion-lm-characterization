@@ -1,0 +1,331 @@
+abe6fq
+ahk2dn
+as8hu
+atk9sb
+bgc9yp
+bmz5ds
+byd5ur
+czm5kz
+dda7pk
+dke5td
+duh6ae
+dxj2ut
+ewe4gy
+ewe4gy_huggingface
+ewe4gy_torch_home
+ewe4gy_vllm_cache
+fjy3ws
+fkm5yp
+fvc9ch
+fyy2ws
+fzv6en
+hfhub_cache
+hhu4zu
+hkm4ef
+hqr4gx
+jht9sy
+jrg4wx
+jrp5td
+jrs6qe
+keg9ve
+lgm4xn
+local_cache
+mpc5ya
+mww5pz
+mww5pz_apptainer
+mww5pz_maniskill
+mzw2cu
+ncd9cf
+nfk4ky
+ngx6sg
+njs4nu
+nkp2mr
+nkw3mr
+pyt9dp
+qgg5se
+qux3ac
+qxc4fh
+rge3gq
+rhm4nj
+rry4fg
+rsq3ta
+sgr4vf
+ss7mu
+szq2sj
+torch_compile_debug
+trv3px
+tsx4zn
+wds8wd
+wff7ad
+wff7ad_math_300perlevel
+wff7ad_math_40perlevel
+wjq8vw
+xna8aw
+xtc9nt
+xtu4kp
+yc4dx
+yer2gt
+yg9bq
+zgr3et
+zqe3cg
+zur3hn
+[info] benchmarking llama3-8b (meta-llama/Meta-Llama-3-8B)  family=ar
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] meta-llama/Meta-Llama-3-8B (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:07<00:21,  7.04s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:12<00:11,  5.86s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:16<00:05,  5.35s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:16<00:00,  3.28s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:16<00:00,  4.23s/it]
+[warn] pynvml unavailable, GPU util will not be sampled: No module named 'pynvml'
+[run] model=llama3-8b bs=1 in=1024 out=1024 warmup=3 iters=10
+The following generation flags are not valid and may be ignored: ['top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 16405.30 ms
+[iter 2/10] 16377.77 ms
+[iter 3/10] 16384.80 ms
+[iter 4/10] 16416.96 ms
+[iter 5/10] 16446.95 ms
+[iter 6/10] 16394.10 ms
+[iter 7/10] 16385.82 ms
+[iter 8/10] 16408.65 ms
+[iter 9/10] 16429.13 ms
+[iter 10/10] 16367.98 ms
+[run] model=llama3-8b bs=2 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 16523.98 ms
+[iter 2/10] 16529.58 ms
+[iter 3/10] 16477.98 ms
+[iter 4/10] 16476.14 ms
+[iter 5/10] 16502.30 ms
+[iter 6/10] 16498.33 ms
+[iter 7/10] 16521.01 ms
+[iter 8/10] 16515.56 ms
+[iter 9/10] 16507.58 ms
+[iter 10/10] 16492.19 ms
+[run] model=llama3-8b bs=4 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 16577.19 ms
+[iter 2/10] 16571.17 ms
+[iter 3/10] 16534.97 ms
+[iter 4/10] 16570.64 ms
+[iter 5/10] 16554.17 ms
+[iter 6/10] 16584.34 ms
+[iter 7/10] 16577.36 ms
+[iter 8/10] 16580.67 ms
+[iter 9/10] 16561.12 ms
+[iter 10/10] 16545.48 ms
+[run] model=llama3-8b bs=8 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 16696.28 ms
+[iter 2/10] 16709.90 ms
+[iter 3/10] 16721.81 ms
+[iter 4/10] 16720.85 ms
+[iter 5/10] 16718.97 ms
+[iter 6/10] 16686.01 ms
+[iter 7/10] 16728.99 ms
+[iter 8/10] 16723.91 ms
+[iter 9/10] 16700.51 ms
+[iter 10/10] 16715.35 ms
+[run] model=llama3-8b bs=16 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 18064.85 ms
+[iter 2/10] 18009.36 ms
+[iter 3/10] 17996.02 ms
+[iter 4/10] 17990.43 ms
+[iter 5/10] 18014.15 ms
+[iter 6/10] 17994.85 ms
+[iter 7/10] 17992.70 ms
+[iter 8/10] 18035.09 ms
+[iter 9/10] 17994.02 ms
+[iter 10/10] 18000.67 ms
+[run] model=llama3-8b bs=32 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 26062.63 ms
+[iter 2/10] 26052.39 ms
+[iter 3/10] 26083.14 ms
+[iter 4/10] 26035.29 ms
+[iter 5/10] 26043.65 ms
+[iter 6/10] 26041.67 ms
+[iter 7/10] 26005.65 ms
+[iter 8/10] 25983.37 ms
+[iter 9/10] 26011.10 ms
+[iter 10/10] 25969.70 ms
+[csv] wrote 6 rows -> ./results_llama3-8b_batch_20260504_143709.csv
+[done]
+/var/spool/slurmd/job6163793/slurm_script: line 25: --out-dir: command not found
+[info] benchmarking llada-8b (GSAI-ML/LLaDA-8B-Base)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] GSAI-ML/LLaDA-8B-Base (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:02<00:12,  2.41s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:03<00:06,  1.72s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:09<00:10,  3.47s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:16<00:10,  5.03s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:18<00:04,  4.07s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:20<00:00,  3.17s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:20<00:00,  3.40s/it]
+[warn] pynvml unavailable, GPU util will not be sampled: No module named 'pynvml'
+[run] model=llada-8b bs=1 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 111174.83 ms
+[iter 2/10] 110934.04 ms
+[iter 3/10] 111000.68 ms
+[iter 4/10] 111034.87 ms
+[iter 5/10] 111011.38 ms
+[iter 6/10] 111029.41 ms
+[iter 7/10] 110963.31 ms
+[iter 8/10] 111022.91 ms
+[iter 9/10] 111003.28 ms
+[iter 10/10] 110988.92 ms
+[run] model=llada-8b bs=2 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 223311.40 ms
+[iter 2/10] 223029.09 ms
+[iter 3/10] 222415.37 ms
+[iter 4/10] 222553.14 ms
+[iter 5/10] 223138.66 ms
+[iter 6/10] 221977.17 ms
+[iter 7/10] 223348.28 ms
+[iter 8/10] 222601.04 ms
+[iter 9/10] 222443.89 ms
+[iter 10/10] 224763.43 ms
+[run] model=llada-8b bs=4 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 450107.15 ms
+[iter 2/10] 449865.32 ms
+[iter 3/10] 449739.33 ms
+[iter 4/10] 449576.96 ms
+[iter 5/10] 450033.08 ms
+[iter 6/10] 449386.15 ms
+[iter 7/10] 448949.26 ms
+[iter 8/10] 449068.87 ms
+[iter 9/10] 449235.18 ms
+[iter 10/10] 449129.31 ms
+[run] model=llada-8b bs=8 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 885250.60 ms
+[iter 2/10] 886029.49 ms
+[iter 3/10] 884876.99 ms
+[iter 4/10] 882514.97 ms
+[iter 5/10] 883168.04 ms
+[iter 6/10] 883192.33 ms
+[iter 7/10] 882392.86 ms
+[iter 8/10] 884855.88 ms
+[iter 9/10] 886883.18 ms
+[iter 10/10] 886058.08 ms
+[run] model=llada-8b bs=16 in=1024 out=1024 warmup=3 iters=10
+[oom] bs=16 in=1024 out=1024: CUDA out of memory. Tried to allocate 30.88 GiB. GPU 0 has a total capacity of 93.10 GiB of which 15.69 GiB is free. Including non-PyTorch memory, this process has 77.39 GiB memory in use. Of the allocated memory 53.56 GiB is allocated by PyTorch, and 23.17 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[run] model=llada-8b bs=32 in=1024 out=1024 warmup=3 iters=10
+[oom] bs=32 in=1024 out=1024: CUDA out of memory. Tried to allocate 61.75 GiB. GPU 0 has a total capacity of 93.10 GiB of which 46.57 GiB is free. Including non-PyTorch memory, this process has 46.52 GiB memory in use. Of the allocated memory 30.40 GiB is allocated by PyTorch, and 15.45 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[csv] wrote 4 rows -> ./results_llada-8b_batch_20260504_204751.csv
+[done]
+/var/spool/slurmd/job6163793/slurm_script: line 30: --out-dir: command not found
+[info] benchmarking dream-7b (Dream-org/Dream-v0-Base-7B)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] Dream-org/Dream-v0-Base-7B (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:08,  2.68s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:09<00:09,  4.98s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:22<00:08,  8.88s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:22<00:00,  5.71s/it]
+[warn] pynvml unavailable, GPU util will not be sampled: No module named 'pynvml'
+[run] model=dream-7b bs=1 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 105643.09 ms
+[iter 2/10] 105298.75 ms
+[iter 3/10] 105314.82 ms
+[iter 4/10] 105307.21 ms
+[iter 5/10] 105322.46 ms
+[iter 6/10] 105295.18 ms
+[iter 7/10] 105319.33 ms
+[iter 8/10] 105275.18 ms
+[iter 9/10] 105307.18 ms
+[iter 10/10] 105296.87 ms
+[run] model=dream-7b bs=2 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 204356.90 ms
+[iter 2/10] 204477.38 ms
+[iter 3/10] 204120.92 ms
+[iter 4/10] 203962.88 ms
+[iter 5/10] 204164.40 ms
+[iter 6/10] 204005.61 ms
+[iter 7/10] 203618.51 ms
+[iter 8/10] 204299.98 ms
+[iter 9/10] 203828.22 ms
+[iter 10/10] 204133.83 ms
+[run] model=dream-7b bs=4 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 408454.94 ms
+[iter 2/10] 408703.84 ms
+[iter 3/10] 408281.40 ms
+[iter 4/10] 408297.19 ms
+[iter 5/10] 408132.90 ms
+[iter 6/10] 408091.21 ms
+[iter 7/10] 408121.64 ms
+[iter 8/10] 407981.66 ms
+[iter 9/10] 408495.71 ms
+[iter 10/10] 408521.77 ms
+[run] model=dream-7b bs=8 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 813966.94 ms
+[iter 2/10] 815468.94 ms
+[iter 3/10] 815313.98 ms
+[iter 4/10] 813831.07 ms
+[iter 5/10] 813641.56 ms
+[iter 6/10] 813139.60 ms
+[iter 7/10] 814689.28 ms
+[iter 8/10] 816247.69 ms
+[iter 9/10] 814939.58 ms
+[iter 10/10] 814846.99 ms
+[run] model=dream-7b bs=16 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[oom] bs=16 in=1024 out=1024: CUDA out of memory. Tried to allocate 20.00 GiB. GPU 0 has a total capacity of 93.10 GiB of which 14.20 GiB is free. Including non-PyTorch memory, this process has 78.89 GiB memory in use. Of the allocated memory 67.38 GiB is allocated by PyTorch, and 10.85 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[run] model=dream-7b bs=32 in=1024 out=1024 warmup=3 iters=10
+[oom] bs=32 in=1024 out=1024: CUDA out of memory. Tried to allocate 37.12 GiB. GPU 0 has a total capacity of 93.10 GiB of which 24.92 GiB is free. Including non-PyTorch memory, this process has 68.17 GiB memory in use. Of the allocated memory 51.39 GiB is allocated by PyTorch, and 16.13 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[csv] wrote 4 rows -> ./results_dream-7b_batch_20260505_025430.csv
+[done]
+/var/spool/slurmd/job6163793/slurm_script: line 35: --out-dir: command not found
+[info] benchmarking llada2.1-mini (inclusionAI/LLaDA2.1-mini)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] inclusionAI/LLaDA2.1-mini (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Traceback (most recent call last):
+  File "/u/fjy3ws/diffusion_model/PytorchE2E/benchmark.py", line 724, in <module>
+    main()
+  File "/u/fjy3ws/diffusion_model/PytorchE2E/benchmark.py", line 679, in main
+    model, tok = load_model_and_tokenizer(entry, dtype, device)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/diffusion_model/PytorchE2E/benchmark.py", line 288, in load_model_and_tokenizer
+    model = AutoModelForCausalLM.from_pretrained(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 586, in from_pretrained
+    model_class = get_class_from_dynamic_module(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/dynamic_module_utils.py", line 616, in get_class_from_dynamic_module
+    return get_class_in_module(class_name, final_module, force_reload=force_download)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/dynamic_module_utils.py", line 311, in get_class_in_module
+    module_spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/bigtemp/fjy3ws/huggingface_cache/modules/transformers_modules/inclusionAI/LLaDA2_dot_1_hyphen_mini/20e64e2ad21644d0e5248586ed9c942cdd45de0f/modeling_llada2_moe.py", line 31, in <module>
+    from transformers.masking_utils import create_bidirectional_mask
+ImportError: cannot import name 'create_bidirectional_mask' from 'transformers.masking_utils' (/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/masking_utils.py)
+/var/spool/slurmd/job6163793/slurm_script: line 40: --out-dir: command not found

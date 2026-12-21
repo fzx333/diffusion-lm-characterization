@@ -1,0 +1,16 @@
+case,kernel_category,n_kernels,total_duration_s,L2_hit_rate_pct,DRAM_throughput_pct
+Llama3-Prefill,GEMM,1,0.033283,66.61,21.41
+Llama3-Prefill,Attention,1,0.003165,85.42,4.09
+Llama3-Prefill,Elementwise,9,0.013408,54.23,24.67
+Llama3-Decode,GEMM,1,0.007597,16.93,55.64
+Llama3-Decode,Attention,1,0.000893,53.72,6.54
+Llama3-Decode,Elementwise,9,0.004608,98.6,0.13
+Dream,GEMM,1,0.085298,71.58,20.25
+Dream,Attention,1,0.021575,90.42,2.97
+Dream,Elementwise,9,0.030909,53.8,35.36
+LLaDA,GEMM,1,0.062188,76.87,16.13
+LLaDA,Attention,1,0.011352,86.39,4.82
+LLaDA,Elementwise,8,0.028656,52.04,38.17
+LLaDA-2.1-mini,GEMM,1,0.036806,66.36,9.07
+LLaDA-2.1-mini,Attention,1,0.009508,93.86,1.54
+LLaDA-2.1-mini,Elementwise,14,0.029765,66.76,17.03

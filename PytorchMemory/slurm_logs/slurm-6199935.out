@@ -1,0 +1,17 @@
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] model=inclusionAI/LLaDA2.1-mini dtype=bf16 device=cuda batch_size=1 in_len=128 out_len=2048 steps_per_block=1 block_sizes=[1, 4, 16, 64, 256, 1024]
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:17<01:59, 17.00s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:32<01:38, 16.37s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:49<01:23, 16.64s/it]Loading checkpoint shards:  50%|█████     | 4/8 [01:05<01:05, 16.36s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [01:22<00:49, 16.39s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [01:39<00:33, 16.69s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [01:54<00:16, 16.21s/it]Loading checkpoint shards: 100%|██████████| 8/8 [02:09<00:00, 15.69s/it]Loading checkpoint shards: 100%|██████████| 8/8 [02:09<00:00, 16.17s/it]
+[info] weights: 30.279 GB
+[info] warming up ...
+[info] warmup done. baseline_residual=0.0312 GB
+[info] sweeping 6 block sizes: [1, 4, 16, 64, 256, 1024]
+[sweep] block_size=    1  num_blocks=2048  kv_per_block=690.3 MB  act_spike=349.5 MB  max_live=32.886 GB  peak=33.531 GB
+[sweep] block_size=    4  num_blocks= 512  kv_per_block=692.4 MB  act_spike=350.6 MB  max_live=32.868 GB  peak=33.513 GB
+[sweep] block_size=   16  num_blocks= 128  kv_per_block=727.0 MB  act_spike=368.0 MB  max_live=32.868 GB  peak=33.513 GB
+[sweep] block_size=   64  num_blocks=  32  kv_per_block=727.7 MB  act_spike=368.5 MB  max_live=32.868 GB  peak=33.513 GB
+[sweep] block_size=  256  num_blocks=   8  kv_per_block=804.1 MB  act_spike=407.3 MB  max_live=33.019 GB  peak=33.702 GB
+[sweep] block_size= 1024  num_blocks=   2  kv_per_block=1362.0 MB  act_spike=689.9 MB  max_live=33.925 GB  peak=34.836 GB
+[info] wrote profile_out/llada2_block_sweep.csv
+[info] done.

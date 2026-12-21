@@ -1,0 +1,131 @@
+[info] model=llama3 hf_id=meta-llama/Meta-Llama-3-8B dtype=bf16 device=cuda batch_size=1
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:11,  3.69s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:07<00:07,  3.79s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:13<00:04,  4.94s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.12s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:14<00:00,  3.55s/it]
+[info] weights allocated: 14.958 GB (snapshot of cur_alloc post-load minus pre-load)
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[info] warming up...
+[info] warmup done.
+[info] starting sequence-length sweep over 8 (in, out) pairs
+[sweep] in=32 out=32 peak=14.998 GB weights=14.958 kv=0.008 act=0.032
+[sweep] in=64 out=64 peak=15.005 GB weights=14.958 kv=0.016 act=0.032
+[sweep] in=128 out=128 peak=15.021 GB weights=14.958 kv=0.031 act=0.032
+[sweep] in=256 out=256 peak=15.053 GB weights=14.958 kv=0.062 act=0.033
+[sweep] in=512 out=512 peak=15.116 GB weights=14.958 kv=0.125 act=0.034
+[sweep] in=1024 out=1024 peak=15.243 GB weights=14.958 kv=0.250 act=0.036
+[sweep] in=2048 out=2048 peak=15.497 GB weights=14.958 kv=0.500 act=0.040
+[sweep] in=4096 out=4096 peak=16.005 GB weights=14.958 kv=1.000 act=0.048
+[info] wrote profile_out/llama3_seq_sweep.csv
+[info] running per-step trace at in=1024 out=1024
+[info] wrote profile_out/llama3_step_trace.csv (1024 step records, reported total_steps=1024)
+[info] done.
+[info] model=llada hf_id=GSAI-ML/LLaDA-8B-Base dtype=bf16 device=cuda batch_size=1
+Traceback (most recent call last):
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 897, in <module>
+    main()
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 766, in main
+    runner = LladaRunner(info["hf_id"], dtype, device)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 418, in __init__
+    self.tokenizer = AutoTokenizer.from_pretrained(hf_id, trust_remote_code=True)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/models/auto/tokenization_auto.py", line 1073, in from_pretrained
+    tokenizer_config = get_tokenizer_config(pretrained_model_name_or_path, **kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/models/auto/tokenization_auto.py", line 905, in get_tokenizer_config
+    resolved_config_file = cached_file(
+                           ^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/utils/hub.py", line 322, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/utils/hub.py", line 567, in cached_files
+    raise e
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/utils/hub.py", line 479, in cached_files
+    hf_hub_download(
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1131, in _hf_hub_download_to_cache_dir
+    os.makedirs(os.path.dirname(blob_path), exist_ok=True)
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  [Previous line repeated 1 more time]
+  File "<frozen os>", line 225, in makedirs
+FileNotFoundError: [Errno 2] No such file or directory: '/bigtemp/fjy3ws'
+[info] model=dream hf_id=Dream-org/Dream-v0-Base-7B dtype=bf16 device=cuda batch_size=1
+Traceback (most recent call last):
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 897, in <module>
+    main()
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 768, in main
+    runner = DreamRunner(info["hf_id"], dtype, device)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 475, in __init__
+    self.tokenizer = AutoTokenizer.from_pretrained(hf_id, trust_remote_code=True)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/models/auto/tokenization_auto.py", line 1073, in from_pretrained
+    tokenizer_config = get_tokenizer_config(pretrained_model_name_or_path, **kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/models/auto/tokenization_auto.py", line 905, in get_tokenizer_config
+    resolved_config_file = cached_file(
+                           ^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/utils/hub.py", line 322, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/utils/hub.py", line 567, in cached_files
+    raise e
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/utils/hub.py", line 479, in cached_files
+    hf_hub_download(
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1131, in _hf_hub_download_to_cache_dir
+    os.makedirs(os.path.dirname(blob_path), exist_ok=True)
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  [Previous line repeated 1 more time]
+  File "<frozen os>", line 225, in makedirs
+FileNotFoundError: [Errno 2] No such file or directory: '/bigtemp/fjy3ws'
+[info] model=llada2 hf_id=inclusionAI/LLaDA2.1-mini dtype=bf16 device=cuda batch_size=1
+Traceback (most recent call last):
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 897, in <module>
+    main()
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 770, in main
+    runner = Llada2Runner(info["hf_id"], dtype, device)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 554, in __init__
+    self.tokenizer = AutoTokenizer.from_pretrained(hf_id, trust_remote_code=True)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/models/auto/tokenization_auto.py", line 1073, in from_pretrained
+    tokenizer_config = get_tokenizer_config(pretrained_model_name_or_path, **kwargs)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/models/auto/tokenization_auto.py", line 905, in get_tokenizer_config
+    resolved_config_file = cached_file(
+                           ^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/utils/hub.py", line 322, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/utils/hub.py", line 567, in cached_files
+    raise e
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/transformers/utils/hub.py", line 479, in cached_files
+    hf_hub_download(
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/huggingface_hub/file_download.py", line 1131, in _hf_hub_download_to_cache_dir
+    os.makedirs(os.path.dirname(blob_path), exist_ok=True)
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  File "<frozen os>", line 215, in makedirs
+  [Previous line repeated 1 more time]
+  File "<frozen os>", line 225, in makedirs
+FileNotFoundError: [Errno 2] No such file or directory: '/bigtemp/fjy3ws'

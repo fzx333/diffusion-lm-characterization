@@ -1,0 +1,14 @@
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] model=inclusionAI/LLaDA2.1-mini dtype=bf16 device=cuda batch_size=1 in_len=128 out_len=2048 steps_per_block=1 block_sizes=[1, 4, 16, 64, 256, 1024]
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:20<02:23, 20.43s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:37<01:52, 18.74s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:59<01:40, 20.06s/it]Loading checkpoint shards:  50%|█████     | 4/8 [01:20<01:21, 20.34s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [01:49<01:10, 23.64s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [02:16<00:49, 24.75s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [02:38<00:23, 23.83s/it]Loading checkpoint shards: 100%|██████████| 8/8 [03:00<00:00, 23.04s/it]Loading checkpoint shards: 100%|██████████| 8/8 [03:00<00:00, 22.51s/it]
+[info] weights: 30.279 GB
+[info] warming up ...
+[info] warmup done. baseline_residual=0.0312 GB
+[info] sweeping 6 block sizes: [1, 4, 16, 64, 256, 1024]
+[sweep] block_size=    1 num_blocks=2048 steps_per_block=   1  peak=33.531 GB  weights=30.279  kv=2.472  act=0.780
+[sweep] block_size=    4 num_blocks= 512 steps_per_block=   1  peak=33.513 GB  weights=30.279  kv=2.470  act=0.765
+[sweep] block_size=   16 num_blocks= 128 steps_per_block=   1  peak=33.514 GB  weights=30.279  kv=2.464  act=0.772
+[sweep] block_size=   64 num_blocks=  32 steps_per_block=   1  peak=33.513 GB  weights=30.279  kv=2.435  act=0.800
+slurmstepd: error: *** JOB 6199923 ON serval07 CANCELLED AT 2026-05-18T02:10:02 ***

@@ -1,0 +1,57 @@
+#!/bin/bash
+#SBATCH --job-name=sdar_tp2_profile
+#SBATCH --gres=gpu:2
+#SBATCH --constraint="a100_80gb&nvlink"
+#SBATCH --mem=300G
+#SBATCH --cpus-per-task=16
+#SBATCH -n 1
+#SBATCH -t 18:00:00
+#SBATCH -p gpu
+#SBATCH --mail-type=begin,end
+#SBATCH --mail-user=fjy3ws@virginia.edu
+#SBATCH --output=slurm_logs/slurm-tp2-%j.out
+##SBATCH --reservation=fjy3ws_145
+
+mkdir -p slurm_logs
+set -euo pipefail
+
+# See run_tp1_slurm.sh for notes on this line.
+source ~/.bashrc
+
+module load cuda
+
+conda activate diffusion_model
+
+mkdir -p "${HF_HOME:?HF_HOME not set — check .bashrc sourcing above}"
+
+# NVLink-connected pair on this node (cheetah04) -- no PCIe/NCCL transport
+# workaround needed here; let NCCL auto-negotiate and use NVLink P2P.
+
+# Reduce CUDA allocator fragmentation when swapping between the bl4 and bl32
+# checkpoints within the same process (each is ~57GB on an 80GB A100).
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+
+MODEL_MAP="4=/bigtemp/fjy3ws/models/SDAR-30B-A3B-Chat,64=/bigtemp/fjy3ws/models/SDAR-30B-A3B-Chat-b64"
+SEQ_LENS="256,1024,4096"
+BLOCK_LENGTHS="4,64"
+BATCH_SIZE=8
+OUT_DIR="./results_a100"
+
+echo "HF_HOME=$HF_HOME"
+echo "Allocated GPUs (Slurm view): $CUDA_VISIBLE_DEVICES"
+echo "Node: $(hostname)"
+
+# --- TP=2 (both allocated A100s, NVLink) ---
+accelerate launch --num_processes=2 profile_sdar.py \
+    --tp 2 \
+    --model_map "${MODEL_MAP}" \
+    --seq_lens "${SEQ_LENS}" \
+    --block_lengths "${BLOCK_LENGTHS}" \
+    --batch_size "${BATCH_SIZE}" \
+    --dump_kernel_breakdown \
+    --no-enforce_eager \
+    --out_dir "${OUT_DIR}"
+
+echo "Done. CSVs in ${OUT_DIR}/:"
+ls -la "${OUT_DIR}"/*tp2*
+# python3 plot_breakdown.py --results_dir "${OUT_DIR}"

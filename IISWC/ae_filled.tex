@@ -1,0 +1,226 @@
+% LaTeX template for Artifact Evaluation V20240722
+%
+% Prepared by Grigori Fursin with contributions from Bruce Childers,
+%   Michael Heroux, Michela Taufer and other colleagues.
+%
+% See examples of this Artifact Appendix in
+%  * ASPLOS'24 "PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation":
+%      https://dl.acm.org/doi/10.1145/3620665.3640366
+%  * SC'17 paper: https://dl.acm.org/citation.cfm?id=3126948
+%  * CGO'17 paper: https://www.cl.cam.ac.uk/~sa614/papers/Software-Prefetching-CGO2017.pdf
+%  * ACM ReQuEST-ASPLOS'18 paper: https://dl.acm.org/citation.cfm?doid=3229762.3229763
+%
+% (C)opyright 2014-2024 cTuning.org
+%
+% CC BY 4.0 license
+%
+
+\documentclass{sigplanconf}
+
+\usepackage{hyperref}
+
+\begin{document}
+
+\special{papersize=8.5in,11in}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% When adding this appendix to your paper,
+% please remove above part
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\appendix
+\section{Artifact Appendix}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Abstract}
+
+This artifact contains the profiling harnesses, post-processing
+pipelines, and plotting scripts used to produce all measurements in
+this paper. It covers kernel-level GPU profiling (NVIDIA Nsight
+Compute) and system-level memory profiling (PyTorch allocator
+instrumentation) of four representative models spanning
+autoregressive, full-sequence masked diffusion, and
+block-diffusion+MoE inference paradigms, plus a tensor-parallel
+scaling study of a fifth, larger block-diffusion model. The artifact
+includes both the raw data-collection drivers (which require
+H100-class GPUs to re-run) and the already-aggregated intermediate
+CSVs, so every figure in the paper can be regenerated from data
+without requiring GPU access. This artifact corresponds to the
+\emph{Available} badge.
+
+\subsection{Artifact check-list (meta-information)}
+
+{\small
+\begin{itemize}
+  \item {\bf Algorithm: } Transformer-based autoregressive and masked diffusion language model inference (forward-pass profiling only; no training).
+  \item {\bf Program: } Python profiling harnesses wrapping PyTorch model forward passes, driven either directly (PyTorch allocator instrumentation) or under NVIDIA Nsight Compute (\texttt{ncu}).
+  \item {\bf Compilation: } None required beyond standard Python package installation; one vendored dependency (\texttt{sdar\_tp/JetEngine}) is installed editable via \texttt{pip install -e}.
+  \item {\bf Binary: } N/A (pure Python + PyTorch/CUDA).
+  \item {\bf Model: } LLaMA 3-8B (autoregressive), LLaDA-8B (full-sequence masked diffusion), Dream-7B (full-sequence masked diffusion), LLaDA2.1-mini (block diffusion + MoE), and SDAR-30B-A3B-Chat (block diffusion, tensor-parallel study only).
+  \item {\bf Data set: } Pretrained model checkpoints from the Hugging Face Hub (\texttt{meta-llama/Meta-Llama-3-8B}, \texttt{GSAI-ML/LLaDA-8B-Base}, \texttt{Dream-org/Dream-v0-Base-7B}, \texttt{inclusionAI/LLaDA2.1-mini}) and separately hosted \texttt{SDAR-30B-A3B-Chat} checkpoints; not redistributed in this artifact and each subject to its own model license/terms.
+  \item {\bf Run-time environment: } Linux, CUDA 12.8, Python 3.12.12; see \texttt{environment.yml}/\texttt{requirements.txt} in the artifact (a direct export of the exact environment used for all paper experiments).
+  \item {\bf Hardware: } 1x NVIDIA H100 94GB GPU for all single-GPU experiments; 2x PCIe-connected H100 94GB GPUs for the tensor-parallel study only. Figure regeneration from the shipped aggregated CSVs needs only a standard CPU machine.
+  \item {\bf Run-time state: } N/A (stateless forward-pass profiling; no shared external state).
+  \item {\bf Execution: } SLURM batch scripts on the original cluster (included as reference), or the underlying plain \texttt{python} invocations directly on any matching machine.
+  \item {\bf Metrics: } GPU kernel duration, achieved TFLOPS, arithmetic intensity, L1/L2 cache hit rate, DRAM/HBM bandwidth utilization, HBM memory allocated, end-to-end throughput/latency.
+  \item {\bf Output: } CSV files (per-kernel and aggregated) and PDF/PNG figures matching Figs.~1--12 of the paper.
+  \item {\bf Experiments: } One experiment class per figure; see Section~\ref{sec:workflow}.
+  \item {\bf How much disk space required (approximately)?: } The artifact archive is small ($\sim$5MB compressed, $\sim$10MB uncompressed). Fully regenerating raw Nsight Compute reports from scratch would require tens of GB of scratch space per model sweep (not needed to reproduce the figures -- see Section~\ref{sec:workflow}).
+  \item {\bf How much time is needed to prepare workflow (approximately)?: } Approximately 15--30 minutes (environment setup, checkpoint download).
+  \item {\bf How much time is needed to complete experiments (approximately)?: } Regenerating all figures from the shipped aggregated CSVs: minutes. Regenerating the underlying profiling data from scratch on H100 hardware: on the order of several GPU-hours across all sweeps.
+  \item {\bf Publicly available?: } Yes.
+  \item {\bf Code licenses (if publicly available)?: } MIT (this repository's own code); Apache-2.0 and MIT for vendored third-party components (Fast-dLLM caching code, dLLM-Cache caching code, JetEngine inference engine -- see artifact README for per-directory attribution).
+  \item {\bf Data licenses (if publicly available)?: } Model checkpoints are third-party (see their respective Hugging Face model cards / release terms); not redistributed here.
+  \item {\bf Workflow automation framework used?: } None (plain Python scripts + SLURM batch scripts); no containerization currently provided.
+  \item {\bf Archived (provide DOI)?: } \url{https://doi.org/10.5281/zenodo.21766780}
+\end{itemize}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Description}
+
+\subsubsection{How to access}
+
+The artifact is archived on Zenodo at
+\url{https://doi.org/10.5281/zenodo.21766780}. Download and unzip the
+archive; it contains the full directory structure described in the
+artifact's \texttt{README.md}, including a figure/table-to-code
+mapping table.
+
+\subsubsection{Hardware dependencies}
+
+Single-GPU experiments (kernel-level roofline/memory profiling,
+block-size sweeps, end-to-end throughput) require 1x NVIDIA H100
+94GB GPU. The tensor-parallel communication study (Fig.~11) requires
+2x PCIe-connected NVIDIA H100 94GB GPUs. Regenerating figures from
+the aggregated CSVs already included in the artifact requires no GPU
+at all.
+
+\subsubsection{Software dependencies}
+
+Linux, CUDA 12.8, NVIDIA Nsight Compute 2025.1.1 (\texttt{ncu}) for
+kernel-level profiling, and Python 3.12.12. The full dependency list
+is provided as both \texttt{environment.yml} (conda) and
+\texttt{requirements.txt} (pip), regenerated directly from the exact
+environment used for all experiments in the paper.
+\texttt{flash-attn} is pinned to a prebuilt wheel for this specific
+CUDA/torch/Python ABI; substitute a matching wheel or build from
+source if your environment differs. The vendored
+\texttt{sdar\_tp/JetEngine} inference engine is not pip-installable
+from the requirements file and must be installed separately:
+\texttt{pip install -e sdar\_tp/JetEngine}.
+
+\subsubsection{Data sets}
+
+No standalone data sets are used; all measurements are collected
+directly from model forward passes on synthetic (randomly generated
+or fixed-length) input sequences of varying length, as described in
+the paper's Section 3 (Experimental Setup and Methodology).
+
+\subsubsection{Models}
+
+LLaMA 3-8B, LLaDA-8B, Dream-7B, and LLaDA2.1-mini checkpoints are
+pulled automatically from the Hugging Face Hub on first run (set the
+\texttt{HF\_HOME} environment variable to control the cache
+location). SDAR-30B-A3B-Chat (used only for the tensor-parallel
+study in Section 6.2 of the paper) requires manually downloading two
+separate checkpoints corresponding to its block-size-4 and
+block-size-64 training variants.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Installation}
+
+\begin{verbatim}
+conda env create -f environment.yml
+# or: pip install -r requirements.txt
+conda activate diffusion_model
+pip install -e sdar_tp/JetEngine
+export HF_HOME=/path/to/your/hf/cache
+\end{verbatim}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Experiment workflow}
+\label{sec:workflow}
+
+\begin{enumerate}
+  \item \emph{(GPU-free) Regenerate all figures from shipped data:}
+    run the plotting script in each of \texttt{quality\_scatter\_plot/},
+    \texttt{roofline\_plots/}, \texttt{memory\_plots/},
+    \texttt{block\_sweeping/}, \texttt{throughput\_plots/} -- each reads
+    already-aggregated CSVs checked into the artifact and produces a
+    PDF/PNG matching the corresponding paper figure (see the
+    figure-to-code mapping table in the artifact's \texttt{README.md}).
+  \item \emph{(GPU required) Regenerate the underlying profiling data:}
+    run the NCU-wrapped driver scripts in \texttt{nsight\_profiling/}
+    (kernel-level) and the PyTorch-allocator harnesses in
+    \texttt{pytorch\_memory/} and \texttt{pytorch\_e2e/}
+    (memory/throughput), then the post-processing scripts in
+    \texttt{nsight\_profiling/post\_processing\_scripts/} to regenerate
+    the aggregated CSVs consumed in step 1.
+  \item \emph{(2x GPU required) Tensor-parallel study:} run
+    \texttt{sdar\_tp/run\_tp1.slurm} and \texttt{run\_tp2.slurm} (or the
+    underlying \texttt{accelerate launch ... profile\_sdar.py} commands
+    directly), then \texttt{sdar\_tp/plot\_breakdown.py} to reproduce
+    Fig.~11.
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Evaluation and expected results}
+
+Running each plotting script in step 1 above should produce a
+PDF/PNG visually matching the corresponding numbered figure in the
+paper (kernel category proportions, roofline operating points,
+memory-composition trends, attention-latency scaling, etc.) up to
+run-to-run noise inherent to GPU kernel timing. Absolute
+latency/throughput numbers regenerated from scratch on different GPU
+hardware, driver/CUDA versions, or library versions than those listed
+in \texttt{environment.yml} are expected to differ in magnitude while
+preserving the qualitative trends the paper's claims rely on (see
+Table 2 in the paper, which distinguishes structural from
+configuration-dependent findings).
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Experiment customization}
+
+Each driver script exposes command-line flags for sequence length,
+batch size, block size, and number of denoising steps, allowing the
+sweeps in Figs.~2--12 to be extended to other configurations or
+models beyond the four/five studied in the paper. The kernel
+categorization rules (GEMM/Attention/Elementwise/etc.) used by the
+post-processing scripts in \texttt{nsight\_profiling/} can be edited
+directly in those scripts to explore alternative groupings.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Notes}
+
+Raw \texttt{.ncu-rep} Nsight Compute reports and raw per-invocation
+"sections" CSVs (the intermediate output of \texttt{ncu --import}
+before aggregation) are not included in this artifact, as individual
+reports range from tens of MB to low-GB; only the small,
+already-aggregated CSVs that the plotting scripts consume are
+shipped. These can be regenerated via
+\texttt{nsight\_profiling/run\_ncu\_profile.slurm} $\rightarrow$
+\texttt{run\_ncu\_postprocess.slurm}, or an equivalent raw directory
+can be pointed to via the \texttt{NCU\_SECTIONS\_DIR} environment
+variable. SLURM batch scripts included in the artifact were written
+for the authors' university HPC cluster; adapt the \texttt{\#SBATCH}
+directives to your own cluster, or invoke the underlying
+\texttt{python} commands directly on any machine with matching GPU
+hardware.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Methodology}
+
+Submission, reviewing and badging methodology:
+
+\begin{itemize}
+  \item \url{https://www.acm.org/publications/policies/artifact-review-and-badging-current}
+  \item \url{https://cTuning.org/ae}
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% When adding this appendix to your paper,
+% please remove below part
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\end{document}

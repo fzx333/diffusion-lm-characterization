@@ -1,0 +1,17 @@
+HF_HOME=/bigtemp/fjy3ws/huggingface_cache
+Allocated GPU (Slurm view): 0
+Node: serval06
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Traceback (most recent call last):
+  File "/u/fjy3ws/.conda/envs/diffusion_model/bin/accelerate", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/accelerate/commands/accelerate_cli.py", line 50, in main
+    args.func(args)
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/accelerate/commands/launch.py", line 1259, in launch_command
+    args, defaults, mp_from_config_flag = _validate_launch_command(args)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/accelerate/commands/launch.py", line 1079, in _validate_launch_command
+    raise ValueError("You need to use at least 2 processes to use `--multi_gpu`.")
+ValueError: You need to use at least 2 processes to use `--multi_gpu`.

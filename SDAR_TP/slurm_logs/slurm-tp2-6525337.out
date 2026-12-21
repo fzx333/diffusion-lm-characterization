@@ -1,0 +1,54 @@
+HF_HOME=/bigtemp/fjy3ws/huggingface_cache
+Allocated GPUs (Slurm view): 0,1
+Node: serval06
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+The following values were not passed to `accelerate launch` and had defaults used instead:
+		More than one GPU was found, enabling multi-GPU training.
+		If this was unintended please pass in `--num_processes=1`.
+	`--num_machines` was set to a value of `1`
+	`--mixed_precision` was set to a value of `'no'`
+	`--dynamo_backend` was set to a value of `'no'`
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[KVCache] Estimating 8,192 blocks (96.00 GiB) for up to 512 active sequences of length 4,096 tokens.
+[KVCache] Estimating 8,192 blocks (96.00 GiB) for up to 512 active sequences of length 4,096 tokens.
+[rank 1][KVCache] Allocated 3,190 blocks (37.38 GiB) based on peak memory usage.
+[rank 0][KVCache] Allocated 3,190 blocks (37.38 GiB) based on peak memory usage.
+[flashinfer] Created 128 wrappers (CUDA graph mode), page_size=256
+[flashinfer] Created 128 wrappers (CUDA graph mode), page_size=256
+[TP=2] block_length=4 L=256 ...
+  -> wallclock=134.008ms compute=9.483ms memory=0.897ms nccl=9.491ms sync/other=114.137ms
+[TP=2] block_length=4 L=1024 ...
+  -> wallclock=140.116ms compute=10.079ms memory=0.896ms nccl=13.924ms sync/other=115.216ms
+[TP=2] block_length=4 L=4096 ...
+  -> wallclock=142.440ms compute=12.255ms memory=0.899ms nccl=36.443ms sync/other=92.844ms
+[KVCache] Estimating 8,192 blocks (96.00 GiB) for up to 512 active sequences of length 4,096 tokens.
+[KVCache] Estimating 8,192 blocks (96.00 GiB) for up to 512 active sequences of length 4,096 tokens.
+[rank 0][KVCache] Allocated 3,176 blocks (37.22 GiB) based on peak memory usage.
+[rank 1][KVCache] Allocated 3,176 blocks (37.22 GiB) based on peak memory usage.
+[flashinfer] Created 128 wrappers (CUDA graph mode), page_size=256
+[flashinfer] Created 128 wrappers (CUDA graph mode), page_size=256
+[TP=2] block_length=64 L=256 ...
+  -> wallclock=148.047ms compute=16.205ms memory=1.448ms nccl=35.839ms sync/other=94.555ms
+[TP=2] block_length=64 L=1024 ...
+  -> wallclock=150.494ms compute=16.327ms memory=1.447ms nccl=40.185ms sync/other=92.535ms
+[TP=2] block_length=64 L=4096 ...
+  -> wallclock=153.646ms compute=18.837ms memory=1.453ms nccl=38.856ms sync/other=94.500ms
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/distributed/distributed_c10d.py:4876: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  warnings.warn(  # warn only once
+[rank done] wrote ./results/results_tp2_rank0.csv[rank done] wrote ./results/results_tp2_rank1.csv
+
+[rank0]:[W728 15:26:21.850138690 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+[rank1]:[W728 15:26:22.418717769 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+[rank0]:[W728 15:26:23.307384885 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())
+[rank1]:[W728 15:26:23.816977849 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())
+[W728 15:26:28.899717419 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())
+Done. CSVs in ./results/:
+-rw------- 1 fjy3ws csgrad 228120 Jul 28 15:26 ./results/kernel_breakdown_tp2_rank0.csv
+-rw------- 1 fjy3ws csgrad 228120 Jul 28 15:26 ./results/kernel_breakdown_tp2_rank1.csv
+-rw------- 1 fjy3ws csgrad    852 Jul 28 15:26 ./results/results_tp2_rank0.csv
+-rw------- 1 fjy3ws csgrad    850 Jul 28 15:26 ./results/results_tp2_rank1.csv

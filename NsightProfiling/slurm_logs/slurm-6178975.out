@@ -1,0 +1,14 @@
+[profile] llama3-decode b=1 in=32 out=0 decode_step=0
+==ERROR== Unable to write to file llama3_profile_b1_in32_out0_decode_step0_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llama3-decode b=1 in=32 out=32 decode_step=32
+==ERROR== Unable to write to file llama3_profile_b1_in32_out32_decode_step32_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llama3-decode b=1 in=32 out=96 decode_step=96
+==ERROR== Unable to write to file llama3_profile_b1_in32_out96_decode_step96_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llama3-decode b=1 in=32 out=224 decode_step=224
+==ERROR== Unable to write to file llama3_profile_b1_in32_out224_decode_step224_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llama3-decode b=1 in=32 out=480 decode_step=480
+==ERROR== Unable to write to file llama3_profile_b1_in32_out480_decode_step480_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llama3-decode b=1 in=32 out=992 decode_step=992
+==ERROR== Unable to write to file llama3_profile_b1_in32_out992_decode_step992_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llama3-decode b=1 in=32 out=2016 decode_step=2016
+==ERROR== Unable to write to file llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.

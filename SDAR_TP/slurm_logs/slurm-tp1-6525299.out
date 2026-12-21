@@ -1,0 +1,33 @@
+HF_HOME=/bigtemp/fjy3ws/huggingface_cache
+Allocated GPU (Slurm view): 0
+Node: serval06
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_processes` was set to a value of `1`
+	`--num_machines` was set to a value of `1`
+	`--mixed_precision` was set to a value of `'no'`
+	`--dynamo_backend` was set to a value of `'no'`
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[KVCache] Estimating 8,192 blocks (192.00 GiB) for up to 512 active sequences of length 4,096 tokens.
+[rank 0][KVCache] Allocated 206 blocks (4.83 GiB) based on peak memory usage.
+[flashinfer] Created 128 wrappers (CUDA graph mode), page_size=256
+[TP=1] block_length=4 L=256 ...
+  -> wallclock=120.292ms compute=26.690ms memory=1.298ms nccl=0.000ms sync/other=92.304ms
+[TP=1] block_length=4 L=1024 ...
+  -> wallclock=123.063ms compute=25.440ms memory=1.110ms nccl=0.000ms sync/other=96.513ms
+[TP=1] block_length=4 L=4096 ...
+  -> wallclock=126.618ms compute=22.429ms memory=0.966ms nccl=0.000ms sync/other=103.224ms
+[KVCache] Estimating 8,192 blocks (192.00 GiB) for up to 512 active sequences of length 4,096 tokens.
+[rank 0][KVCache] Allocated 207 blocks (4.85 GiB) based on peak memory usage.
+[flashinfer] Created 128 wrappers (CUDA graph mode), page_size=256
+[TP=1] block_length=32 L=256 ...
+  -> wallclock=129.183ms compute=67.031ms memory=5.392ms nccl=0.000ms sync/other=56.761ms
+[TP=1] block_length=32 L=1024 ...
+  -> wallclock=129.337ms compute=45.381ms memory=2.964ms nccl=0.000ms sync/other=80.993ms
+[TP=1] block_length=32 L=4096 ...
+slurmstepd: error: *** JOB 6525299 ON serval06 CANCELLED AT 2026-07-28T14:09:01 ***
+W0728 14:09:01.031000 995075 site-packages/torch/distributed/elastic/agent/server/api.py:725] Received 15 death signal, shutting down workers
+W0728 14:09:01.045000 995075 site-packages/torch/distributed/elastic/multiprocessing/api.py:908] Sending process 995151 closing signal SIGTERM

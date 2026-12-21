@@ -1,0 +1,25 @@
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] model=llada2 hf_id=inclusionAI/LLaDA2.1-mini dtype=bf16 device=cuda batch_size=8
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:17<02:05, 17.91s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:34<01:41, 16.88s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:47<01:16, 15.40s/it]Loading checkpoint shards:  50%|█████     | 4/8 [01:02<01:00, 15.07s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [01:16<00:44, 14.77s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [01:33<00:31, 15.52s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [01:46<00:14, 14.76s/it]Loading checkpoint shards: 100%|██████████| 8/8 [02:01<00:00, 14.85s/it]Loading checkpoint shards: 100%|██████████| 8/8 [02:01<00:00, 15.21s/it]
+[info] weights allocated: 30.279 GB (snapshot of cur_alloc post-load minus pre-load)
+[info] warming up...
+Traceback (most recent call last):
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 1105, in <module>
+    main()
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 972, in main
+    runner.warmup(args.batch_size)
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 630, in warmup
+    _ = self.model.generate(
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/bigtemp/fjy3ws/huggingface_cache/modules/transformers_modules/inclusionAI/LLaDA2_dot_1_hyphen_mini/20e64e2ad21644d0e5248586ed9c942cdd45de0f/modeling_llada2_moe.py", line 1348, in generate
+    x[:, :prompt_length] = input_ids.clone()
+    ~^^^^^^^^^^^^^^^^^^^
+RuntimeError: The expanded size of the tensor (1) must match the existing size (8) at non-singleton dimension 0.  Target sizes: [1, 16].  Tensor sizes: [8, 16]

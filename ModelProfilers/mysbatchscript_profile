@@ -1,0 +1,231 @@
+#!/bin/bash
+#SBATCH --job-name=profile
+#SBATCH --gres=gpu:1
+#SBATCH --constraint="h100_94gb"
+#SBATCH --mem=800000
+#SBATCH -n 1
+#SBATCH -t 24:00:00
+#SBATCH -p gpu
+#SBATCH --mail-type=begin,end
+#SBATCH --mail-user=fjy3ws@virginia.edu
+
+# Set your model name
+
+# OUTPUT_DIR="/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct"
+# MODEL_NAME="GSAI-ML/LLaDA-8B-Instruct"
+
+# OUTPUT_DIR="/bigtemp/fjy3ws/diffusion_models/Llama-3-8B-Instruct"
+# MODEL_NAME="meta-llama/Meta-Llama-3-8B-Instruct"
+
+# OUTPUT_DIR="/bigtemp/fjy3ws/diffusion_models/Llama-2-7b-hf"
+# MODEL_NAME="meta-llama/Llama-2-7b-hf"
+
+# OUTPUT_DIR="/bigtemp/fjy3ws/diffusion_models/Mistral-7B-v0.1"
+# MODEL_NAME="mistralai/Mistral-7B-v0.1"
+
+# OUTPUT_DIR="/bigtemp/fjy3ws/diffusion_models/Qwen2.5-7B-Instruct"
+# MODEL_NAME="Qwen/Qwen2.5-7B-Instruct"
+
+# OUTPUT_DIR="/bigtemp/fjy3ws/diffusion_models/Qwen/Qwen3.5-9B"
+# MODEL_NAME="Qwen/Qwen3.5-9B"
+
+# OUTPUT_DIR="/bigtemp/fjy3ws/diffusion_models/Llama-3-70B"
+# MODEL_NAME="meta-llama/Meta-Llama-3-70B"
+
+# OUTPUT_DIR="/bigtemp/fjy3ws/diffusion_models/Dream-v0-Instruct-7B"
+# MODEL_NAME="Dream-org/Dream-v0-Instruct-7B"
+
+# OUTPUT_DIR="/bigtemp/fjy3ws/diffusion_models/LLaDA2.0-flash"
+# HUB_MODEL_NAME="inclusionAI/LLaDA2.0-flash"
+# LOCAL_MODEL_DIR="/bigtemp/fjy3ws/diffusion_models/Local_Model_Hub/LLaDA2_0_flash"
+
+# OUTPUT_DIR="/bigtemp/fjy3ws/diffusion_models/LLaDA2.0-mini"
+# HUB_MODEL_NAME="inclusionAI/LLaDA2.0-mini"
+# LOCAL_MODEL_DIR="/bigtemp/fjy3ws/diffusion_models/Local_Model_Hub/LLaDA2_0_mini"
+
+# export HF_HOME=/bigtemp/fjy3ws/huggingface_cache
+# # Download to a local path with no dots to avoid Python import path issue with 'LLaDA2.0-mini'
+# /u/fjy3ws/.conda/envs/diffusion_model/bin/python -c "
+# from huggingface_hub import snapshot_download
+# import os
+# local_dir = '${LOCAL_MODEL_DIR}'
+# if not os.path.isfile(os.path.join(local_dir, 'config.json')):
+#     print('Downloading model to', local_dir)
+#     snapshot_download('${HUB_MODEL_NAME}', local_dir=local_dir)
+# else:
+#     print('Model already at', local_dir)
+# "
+# MODEL_NAME="${LOCAL_MODEL_DIR}"
+
+
+# Uncomment the scenario you want to run:
+# --input_lengths 128 256 512 1024 2048 3500 \
+# --output_lengths 128 256 512 1024 2048 \
+# --steps 128 256 512 1024 2048 \
+# --block_lengths 128 256 512 1024 2048 \\
+
+# # LLaDA-8B-Instruct (8B)
+# echo "Profile for LLaDA-8B-Instruct"
+# /u/fjy3ws/.conda/envs/diffusion_model/bin/python profile_llada.py \
+#     --model_name "$MODEL_NAME" \
+#     --batch_sizes 1 \
+#     --input_lengths 2048 \
+#     --output_lengths 128 \
+#     --steps 128 \
+#     --block_lengths 128 \
+#     --dtype bfloat16 \
+#     --output_dir "${OUTPUT_DIR}" \
+#     --use_flash_attention_2
+
+# # llama-3-8b-instruct (8B)
+# echo "Profile for llama-3-8b-instruct"
+# /u/fjy3ws/.conda/envs/diffusion_model/bin/python llm_profiler.py \
+#     --model_name "$MODEL_NAME" \
+#     --batch_sizes 1 \
+#     --input_lengths 128 256 512 1024 2048 3500 \
+#     --output_lengths 128 256 512 1024 2048 \
+#     --dtype bfloat16 \
+#     --output_dir "${OUTPUT_DIR}" \
+#     --use_flash_attention_2
+
+# # Mistral-7B-v0.1 (7B)
+# echo "Profile for Mistral-7B-v0.1"
+# /u/fjy3ws/.conda/envs/diffusion_model/bin/python llm_profiler.py \
+#     --model_name "$MODEL_NAME" \
+#     --batch_sizes 1 \
+#     --input_lengths 128 256 512 1024 2048 3500 \
+#     --output_lengths 128 256 512 1024 2048 \
+#     --dtype bfloat16 \
+#     --output_dir "${OUTPUT_DIR}" \
+#     --use_flash_attention_2
+
+# Qwen/Qwen2.5-7B-Instruct
+echo "Profile for Qwen/Qwen2.5-7B-Instruct"
+/u/fjy3ws/.conda/envs/diffusion_model/bin/python llm_profiler.py \
+    --model_name "$MODEL_NAME" \
+    --batch_sizes 1 \
+    --input_lengths 128 \
+    --output_lengths 2\
+    --dtype bfloat16 \
+    --output_dir "${OUTPUT_DIR}/quick_test" \
+    --use_flash_attention_2
+
+# # Qwen/Qwen3.5-9B
+# echo "Profile for Qwen/Qwen3.5-9B"
+# /u/fjy3ws/.conda/envs/diffusion_model/bin/python llm_profiler.py \
+#     --model_name "$MODEL_NAME" \
+#     --batch_sizes 1 \
+#     --input_lengths 128 \
+#     --output_lengths 2 \
+#     --dtype bfloat16 \
+#     --output_dir "${OUTPUT_DIR}/quick_test" \
+#     --use_flash_attention_2
+
+# Llama 3-70B
+# echo "Profile for Llama 3-70B"
+# /u/fjy3ws/.conda/envs/diffusion_model/bin/python llm_profiler.py \
+#     --model_name "$MODEL_NAME" \
+#     --batch_sizes 1 \
+#     --input_lengths 1024 \
+#     --output_lengths 1024 \
+#     --dtype bfloat16 \
+#     --use_device_map \
+#     --num_gpus 2 \
+#     --output_dir "${OUTPUT_DIR}" \
+#     --use_flash_attention_2
+
+# # LLaDA 2.0-flash (100B)
+# echo "Profile for LLaDA 2.0-flash (100B)"
+# /u/fjy3ws/.conda/envs/diffusion_model/bin/python profile_llada2.py \
+#     --model_name "$MODEL_NAME" \
+#     --batch_sizes 1 \
+#     --input_lengths 128 \
+#     --gen_lengths 128 \
+#     --steps 2 \
+#     --block_lengths 64 \
+#     --use_device_map \
+#     --num_gpus 2 \
+#     --dtype bfloat16 \
+#     --output_dir "${OUTPUT_DIR}/quick_test4GPUs"
+
+# LLaDA 2.0-flash (100B) with DeepSpeed
+# echo "Profile for LLaDA 2.0-flash (100B) with DeepSpeed"
+# deepspeed --num_gpus 4 profile_llada2.py \
+#     --use_deepspeed \
+#     --model_name "$MODEL_NAME" \
+#     --batch_sizes 1 \
+#     --input_lengths 128 \
+#     --gen_lengths 128 \
+#     --steps 2 \
+#     --block_lengths 64 \
+#     --dtype bfloat16 \
+#     --output_dir "${OUTPUT_DIR}/quick_test_deepspeed"
+    # --ds_inject_kernels
+    # --ds_inject_kernels enables DeepSpeed's fused attention kernels,
+    # which replace standard attention layers with DS-optimised versions.
+    # It works well on vanilla Llama/Qwen architectures,
+    # but LLaDA2's MoE routing or any other custom layers may mismatch and cause errors or silent wrong outputs.
+    # Leave it off until you've confirmed correctness, then benchmark with it on to see if it helps.
+
+# # LLaDA 2.1-mini (16B)
+# echo "Profile for LLaDA 2.0-mini (16B)"
+# /u/fjy3ws/.conda/envs/diffusion_model/bin/python profile_llada2.py \
+#     --model_name "$MODEL_NAME" \
+#     --batch_sizes 1 \
+#     --input_lengths 128 \
+#     --gen_lengths 128 \
+#     --steps 32 \
+#     --block_lengths 32 \
+#     --dtype bfloat16 \
+#     --output_dir "${OUTPUT_DIR}" \
+#     # run llada2 without --use_flash_attention_2
+#     # LLaDA2's masked diffusion inherently uses attention masks,
+#     # which Flash Attention 2 doesn't support.
+
+# # Dream-v0-Instruct-7B (7B)
+# echo "Profile for Dream-v0-Instruct-7B"
+# /u/fjy3ws/.conda/envs/diffusion_model/bin/python dream_profile.py \
+#     --model_name "$MODEL_NAME" \
+#     --batch_sizes 1 \
+#     --input_lengths 128 256 512 1024 2048 3500 \
+#     --max_new_tokens 128 256 512 1024 2048 \
+#     --steps 128 256 512 1024 2048 \
+#     --dtype bfloat16 \
+#     --alg entropy \
+#     --alg_temp 0.0 \
+#     --output_dir "${OUTPUT_DIR}" \
+#     --use_flash_attention_2 \
+#     --max_seq_len 2048
+
+
+# ==================== SCENARIO : Batch Size Scaling ====================
+# Test how performance scales with batch size
+# echo "Scenario : Batch Size Scaling"
+# /u/fjy3ws/.conda/envs/diffusion_model/bin/python llm_profiler.py \
+#     --model_name "$MODEL_NAME" \
+#     --batch_sizes 1 2 4 8 16 \
+#     --input_lengths 512 \
+#     --output_lengths 128 \
+#     --output_dir "${OUTPUT_DIR}/batch_scaling"
+
+# ==================== SCENARIO : Comprehensive Grid Search ====================
+# Profile many combinations for complete analysis
+# echo "Scenario : Comprehensive Grid Search (36 configurations)"
+# /u/fjy3ws/.conda/envs/diffusion_model/bin/python llm_profiler.py \
+#     --model_name "$MODEL_NAME" \
+#     --batch_sizes 1 2 4 8 \
+#     --input_lengths 128 512 1024 \
+#     --output_lengths 128 256 512 \
+#     --output_dir "${OUTPUT_DIR}/comprehensive"
+
+# ==================== SCENARIO : Multi-GPU Profiling ====================
+# Test model parallelism across multiple GPUs
+# echo "Scenario : Multi-GPU Profiling (2 GPUs)"
+# /u/fjy3ws/.conda/envs/diffusion_model/bin/python llm_profiler.py \
+#     --model_name "$MODEL_NAME" \
+#     --batch_sizes 1 4 8 \
+#     --input_lengths 512 1024 \
+#     --output_lengths 256 \
+#     --use_device_map \
+#     --num_gpus 2 \
+#     --output_dir "${OUTPUT_DIR}/multigpu"

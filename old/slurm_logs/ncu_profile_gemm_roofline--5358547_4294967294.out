@@ -1,0 +1,15 @@
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:20<01:40, 20.16s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:50<01:43, 25.93s/it]Loading checkpoint shards:  50%|█████     | 3/6 [01:19<01:22, 27.65s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [01:49<00:57, 28.55s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [02:19<00:28, 28.93s/it]Loading checkpoint shards: 100%|██████████| 6/6 [02:41<00:00, 26.65s/it]Loading checkpoint shards: 100%|██████████| 6/6 [02:41<00:00, 26.93s/it]
+==PROF== Connected to process 1064966 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Warming up...
+Warmed up.
+Starting profile...
+Stopping profile...
+
+--------------------------------------------------
+==PROF== Disconnected from process 1064966
+==WARNING== No kernels were profiled.
+==WARNING== Note that specified NVTX include expressions match only start/end ranges.
+==WARNING== Refer https://docs.nvidia.com/nsight-compute/NsightComputeCli/index.html#nvtx-filtering for NVTX Filtering usage.

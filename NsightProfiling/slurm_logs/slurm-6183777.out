@@ -1,0 +1,398 @@
+[profile] llada21-mini b=1 in=32 out=0 block=32
+==PROF== Connected to process 2707362 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 32
+  output_len     : 0
+  block_length   : 32
+  num_blocks     : 0
+  profile_mode   : single-step
+  target_block   : -1  (seq_len seen by model = 32)
+  captured step  : first diffusion step of target block
+
+  NOTE: In block-diffusion, each block processes a different
+  sequence length:
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:56<06:32, 56.08s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [01:34<04:33, 45.58s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [02:17<03:41, 44.39s/it]Loading checkpoint shards:  50%|█████     | 4/8 [03:03<03:00, 45.19s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [04:13<02:42, 54.14s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [04:56<01:40, 50.16s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [05:37<00:47, 47.38s/it]Loading checkpoint shards: 100%|██████████| 8/8 [06:21<00:00, 46.18s/it]Loading checkpoint shards: 100%|██████████| 8/8 [06:21<00:00, 47.67s/it]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=-1, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block -1, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block -1, first step)
+[profiler] Warning: profiler markers were never triggered. This should not happen — please file a bug.
+[timing] Average latency: 0.77 ms  (single-step (block -1, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 2707362
+==WARNING== No kernels were profiled.
+[profile] llada21-mini b=1 in=32 out=32 block=32
+==PROF== Connected to process 2714732 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 32
+  output_len     : 32
+  block_length   : 32
+  num_blocks     : 1
+  profile_mode   : single-step
+  target_block   : 0  (seq_len seen by model = 64)
+  captured step  : first diffusion step of target block
+
+  NOTE: In block-diffusion, each block processes a different
+  sequence length:
+    block   0  seq_len = 64  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:10,  1.56s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:07,  1.27s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:05,  1.17s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:04<00:04,  1.12s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:05<00:03,  1.10s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:06<00:02,  1.09s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:07<00:01,  1.07s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:08<00:00,  1.06s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:08<00:00,  1.12s/it]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=0, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 0, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 0, first step)
+[profiler] cudaProfilerStart — block 0, first diffusion step  (seq_len = 64)
+[profiler] cudaProfilerStop  — captured 1 forward pass.
+[profiler] Exiting generation loop early — target block 0 captured.
+[timing] Average latency: 12792994.03 ms  (single-step (block 0, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 2714732
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory.ncu-rep
+[profile] llada21-mini b=1 in=32 out=96 block=32
+==PROF== Connected to process 2911812 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 32
+  output_len     : 96
+  block_length   : 32
+  num_blocks     : 3
+  profile_mode   : single-step
+  target_block   : 2  (seq_len seen by model = 128)
+  captured step  : first diffusion step of target block
+
+  NOTE: In block-diffusion, each block processes a different
+  sequence length:
+    block   0  seq_len = 64
+    block   1  seq_len = 96
+    block   2  seq_len = 128  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:09,  1.30s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.05s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:04,  1.03it/s]Loading checkpoint shards:  50%|█████     | 4/8 [00:03<00:03,  1.07it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.10it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.11it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.07it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=2, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 2, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 2, first step)
+[profiler] cudaProfilerStart — block 2, first diffusion step  (seq_len = 128)
+[profiler] cudaProfilerStop  — captured 1 forward pass.
+[profiler] Exiting generation loop early — target block 2 captured.
+[timing] Average latency: 19243116.92 ms  (single-step (block 2, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 2911812
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory.ncu-rep
+[profile] llada21-mini b=1 in=32 out=224 block=32
+==PROF== Connected to process 3133266 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 32
+  output_len     : 224
+  block_length   : 32
+  num_blocks     : 7
+  profile_mode   : single-step
+  target_block   : 6  (seq_len seen by model = 256)
+  captured step  : first diffusion step of target block
+
+  NOTE: In block-diffusion, each block processes a different
+  sequence length:
+    block   0  seq_len = 64
+    block   1  seq_len = 96
+    block   2  seq_len = 128
+    block   3  seq_len = 160
+    block   4  seq_len = 192
+    block   5  seq_len = 224
+    block   6  seq_len = 256  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:08,  1.27s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.04s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:04,  1.04it/s]Loading checkpoint shards:  50%|█████     | 4/8 [00:03<00:03,  1.08it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.11it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.12it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.13it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.14it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.09it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=6, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 6, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 6, first step)
+[profiler] cudaProfilerStart — block 6, first diffusion step  (seq_len = 256)
+[profiler] cudaProfilerStop  — captured 1 forward pass.
+[profiler] Exiting generation loop early — target block 6 captured.
+[timing] Average latency: 11664734.15 ms  (single-step (block 6, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 3133266
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory.ncu-rep
+[profile] llada21-mini b=1 in=32 out=480 block=32
+==PROF== Connected to process 3234460 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 32
+  output_len     : 480
+  block_length   : 32
+  num_blocks     : 15
+  profile_mode   : single-step
+  target_block   : 14  (seq_len seen by model = 512)
+  captured step  : first diffusion step of target block
+
+  NOTE: In block-diffusion, each block processes a different
+  sequence length:
+    block   0  seq_len = 64
+    block   1  seq_len = 96
+    block   2  seq_len = 128
+    block   3  seq_len = 160
+    block   4  seq_len = 192
+    block   5  seq_len = 224
+    block   6  seq_len = 256
+    block   7  seq_len = 288
+    block   8  seq_len = 320
+    block   9  seq_len = 352
+    block  10  seq_len = 384
+    block  11  seq_len = 416
+    block  12  seq_len = 448
+    block  13  seq_len = 480
+    block  14  seq_len = 512  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:08,  1.28s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.04s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:04,  1.03it/s]Loading checkpoint shards:  50%|█████     | 4/8 [00:03<00:03,  1.07it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.09it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.11it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.13it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.08it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=14, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 14, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 14, first step)
+[profiler] cudaProfilerStart — block 14, first diffusion step  (seq_len = 512)
+[profiler] cudaProfilerStop  — captured 1 forward pass.
+[profiler] Exiting generation loop early — target block 14 captured.
+[timing] Average latency: 6305216.95 ms  (single-step (block 14, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 3234460
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory.ncu-rep
+[profile] llada21-mini b=1 in=32 out=992 block=32
+==PROF== Connected to process 3324070 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 32
+  output_len     : 992
+  block_length   : 32
+  num_blocks     : 31
+  profile_mode   : single-step
+  target_block   : 30  (seq_len seen by model = 1024)
+  captured step  : first diffusion step of target block
+
+  NOTE: In block-diffusion, each block processes a different
+  sequence length:
+    block   0  seq_len = 64
+    block   1  seq_len = 96
+    block   2  seq_len = 128
+    block   3  seq_len = 160
+    block   4  seq_len = 192
+    block   5  seq_len = 224
+    block   6  seq_len = 256
+    block   7  seq_len = 288
+    block   8  seq_len = 320
+    block   9  seq_len = 352
+    block  10  seq_len = 384
+    block  11  seq_len = 416
+    block  12  seq_len = 448
+    block  13  seq_len = 480
+    block  14  seq_len = 512
+    block  15  seq_len = 544
+    block  16  seq_len = 576
+    block  17  seq_len = 608
+    block  18  seq_len = 640
+    block  19  seq_len = 672
+    block  20  seq_len = 704
+    block  21  seq_len = 736
+    block  22  seq_len = 768
+    block  23  seq_len = 800
+    block  24  seq_len = 832
+    block  25  seq_len = 864
+    block  26  seq_len = 896
+    block  27  seq_len = 928
+    block  28  seq_len = 960
+    block  29  seq_len = 992
+    block  30  seq_len = 1024  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:08,  1.27s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.04s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:04,  1.03it/s]Loading checkpoint shards:  50%|█████     | 4/8 [00:03<00:03,  1.08it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.10it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.11it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.13it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.14it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.08it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=30, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 30, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 30, first step)
+[profiler] cudaProfilerStart — block 30, first diffusion step  (seq_len = 1024)
+[profiler] cudaProfilerStop  — captured 1 forward pass.
+[profiler] Exiting generation loop early — target block 30 captured.
+[timing] Average latency: 6422841.52 ms  (single-step (block 30, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 3324070
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory.ncu-rep
+[profile] llada21-mini b=1 in=32 out=2016 block=32
+==PROF== Connected to process 3411142 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 32
+  output_len     : 2016
+  block_length   : 32
+  num_blocks     : 63
+  profile_mode   : single-step
+  target_block   : 62  (seq_len seen by model = 2048)
+  captured step  : first diffusion step of target block
+
+  NOTE: In block-diffusion, each block processes a different
+  sequence length:
+    block   0  seq_len = 64
+    block   1  seq_len = 96
+    block   2  seq_len = 128
+    block   3  seq_len = 160
+    block   4  seq_len = 192
+    block   5  seq_len = 224
+    block   6  seq_len = 256
+    block   7  seq_len = 288
+    block   8  seq_len = 320
+    block   9  seq_len = 352
+    block  10  seq_len = 384
+    block  11  seq_len = 416
+    block  12  seq_len = 448
+    block  13  seq_len = 480
+    block  14  seq_len = 512
+    block  15  seq_len = 544
+    block  16  seq_len = 576
+    block  17  seq_len = 608
+    block  18  seq_len = 640
+    block  19  seq_len = 672
+    block  20  seq_len = 704
+    block  21  seq_len = 736
+    block  22  seq_len = 768
+    block  23  seq_len = 800
+    block  24  seq_len = 832
+    block  25  seq_len = 864
+    block  26  seq_len = 896
+    block  27  seq_len = 928
+    block  28  seq_len = 960
+    block  29  seq_len = 992
+    block  30  seq_len = 1024
+    block  31  seq_len = 1056
+    block  32  seq_len = 1088
+    block  33  seq_len = 1120
+    block  34  seq_len = 1152
+    block  35  seq_len = 1184
+    block  36  seq_len = 1216
+    block  37  seq_len = 1248
+    block  38  seq_len = 1280
+    block  39  seq_len = 1312
+    block  40  seq_len = 1344
+    block  41  seq_len = 1376
+    block  42  seq_len = 1408
+    block  43  seq_len = 1440
+    block  44  seq_len = 1472
+    block  45  seq_len = 1504
+    block  46  seq_len = 1536
+    block  47  seq_len = 1568
+    block  48  seq_len = 1600
+    block  49  seq_len = 1632
+    block  50  seq_len = 1664
+    block  51  seq_len = 1696
+    block  52  seq_len = 1728
+    block  53  seq_len = 1760
+    block  54  seq_len = 1792
+    block  55  seq_len = 1824
+    block  56  seq_len = 1856
+    block  57  seq_len = 1888
+    block  58  seq_len = 1920
+    block  59  seq_len = 1952
+    block  60  seq_len = 1984
+    block  61  seq_len = 2016
+    block  62  seq_len = 2048  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:08,  1.26s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.04s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:04,  1.03it/s]Loading checkpoint shards:  50%|█████     | 4/8 [00:03<00:03,  1.08it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.10it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.11it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.08it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=62, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 62, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 62, first step)
+[profiler] cudaProfilerStart — block 62, first diffusion step  (seq_len = 2048)
+[profiler] cudaProfilerStop  — captured 1 forward pass.
+[profiler] Exiting generation loop early — target block 62 captured.
+[timing] Average latency: 7295029.10 ms  (single-step (block 62, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 3411142
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory.ncu-rep

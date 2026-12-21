@@ -1,0 +1,89 @@
+abe6fq
+ahk2dn
+as8hu
+atk9sb
+bgc9yp
+bmz5ds
+byd5ur
+dda7pk
+duh6ae
+dxj2ut
+ewe4gy
+ewe4gy_huggingface
+ewe4gy_torch_home
+ewe4gy_vllm_cache
+fjy3ws
+fkm5yp
+fzv6en
+hhu4zu
+hqr4gx
+jht9sy
+jrg4wx
+jrp5td
+jrs6qe
+kdt3jq
+keg9ve
+mpc5ya
+mzw2cu
+ncd9cf
+ngx6sg
+njs4nu
+nkp2mr
+nkw3mr
+qgg5se
+qux3ac
+qxc4fh
+rge3gq
+rhm4nj
+rry4fg
+rsq3ta
+sgr4vf
+ss7mu
+szq2sj
+torch_compile_debug
+trv3px
+tsx4zn
+wds8wd
+wff7ad
+wff7ad_math_300perlevel
+wff7ad_math_40perlevel
+wjq8vw
+xna8aw
+xtc9nt
+xtu4kp
+yc4dx
+zgr3et
+zqe3cg
+zur3hn
+[info] benchmarking llada2.1-mini (inclusionAI/LLaDA2.1-mini)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] inclusionAI/LLaDA2.1-mini (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:06<00:45,  6.51s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:12<00:37,  6.23s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:18<00:30,  6.15s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:30<00:33,  8.33s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:36<00:22,  7.67s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:43<00:14,  7.22s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:49<00:06,  6.94s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:55<00:00,  6.76s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:55<00:00,  6.98s/it]
+[warn] pynvml unavailable, GPU util will not be sampled: No module named 'pynvml'
+[run] model=llada2.1-mini bs=1 in=1024 out=1024 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 233315.56 ms
+[iter 2/10] 233288.74 ms
+[iter 3/10] 233136.84 ms
+[iter 4/10] 233104.43 ms
+[iter 5/10] 233572.99 ms
+[iter 6/10] 233366.35 ms
+[iter 7/10] 233367.12 ms
+[iter 8/10] 233751.85 ms
+[iter 9/10] 233907.52 ms
+[iter 10/10] 235627.39 ms
+[run] model=llada2.1-mini bs=2 in=1024 out=1024 warmup=3 iters=10
+[error] bs=2 in=1024 out=1024: RuntimeError: The expanded size of the tensor (1) must match the existing size (2) at non-singleton dimension 0.  Target sizes: [1, 1024].  Tensor sizes: [2, 1024]
+[run] model=llada2.1-mini bs=4 in=1024 out=1024 warmup=3 iters=10
+[error] bs=4 in=1024 out=1024: RuntimeError: The expanded size of the tensor (1) must match the existing size (4) at non-singleton dimension 0.  Target sizes: [1, 1024].  Tensor sizes: [4, 1024]
+[run] model=llada2.1-mini bs=8 in=1024 out=1024 warmup=3 iters=10
+[error] bs=8 in=1024 out=1024: RuntimeError: The expanded size of the tensor (1) must match the existing size (8) at non-singleton dimension 0.  Target sizes: [1, 1024].  Tensor sizes: [8, 1024]
+[run] model=llada2.1-mini bs=16 in=1024 out=1024 warmup=3 iters=10
+[error] bs=16 in=1024 out=1024: RuntimeError: The expanded size of the tensor (1) must match the existing size (16) at non-singleton dimension 0.  Target sizes: [1, 1024].  Tensor sizes: [16, 1024]
+[run] model=llada2.1-mini bs=32 in=1024 out=1024 warmup=3 iters=10
+[error] bs=32 in=1024 out=1024: RuntimeError: The expanded size of the tensor (1) must match the existing size (32) at non-singleton dimension 0.  Target sizes: [1, 1024].  Tensor sizes: [32, 1024]
+[csv] wrote 1 rows -> profile_out/results_llada2.1-mini_batch_20260505_143537.csv
+[done]

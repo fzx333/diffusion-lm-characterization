@@ -1,0 +1,10 @@
+model,batch_size,input_length,output_length,steps,block_size,dram_throughput_pct,compute_throughput_pct
+llada,1,1024,1024,8,1,20.3226,38.2164
+llada,1,1024,1024,8,4,20.3146,38.1883
+llada,1,1024,1024,8,16,20.3924,38.2101
+llada,1,1024,1024,8,64,20.337,38.2379
+llada,1,1024,1024,8,256,20.3298,38.2305
+llada,1,1024,1024,8,1024,20.3627,38.2872
+llada21_mini,1,1024,1024,1,1,13.7252,9.3748
+llada21_mini,1,1024,1024,1,4,12.54,7.6313
+llada21_mini,1,1024,1024,1,32,13.1406,8.7792

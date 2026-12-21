@@ -1,0 +1,76 @@
+Found 3 trace file(s) in: /bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/traces
+Output directory: /bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/nnlayerbreakdown
+
+
+Processing: llada_8b_instruct_bs1_in1024_out1024_steps1024_blk1024_bfloat16.json
+Loading trace: /bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/traces/llada_8b_instruct_bs1_in1024_out1024_steps1024_blk1024_bfloat16.json
+Total events: 23275280
+  python_functions : 7650572
+  cpu_ops          : 6303796
+  kernel launches  : 1410058 (cuda_runtime + cuda_driver)
+  gpu kernels      : 1410058
+  External ids with GPU kernels: 1403914
+  Inferred main tid: 3685569
+  Layer-type python_function events found: 462848
+
+Analysis written to: /bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/nnlayerbreakdown/llada_8b_instruct_bs1_in1024_out1024_steps1024_blk1024_bfloat16_nnlayer.json
+
+=== Summary ===
+  Linear                invocations=230400  cpu=10690.12 ms  gpu=59196.66 ms  unique_kernel_types=2
+  Attention             invocations=32768  cpu=15058.96 ms  gpu=32130.83 ms  unique_kernel_types=8
+  RotaryEmbedding       invocations=32768  cpu= 9647.38 ms  gpu=16926.81 ms  unique_kernel_types=6
+  RMSLayerNorm          invocations=66560  cpu= 9784.55 ms  gpu=11400.24 ms  unique_kernel_types=8
+  SiLU                  invocations=32768  cpu=  614.66 ms  gpu= 1338.95 ms  unique_kernel_types=1
+  Embedding             invocations=1024  cpu=   92.94 ms  gpu=    9.71 ms  unique_kernel_types=1
+  Dropout               invocations=66560  cpu=  217.36 ms  gpu=    0.00 ms  unique_kernel_types=0
+
+Processing: llada_8b_instruct_bs1_in128_out2048_steps2048_blk2048_bfloat16.json
+Loading trace: /bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/traces/llada_8b_instruct_bs1_in128_out2048_steps2048_blk2048_bfloat16.json
+Total events: 46550074
+  python_functions : 15300887
+  cpu_ops          : 12607540
+  kernel launches  : 2820106 (cuda_runtime + cuda_driver)
+  gpu kernels      : 2820106
+  External ids with GPU kernels: 2746694
+  Inferred main tid: 2087363
+  Layer-type python_function events found: 925696
+
+Analysis written to: /bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/nnlayerbreakdown/llada_8b_instruct_bs1_in128_out2048_steps2048_blk2048_bfloat16_nnlayer.json
+
+=== Summary ===
+  Linear                invocations=460800  cpu=32720.44 ms  gpu=131015.48 ms  unique_kernel_types=2
+  Attention             invocations=65536  cpu=46857.55 ms  gpu=73917.86 ms  unique_kernel_types=8
+  RotaryEmbedding       invocations=65536  cpu=30051.56 ms  gpu=35186.89 ms  unique_kernel_types=6
+  RMSLayerNorm          invocations=133120  cpu=29372.06 ms  gpu=23818.49 ms  unique_kernel_types=8
+  SiLU                  invocations=65536  cpu= 2021.35 ms  gpu= 2777.72 ms  unique_kernel_types=1
+  Embedding             invocations=2048  cpu=  282.12 ms  gpu=   19.31 ms  unique_kernel_types=1
+  Dropout               invocations=133120  cpu=  649.33 ms  gpu=    0.00 ms  unique_kernel_types=0
+
+Processing: llada_8b_instruct_bs1_in2048_out128_steps128_blk128_bfloat16.json
+Loading trace: /bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/traces/llada_8b_instruct_bs1_in2048_out128_steps128_blk128_bfloat16.json
+Total events: 2910186
+  python_functions : 956900
+  cpu_ops          : 788020
+  kernel launches  : 176266 (cuda_runtime + cuda_driver)
+  gpu kernels      : 176266
+  External ids with GPU kernels: 175498
+  Inferred main tid: 2639265
+  Layer-type python_function events found: 57856
+
+Analysis written to: /bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/nnlayerbreakdown/llada_8b_instruct_bs1_in2048_out128_steps128_blk128_bfloat16_nnlayer.json
+
+=== Summary ===
+  Linear                invocations=28800  cpu= 1472.56 ms  gpu= 8607.66 ms  unique_kernel_types=2
+  Attention             invocations=4096  cpu= 2013.16 ms  gpu= 4683.86 ms  unique_kernel_types=8
+  RotaryEmbedding       invocations=4096  cpu= 1280.65 ms  gpu= 2221.53 ms  unique_kernel_types=6
+  RMSLayerNorm          invocations=8320  cpu= 1260.57 ms  gpu= 1497.43 ms  unique_kernel_types=8
+  SiLU                  invocations=4096  cpu=   82.32 ms  gpu=  175.80 ms  unique_kernel_types=1
+  Embedding             invocations= 128  cpu=   13.42 ms  gpu=    1.25 ms  unique_kernel_types=1
+  Dropout               invocations=8320  cpu=   29.16 ms  gpu=    0.00 ms  unique_kernel_types=0
+
+============================================================
+Done.
+  Processed : 3
+  Skipped   : 0  (output already existed)
+  Failed    : 0
+============================================================

@@ -1,0 +1,33 @@
+Found 1 trace file(s) in: /bigtemp/fjy3ws/diffusion_models/Dream-v0-Instruct-7B/traces
+Output directory: /bigtemp/fjy3ws/diffusion_models/Dream-v0-Instruct-7B/nnlayerbreakdown
+
+
+Processing: dream_v0_instruct_7b_bs1_in1024_out1024_steps1024_bfloat16_entropy.json
+Loading trace: /bigtemp/fjy3ws/diffusion_models/Dream-v0-Instruct-7B/traces/dream_v0_instruct_7b_bs1_in1024_out1024_steps1024_bfloat16_entropy.json
+Total events: 19479047
+  python_functions : 4339917
+  cpu_ops          : 5856217
+  kernel launches  : 1346145 (cuda_runtime + cuda_driver)
+  gpu kernels      : 1347169
+  External ids with GPU kernels: 1321966
+  Inferred main tid: 2146881
+  DreamDecoderLayer invocations: 28672
+
+Analysis written to: /bigtemp/fjy3ws/diffusion_models/Dream-v0-Instruct-7B/nnlayerbreakdown/dream_v0_instruct_7b_bs1_in1024_out1024_steps1024_bfloat16_entropy_nnlayer.json
+
+=== Summary ===
+  DreamRMSNorm          invocations=57344  cpu=7045.79 ms  gpu=8238.74 ms  unique_kernel_types=8
+  Attention_QKV         invocations=86016  cpu=3739.75 ms  gpu=4608.87 ms  unique_kernel_types=2
+  Attention_Core        invocations=28672  cpu=12723.67 ms  gpu=18666.32 ms  unique_kernel_types=6
+  Attention_OProj       invocations=28672  cpu=1679.93 ms  gpu=3617.36 ms  unique_kernel_types=1
+  Residual              invocations=57344  cpu= 623.86 ms  gpu= 835.83 ms  unique_kernel_types=1
+  MLP_Gate              invocations=28672  cpu=1573.00 ms  gpu=15085.49 ms  unique_kernel_types=1
+  SiLUActivation        invocations=28672  cpu= 536.54 ms  gpu=1695.80 ms  unique_kernel_types=1
+  MLP_UpDown            invocations=57344  cpu=2427.67 ms  gpu=32559.60 ms  unique_kernel_types=2
+
+============================================================
+Done.
+  Processed : 1
+  Skipped   : 0  (output already existed)
+  Failed    : 0
+============================================================

@@ -1,0 +1,885 @@
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:18<01:31, 18.20s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:43<01:29, 22.38s/it]Loading checkpoint shards:  50%|█████     | 3/6 [01:09<01:11, 23.92s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [01:34<00:49, 24.52s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [01:59<00:24, 24.72s/it]Loading checkpoint shards: 100%|██████████| 6/6 [02:17<00:00, 22.49s/it]Loading checkpoint shards: 100%|██████████| 6/6 [02:17<00:00, 22.99s/it]
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=128, steps=1, block_len=128, gen_len=128
+[SKIP] LLaDA-8B-Instruct_b1_in128_steps1_blk128_gen128_bf16 (trace already exists)
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=128, steps=1, block_len=1024, gen_len=1024
+[SKIP] LLaDA-8B-Instruct_b1_in128_steps1_blk1024_gen1024_bf16 (trace already exists)
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=128, steps=1, block_len=2048, gen_len=2048
+[SKIP] LLaDA-8B-Instruct_b1_in128_steps1_blk2048_gen2048_bf16 (trace already exists)
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=128, steps=2, block_len=128, gen_len=128
+[SKIP] LLaDA-8B-Instruct_b1_in128_steps2_blk128_gen128_bf16 (trace already exists)
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=128, steps=2, block_len=1024, gen_len=1024
+[SKIP] LLaDA-8B-Instruct_b1_in128_steps2_blk1024_gen1024_bf16 (trace already exists)
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=128, steps=2, block_len=2048, gen_len=2048
+[SKIP] LLaDA-8B-Instruct_b1_in128_steps2_blk2048_gen2048_bf16 (trace already exists)
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=128, steps=128, block_len=128, gen_len=128
+[SKIP] LLaDA-8B-Instruct_b1_in128_steps128_blk128_gen128_bf16 (trace already exists)
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=128, steps=128, block_len=1024, gen_len=1024
+[SKIP] LLaDA-8B-Instruct_b1_in128_steps128_blk1024_gen1024_bf16 (trace already exists)
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=128, steps=128, block_len=2048, gen_len=2048
+[SKIP] LLaDA-8B-Instruct_b1_in128_steps128_blk2048_gen2048_bf16 (trace already exists)
+--------------------------------------------------
+[SKIP] steps 1024 > gen_len 128
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=128, steps=1024, block_len=1024, gen_len=1024
+[SKIP] LLaDA-8B-Instruct_b1_in128_steps1024_blk1024_gen1024_bf16 (trace already exists)
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=128, steps=1024, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b1_in128_steps1024_blk2048_gen2048_bf16
+wall=118.1634s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in128_steps1024_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 2048 > gen_len 128
+[SKIP] steps 2048 > gen_len 1024
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=128, steps=2048, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b1_in128_steps2048_blk2048_gen2048_bf16
+wall=236.4100s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in128_steps2048_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=1024, steps=1, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b1_in1024_steps1_blk128_gen128_bf16
+wall=0.0610s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in1024_steps1_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=1024, steps=1, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b1_in1024_steps1_blk1024_gen1024_bf16
+wall=0.0999s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in1024_steps1_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=1024, steps=1, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b1_in1024_steps1_blk2048_gen2048_bf16
+wall=0.1548s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in1024_steps1_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=1024, steps=2, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b1_in1024_steps2_blk128_gen128_bf16
+wall=0.1117s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in1024_steps2_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=1024, steps=2, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b1_in1024_steps2_blk1024_gen1024_bf16
+wall=0.1990s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in1024_steps2_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=1024, steps=2, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b1_in1024_steps2_blk2048_gen2048_bf16
+wall=0.3092s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in1024_steps2_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=1024, steps=128, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b1_in1024_steps128_blk128_gen128_bf16
+wall=7.3897s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in1024_steps128_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=1024, steps=128, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b1_in1024_steps128_blk1024_gen1024_bf16
+wall=13.1776s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in1024_steps128_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=1024, steps=128, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b1_in1024_steps128_blk2048_gen2048_bf16
+wall=20.8554s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in1024_steps128_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 1024 > gen_len 128
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=1024, steps=1024, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b1_in1024_steps1024_blk1024_gen1024_bf16
+wall=106.3988s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in1024_steps1024_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=1024, steps=1024, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b1_in1024_steps1024_blk2048_gen2048_bf16
+wall=166.6215s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in1024_steps1024_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 2048 > gen_len 128
+[SKIP] steps 2048 > gen_len 1024
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=1024, steps=2048, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b1_in1024_steps2048_blk2048_gen2048_bf16
+wall=334.7113s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in1024_steps2048_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=2048, steps=1, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b1_in2048_steps1_blk128_gen128_bf16
+wall=93.4241s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in2048_steps1_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=2048, steps=1, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b1_in2048_steps1_blk1024_gen1024_bf16
+wall=0.1547s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in2048_steps1_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=2048, steps=1, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b1_in2048_steps1_blk2048_gen2048_bf16
+wall=0.2116s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in2048_steps1_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=2048, steps=2, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b1_in2048_steps2_blk128_gen128_bf16
+wall=0.2216s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in2048_steps2_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=2048, steps=2, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b1_in2048_steps2_blk1024_gen1024_bf16
+wall=0.3112s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in2048_steps2_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=2048, steps=2, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b1_in2048_steps2_blk2048_gen2048_bf16
+wall=0.4258s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in2048_steps2_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=2048, steps=128, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b1_in2048_steps128_blk128_gen128_bf16
+wall=14.6744s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in2048_steps128_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=2048, steps=128, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b1_in2048_steps128_blk1024_gen1024_bf16
+wall=20.8172s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in2048_steps128_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=2048, steps=128, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b1_in2048_steps128_blk2048_gen2048_bf16
+wall=28.5447s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in2048_steps128_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 1024 > gen_len 128
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=2048, steps=1024, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b1_in2048_steps1024_blk1024_gen1024_bf16
+wall=167.0761s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in2048_steps1024_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=2048, steps=1024, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b1_in2048_steps1024_blk2048_gen2048_bf16
+wall=228.7636s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in2048_steps1024_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 2048 > gen_len 128
+[SKIP] steps 2048 > gen_len 1024
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=1, in_len=2048, steps=2048, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b1_in2048_steps2048_blk2048_gen2048_bf16
+wall=457.2384s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b1_in2048_steps2048_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=128, steps=1, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b2_in128_steps1_blk128_gen128_bf16
+wall=100.7898s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in128_steps1_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=128, steps=1, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b2_in128_steps1_blk1024_gen1024_bf16
+wall=0.1106s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in128_steps1_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=128, steps=1, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b2_in128_steps1_blk2048_gen2048_bf16
+wall=0.2145s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in128_steps1_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=128, steps=2, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b2_in128_steps2_blk128_gen128_bf16
+wall=0.0756s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in128_steps2_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=128, steps=2, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b2_in128_steps2_blk1024_gen1024_bf16
+wall=0.2209s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in128_steps2_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=128, steps=2, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b2_in128_steps2_blk2048_gen2048_bf16
+wall=0.4283s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in128_steps2_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=128, steps=128, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b2_in128_steps128_blk128_gen128_bf16
+wall=4.6596s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in128_steps128_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=128, steps=128, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b2_in128_steps128_blk1024_gen1024_bf16
+wall=14.6008s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in128_steps128_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=128, steps=128, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b2_in128_steps128_blk2048_gen2048_bf16
+wall=28.8219s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in128_steps128_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 1024 > gen_len 128
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=128, steps=1024, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b2_in128_steps1024_blk1024_gen1024_bf16
+wall=117.2968s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in128_steps1024_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=128, steps=1024, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b2_in128_steps1024_blk2048_gen2048_bf16
+wall=229.9844s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in128_steps1024_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 2048 > gen_len 128
+[SKIP] steps 2048 > gen_len 1024
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=128, steps=2048, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b2_in128_steps2048_blk2048_gen2048_bf16
+wall=461.9222s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in128_steps2048_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=1024, steps=1, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b2_in1024_steps1_blk128_gen128_bf16
+wall=118.2780s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in1024_steps1_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=1024, steps=1, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b2_in1024_steps1_blk1024_gen1024_bf16
+wall=0.1968s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in1024_steps1_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=1024, steps=1, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b2_in1024_steps1_blk2048_gen2048_bf16
+wall=0.3060s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in1024_steps1_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=1024, steps=2, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b2_in1024_steps2_blk128_gen128_bf16
+wall=0.2195s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in1024_steps2_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=1024, steps=2, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b2_in1024_steps2_blk1024_gen1024_bf16
+wall=0.3907s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in1024_steps2_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=1024, steps=2, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b2_in1024_steps2_blk2048_gen2048_bf16
+wall=0.6294s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in1024_steps2_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=1024, steps=128, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b2_in1024_steps128_blk128_gen128_bf16
+wall=14.2184s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in1024_steps128_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=1024, steps=128, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b2_in1024_steps128_blk1024_gen1024_bf16
+wall=25.8967s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in1024_steps128_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=1024, steps=128, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b2_in1024_steps128_blk2048_gen2048_bf16
+wall=40.7842s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in1024_steps128_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 1024 > gen_len 128
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=1024, steps=1024, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b2_in1024_steps1024_blk1024_gen1024_bf16
+wall=211.6700s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in1024_steps1024_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=1024, steps=1024, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b2_in1024_steps1024_blk2048_gen2048_bf16
+wall=331.7626s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in1024_steps1024_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 2048 > gen_len 128
+[SKIP] steps 2048 > gen_len 1024
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=1024, steps=2048, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b2_in1024_steps2048_blk2048_gen2048_bf16
+wall=662.6850s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in1024_steps2048_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=2048, steps=1, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b2_in2048_steps1_blk128_gen128_bf16
+wall=0.2114s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in2048_steps1_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=2048, steps=1, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b2_in2048_steps1_blk1024_gen1024_bf16
+wall=17.2393s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in2048_steps1_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=2048, steps=1, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b2_in2048_steps1_blk2048_gen2048_bf16
+wall=0.4229s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in2048_steps1_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=2048, steps=2, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b2_in2048_steps2_blk128_gen128_bf16
+wall=0.4212s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in2048_steps2_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=2048, steps=2, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b2_in2048_steps2_blk1024_gen1024_bf16
+wall=0.6306s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in2048_steps2_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=2048, steps=2, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b2_in2048_steps2_blk2048_gen2048_bf16
+wall=0.8599s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in2048_steps2_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=2048, steps=128, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b2_in2048_steps128_blk128_gen128_bf16
+wall=27.9980s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in2048_steps128_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=2048, steps=128, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b2_in2048_steps128_blk1024_gen1024_bf16
+wall=40.7872s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in2048_steps128_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=2048, steps=128, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b2_in2048_steps128_blk2048_gen2048_bf16
+wall=56.3381s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in2048_steps128_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 1024 > gen_len 128
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=2048, steps=1024, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b2_in2048_steps1024_blk1024_gen1024_bf16
+wall=330.9889s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in2048_steps1024_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=2048, steps=1024, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b2_in2048_steps1024_blk2048_gen2048_bf16
+wall=455.2053s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in2048_steps1024_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 2048 > gen_len 128
+[SKIP] steps 2048 > gen_len 1024
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=2, in_len=2048, steps=2048, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b2_in2048_steps2048_blk2048_gen2048_bf16
+wall=906.6278s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b2_in2048_steps2048_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=128, steps=1, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b4_in128_steps1_blk128_gen128_bf16
+wall=0.0490s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in128_steps1_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=128, steps=1, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b4_in128_steps1_blk1024_gen1024_bf16
+wall=0.2088s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in128_steps1_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=128, steps=1, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b4_in128_steps1_blk2048_gen2048_bf16
+wall=7.5088s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in128_steps1_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=128, steps=2, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b4_in128_steps2_blk128_gen128_bf16
+wall=0.0974s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in128_steps2_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=128, steps=2, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b4_in128_steps2_blk1024_gen1024_bf16
+wall=0.4233s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in128_steps2_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=128, steps=2, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b4_in128_steps2_blk2048_gen2048_bf16
+wall=0.8332s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in128_steps2_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=128, steps=128, block_len=128, gen_len=128
+[W126 01:34:42.051092421 collection.cpp:663] Warning: nvjet_tst_128x256_64x4_2x1_v_bz_coopA_TNN (function operator())
+[DONE] LLaDA-8B-Instruct_b4_in128_steps128_blk128_gen128_bf16
+wall=6.9897s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in128_steps128_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=128, steps=128, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b4_in128_steps128_blk1024_gen1024_bf16
+wall=28.1496s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in128_steps128_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=128, steps=128, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b4_in128_steps128_blk2048_gen2048_bf16
+wall=54.7253s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in128_steps128_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 1024 > gen_len 128
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=128, steps=1024, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b4_in128_steps1024_blk1024_gen1024_bf16
+wall=231.4136s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in128_steps1024_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=128, steps=1024, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b4_in128_steps1024_blk2048_gen2048_bf16
+wall=438.1439s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in128_steps1024_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 2048 > gen_len 128
+[SKIP] steps 2048 > gen_len 1024
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=128, steps=2048, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b4_in128_steps2048_blk2048_gen2048_bf16
+wall=876.3291s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in128_steps2048_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=1024, steps=1, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b4_in1024_steps1_blk128_gen128_bf16
+wall=0.2097s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in1024_steps1_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=1024, steps=1, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b4_in1024_steps1_blk1024_gen1024_bf16
+wall=0.3824s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in1024_steps1_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=1024, steps=1, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b4_in1024_steps1_blk2048_gen2048_bf16
+wall=0.6361s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in1024_steps1_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=1024, steps=2, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b4_in1024_steps2_blk128_gen128_bf16
+wall=13.6562s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in1024_steps2_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=1024, steps=2, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b4_in1024_steps2_blk1024_gen1024_bf16
+wall=0.8050s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in1024_steps2_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=1024, steps=2, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b4_in1024_steps2_blk2048_gen2048_bf16
+wall=1.2343s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in1024_steps2_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=1024, steps=128, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b4_in1024_steps128_blk128_gen128_bf16
+wall=28.1515s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in1024_steps128_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=1024, steps=128, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b4_in1024_steps128_blk1024_gen1024_bf16
+wall=51.9480s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in1024_steps128_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=1024, steps=128, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b4_in1024_steps128_blk2048_gen2048_bf16
+wall=84.3561s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in1024_steps128_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 1024 > gen_len 128
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=1024, steps=1024, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b4_in1024_steps1024_blk1024_gen1024_bf16
+wall=426.0665s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in1024_steps1024_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=1024, steps=1024, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b4_in1024_steps1024_blk2048_gen2048_bf16
+wall=668.8192s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in1024_steps1024_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 2048 > gen_len 128
+[SKIP] steps 2048 > gen_len 1024
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=1024, steps=2048, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b4_in1024_steps2048_blk2048_gen2048_bf16
+wall=1339.5560s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in1024_steps2048_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=2048, steps=1, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b4_in2048_steps1_blk128_gen128_bf16
+wall=0.3952s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in2048_steps1_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=2048, steps=1, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b4_in2048_steps1_blk1024_gen1024_bf16
+wall=0.6374s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in2048_steps1_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=2048, steps=1, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b4_in2048_steps1_blk2048_gen2048_bf16
+wall=0.8069s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in2048_steps1_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=2048, steps=2, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b4_in2048_steps2_blk128_gen128_bf16
+wall=0.8238s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in2048_steps2_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=2048, steps=2, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b4_in2048_steps2_blk1024_gen1024_bf16
+wall=16.3714s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in2048_steps2_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=2048, steps=2, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b4_in2048_steps2_blk2048_gen2048_bf16
+wall=1.6571s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in2048_steps2_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=2048, steps=128, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b4_in2048_steps128_blk128_gen128_bf16
+wall=53.3567s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in2048_steps128_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=2048, steps=128, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b4_in2048_steps128_blk1024_gen1024_bf16
+wall=82.3462s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in2048_steps128_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=2048, steps=128, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b4_in2048_steps128_blk2048_gen2048_bf16
+wall=110.4663s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in2048_steps128_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 1024 > gen_len 128
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=2048, steps=1024, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b4_in2048_steps1024_blk1024_gen1024_bf16
+wall=663.6646s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in2048_steps1024_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=2048, steps=1024, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b4_in2048_steps1024_blk2048_gen2048_bf16
+wall=880.6878s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in2048_steps1024_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 2048 > gen_len 128
+[SKIP] steps 2048 > gen_len 1024
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=4, in_len=2048, steps=2048, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b4_in2048_steps2048_blk2048_gen2048_bf16
+wall=1760.5580s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b4_in2048_steps2048_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=128, steps=1, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b8_in128_steps1_blk128_gen128_bf16
+wall=0.0918s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in128_steps1_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=128, steps=1, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b8_in128_steps1_blk1024_gen1024_bf16
+wall=0.4125s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in128_steps1_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=128, steps=1, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b8_in128_steps1_blk2048_gen2048_bf16
+wall=0.8577s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in128_steps1_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=128, steps=2, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b8_in128_steps2_blk128_gen128_bf16
+wall=0.1847s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in128_steps2_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=128, steps=2, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b8_in128_steps2_blk1024_gen1024_bf16
+wall=0.8656s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in128_steps2_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=128, steps=2, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b8_in128_steps2_blk2048_gen2048_bf16
+wall=10.2782s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in128_steps2_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=128, steps=128, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b8_in128_steps128_blk128_gen128_bf16
+wall=12.0625s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in128_steps128_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=128, steps=128, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b8_in128_steps128_blk1024_gen1024_bf16
+wall=56.6770s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in128_steps128_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=128, steps=128, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b8_in128_steps128_blk2048_gen2048_bf16
+wall=114.0378s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in128_steps128_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 1024 > gen_len 128
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=128, steps=1024, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b8_in128_steps1024_blk1024_gen1024_bf16
+wall=462.8141s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in128_steps1024_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=128, steps=1024, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b8_in128_steps1024_blk2048_gen2048_bf16
+wall=907.2638s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in128_steps1024_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 2048 > gen_len 128
+[SKIP] steps 2048 > gen_len 1024
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=128, steps=2048, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b8_in128_steps2048_blk2048_gen2048_bf16
+wall=1795.9048s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in128_steps2048_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=1024, steps=1, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b8_in1024_steps1_blk128_gen128_bf16
+wall=0.4134s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in1024_steps1_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=1024, steps=1, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b8_in1024_steps1_blk1024_gen1024_bf16
+wall=0.7711s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in1024_steps1_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=1024, steps=1, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b8_in1024_steps1_blk2048_gen2048_bf16
+wall=1.1851s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in1024_steps1_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=1024, steps=2, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b8_in1024_steps2_blk128_gen128_bf16
+wall=0.8694s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in1024_steps2_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=1024, steps=2, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b8_in1024_steps2_blk1024_gen1024_bf16
+wall=1.5277s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in1024_steps2_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=1024, steps=2, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b8_in1024_steps2_blk2048_gen2048_bf16
+wall=2.3796s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in1024_steps2_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=1024, steps=128, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b8_in1024_steps128_blk128_gen128_bf16
+wall=74.8665s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in1024_steps128_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=1024, steps=128, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b8_in1024_steps128_blk1024_gen1024_bf16
+wall=101.2905s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in1024_steps128_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=1024, steps=128, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b8_in1024_steps128_blk2048_gen2048_bf16
+wall=158.6920s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in1024_steps128_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 1024 > gen_len 128
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=1024, steps=1024, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b8_in1024_steps1024_blk1024_gen1024_bf16
+wall=816.3758s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in1024_steps1024_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=1024, steps=1024, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b8_in1024_steps1024_blk2048_gen2048_bf16
+wall=1270.0284s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in1024_steps1024_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 2048 > gen_len 128
+[SKIP] steps 2048 > gen_len 1024
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=1024, steps=2048, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b8_in1024_steps2048_blk2048_gen2048_bf16
+wall=2535.4811s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in1024_steps2048_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=2048, steps=1, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b8_in2048_steps1_blk128_gen128_bf16
+wall=0.8478s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in2048_steps1_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=2048, steps=1, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b8_in2048_steps1_blk1024_gen1024_bf16
+wall=1.1803s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in2048_steps1_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=2048, steps=1, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b8_in2048_steps1_blk2048_gen2048_bf16
+wall=1.7019s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in2048_steps1_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=2048, steps=2, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b8_in2048_steps2_blk128_gen128_bf16
+wall=1.6986s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in2048_steps2_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=2048, steps=2, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b8_in2048_steps2_blk1024_gen1024_bf16
+wall=2.3804s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in2048_steps2_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=2048, steps=2, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b8_in2048_steps2_blk2048_gen2048_bf16
+wall=3.4294s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in2048_steps2_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=2048, steps=128, block_len=128, gen_len=128
+[DONE] LLaDA-8B-Instruct_b8_in2048_steps128_blk128_gen128_bf16
+wall=112.7115s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in2048_steps128_blk128_gen128_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=2048, steps=128, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b8_in2048_steps128_blk1024_gen1024_bf16
+wall=169.4371s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in2048_steps128_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=2048, steps=128, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b8_in2048_steps128_blk2048_gen2048_bf16
+wall=228.1461s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in2048_steps128_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 1024 > gen_len 128
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=2048, steps=1024, block_len=1024, gen_len=1024
+[DONE] LLaDA-8B-Instruct_b8_in2048_steps1024_blk1024_gen1024_bf16
+wall=1263.4453s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in2048_steps1024_blk1024_gen1024_bf16.trace.json
+--------------------------------------------------
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=2048, steps=1024, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b8_in2048_steps1024_blk2048_gen2048_bf16
+wall=1822.4194s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in2048_steps1024_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------
+[SKIP] steps 2048 > gen_len 128
+[SKIP] steps 2048 > gen_len 1024
+--------------------------------------------------
+Profiling GSAI-ML/LLaDA-8B-Instruct with bsz=8, in_len=2048, steps=2048, block_len=2048, gen_len=2048
+[DONE] LLaDA-8B-Instruct_b8_in2048_steps2048_blk2048_gen2048_bf16
+wall=3635.1633s
+trace=/bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/LLaDA-8B-Instruct_b8_in2048_steps2048_blk2048_gen2048_bf16.trace.json
+--------------------------------------------------

@@ -1,0 +1,155 @@
+{
+  "models": [
+    {
+      "trace_file": "llada_8b_instruct_bs1_in128_out128_steps2_blk128_bfloat16.json",
+      "model_type": "diffusion",
+      "configuration": {
+        "batch_size": 1,
+        "input_length": 128,
+        "output_length": 128,
+        "num_denoising_steps": 2,
+        "block_size": 128,
+        "precision": "bfloat16",
+        "device": "NVIDIA H100 NVL 93GB"
+      },
+      "device": "NVIDIA H100 NVL 93GB"
+    },
+    {
+      "trace_file": "meta_llama_3_8b_instruct_bs1_in128_out2.json",
+      "model_type": "autoregressive",
+      "configuration": {
+        "batch_size": 1,
+        "input_length": 128,
+        "output_length": 2,
+        "device": "NVIDIA H100 NVL 93GB"
+      },
+      "device": "NVIDIA H100 NVL 93GB"
+    }
+  ],
+  "overall_comparison": {
+    "total_time_ms": [
+      97.811565,
+      187.19854999999998
+    ],
+    "gpu_kernel_time_ms": [
+      33.881081,
+      21.71914
+    ],
+    "cpu_op_time_ms": [
+      209.343717,
+      195.72155600000002
+    ],
+    "gpu_utilization_pct": [
+      34.63913597538287,
+      11.602194568280577
+    ],
+    "tokens_per_second": [
+      2617.2774149968873,
+      694.449823462842
+    ],
+    "num_kernels": [
+      3726,
+      3893
+    ]
+  },
+  "kernel_comparison": {
+    "Softmax": [
+      {
+        "count": 66,
+        "total_time_ms": 0.6590780000000002,
+        "avg_time_us": 9.986030303030306,
+        "percent_of_gpu_time": 1.9452685113559405
+      },
+      {
+        "count": 64,
+        "total_time_ms": 0.19165000000000007,
+        "avg_time_us": 2.994531250000001,
+        "percent_of_gpu_time": 0.8824014210507405
+      }
+    ],
+    "Memory": [
+      {
+        "count": 131,
+        "total_time_ms": 1.1764809999999994,
+        "avg_time_us": 8.98077099236641,
+        "percent_of_gpu_time": 3.472383304416998
+      },
+      {
+        "count": 260,
+        "total_time_ms": 1.0908939999999996,
+        "avg_time_us": 4.1957461538461525,
+        "percent_of_gpu_time": 5.02273110261271
+      }
+    ],
+    "Reduction": [
+      {
+        "count": 267,
+        "total_time_ms": 2.2766430000000013,
+        "avg_time_us": 8.52675280898877,
+        "percent_of_gpu_time": 6.71951110414689
+      },
+      {
+        "count": 391,
+        "total_time_ms": 1.6005989999999992,
+        "avg_time_us": 4.093603580562658,
+        "percent_of_gpu_time": 7.369532126962657
+      }
+    ],
+    "Other": [
+      {
+        "count": 464,
+        "total_time_ms": 16.028831999999994,
+        "avg_time_us": 34.54489655172413,
+        "percent_of_gpu_time": 47.30909264671927
+      },
+      {
+        "count": 585,
+        "total_time_ms": 11.469731000000008,
+        "avg_time_us": 19.606377777777794,
+        "percent_of_gpu_time": 52.809323941924
+      }
+    ],
+    "Elementwise": [
+      {
+        "count": 2670,
+        "total_time_ms": 11.047239999999992,
+        "avg_time_us": 4.137543071161045,
+        "percent_of_gpu_time": 32.605925413064575
+      },
+      {
+        "count": 2529,
+        "total_time_ms": 7.132313000000019,
+        "avg_time_us": 2.8202107552392324,
+        "percent_of_gpu_time": 32.83883708102627
+      }
+    ],
+    "GEMM": [
+      {
+        "count": 128,
+        "total_time_ms": 2.6928070000000015,
+        "avg_time_us": 21.037554687500013,
+        "percent_of_gpu_time": 7.947819020296319
+      },
+      {
+        "count": 64,
+        "total_time_ms": 0.23395300000000005,
+        "avg_time_us": 3.655515625000001,
+        "percent_of_gpu_time": 1.0771743264236049
+      }
+    ]
+  },
+  "prefill_decode_comparison": {
+    "prefill_time_ms": [
+      null,
+      85.43587109375
+    ],
+    "decode_time_ms": [
+      null,
+      47.6556708984375
+    ],
+    "decode_time_per_token_ms": [
+      null,
+      47.6556708984375
+    ]
+  }
+}

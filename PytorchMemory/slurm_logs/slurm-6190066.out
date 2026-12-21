@@ -1,0 +1,21 @@
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] model=llada2 hf_id=inclusionAI/LLaDA2.1-mini dtype=bf16 device=cuda batch_size=1
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:14<01:42, 14.68s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:31<01:36, 16.04s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:50<01:27, 17.49s/it]Loading checkpoint shards:  50%|█████     | 4/8 [01:09<01:11, 17.92s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [01:24<00:50, 16.74s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [01:43<00:34, 17.49s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [02:00<00:17, 17.36s/it]Loading checkpoint shards: 100%|██████████| 8/8 [02:25<00:00, 19.75s/it]Loading checkpoint shards: 100%|██████████| 8/8 [02:25<00:00, 18.13s/it]
+[info] weights allocated: 30.279 GB (snapshot of cur_alloc post-load minus pre-load)
+[info] warming up...
+[info] warmup done. baseline_residual=0.0312 GB (persistent above-weights footprint after warmup)
+[info] starting sequence-length sweep over 8 (in, out) pairs
+[sweep] in=32 out=32 peak=30.405 GB weights=30.279 kv=0.037 act=0.089
+[sweep] in=64 out=64 peak=30.498 GB weights=30.279 kv=0.093 act=0.126
+[sweep] in=128 out=128 peak=30.687 GB weights=30.279 kv=0.207 act=0.201
+[sweep] in=256 out=256 peak=31.064 GB weights=30.279 kv=0.433 act=0.352
+[sweep] in=512 out=512 peak=31.815 GB weights=30.279 kv=0.881 act=0.655
+[sweep] in=1024 out=1024 peak=33.323 GB weights=30.279 kv=1.779 act=1.266
+[sweep] in=2048 out=2048 peak=36.353 GB weights=30.279 kv=3.578 act=2.496
+[sweep] in=4096 out=4096 peak=42.459 GB weights=30.279 kv=7.176 act=5.004
+[info] wrote profile_out/llada2_seq_sweep.csv
+[info] running per-step trace at in=1024 out=1024
+[info] wrote profile_out/llada2_step_trace.csv (1056 step records, reported total_steps=1024)
+[info] done.

@@ -1,0 +1,17 @@
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] model=inclusionAI/LLaDA2.1-mini dtype=bf16 device=cuda batch_size=1 in_len=1024 out_len=1024 steps=1024 block_sizes=[1, 4, 16, 64, 256, 1024]
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:17<02:02, 17.53s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:36<01:49, 18.19s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:54<01:31, 18.21s/it]Loading checkpoint shards:  50%|█████     | 4/8 [01:14<01:16, 19.08s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [01:35<00:58, 19.66s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [01:53<00:38, 19.07s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [02:11<00:18, 18.81s/it]Loading checkpoint shards: 100%|██████████| 8/8 [02:34<00:00, 20.00s/it]Loading checkpoint shards: 100%|██████████| 8/8 [02:34<00:00, 19.28s/it]
+[info] weights: 30.279 GB
+[info] warming up ...
+[info] warmup done. baseline_residual=0.0312 GB
+[info] sweeping 6 block sizes: [1, 4, 16, 64, 256, 1024]
+[sweep] block_size=    1 num_blocks=1024 steps_per_block=   1  peak=33.339 GB  weights=30.279  kv=1.798  act=1.262
+[sweep] block_size=    4 num_blocks= 256 steps_per_block=   4  peak=33.324 GB  weights=30.279  kv=1.796  act=1.249
+[sweep] block_size=   16 num_blocks=  64 steps_per_block=  16  peak=33.324 GB  weights=30.279  kv=1.789  act=1.256
+[sweep] block_size=   64 num_blocks=  16 steps_per_block=  64  peak=33.323 GB  weights=30.279  kv=1.761  act=1.284
+[sweep] block_size=  256 num_blocks=   4 steps_per_block= 256  peak=33.323 GB  weights=30.279  kv=1.648  act=1.397
+[sweep] block_size= 1024 num_blocks=   1 steps_per_block=1024  peak=33.324 GB  weights=30.279  kv=1.199  act=1.846
+[info] wrote profile_out/llada2_block_sweep.csv
+[info] done.

@@ -1,0 +1,7 @@
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] benchmarking llada2.1-mini (inclusionAI/LLaDA2.1-mini)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] inclusionAI/LLaDA2.1-mini (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:15<01:51, 15.90s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:29<01:28, 14.67s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:59<01:48, 21.72s/it]Loading checkpoint shards:  50%|█████     | 4/8 [01:54<02:19, 34.83s/it]slurmstepd: error: *** JOB 6190067 ON serval07 CANCELLED AT 2026-05-12T17:10:47 ***

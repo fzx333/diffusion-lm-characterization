@@ -1,0 +1,12 @@
+#!/bin/bash
+#SBATCH --job-name=profile_llada_1H100_94gb
+#SBATCH --gres=gpu:1
+#SBATCH --constraint="h100_94gb"
+#SBATCH --mem=200000
+#SBATCH -n 1
+#SBATCH -t 24:00:00
+#SBATCH -p gpu
+#SBATCH --mail-type=begin,end
+#SBATCH --mail-user=fjy3ws@virginia.edu
+
+/u/fjy3ws/.conda/envs/diffusion_model/bin/python profile_llada.py

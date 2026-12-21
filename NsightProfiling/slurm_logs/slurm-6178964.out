@@ -1,0 +1,61 @@
+[1/2] Exporting sections: *
+[2/2] Exporting raw:      *
+[1/5] Reading *_sections.csv ...
+Traceback (most recent call last):
+  File "/u/fjy3ws/.conda/envs/default/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'Rule Name'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/u/fjy3ws/diffusion_model/NsightProfiling/post_processing_scripts/summarize_ncu.py", line 324, in <module>
+    main()
+  File "/u/fjy3ws/diffusion_model/NsightProfiling/post_processing_scripts/summarize_ncu.py", line 320, in main
+    summarize(p, args.out_dir)
+  File "/u/fjy3ws/diffusion_model/NsightProfiling/post_processing_scripts/summarize_ncu.py", line 174, in summarize
+    df = df[df["Rule Name"].isna() | (df["Rule Name"] == "")].copy()
+            ~~^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/default/lib/python3.11/site-packages/pandas/core/frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/default/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'Rule Name'
+[1/5] Reading *_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+Traceback (most recent call last):
+  File "/u/fjy3ws/.conda/envs/default/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'ID'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/u/fjy3ws/diffusion_model/NsightProfiling/post_processing_scripts/parse_raw_ncu.py", line 351, in <module>
+    main()
+  File "/u/fjy3ws/diffusion_model/NsightProfiling/post_processing_scripts/parse_raw_ncu.py", line 347, in main
+    parse_raw(p, args.out_dir)
+  File "/u/fjy3ws/diffusion_model/NsightProfiling/post_processing_scripts/parse_raw_ncu.py", line 288, in parse_raw
+    df["ID"] = pd.to_numeric(df["ID"], errors="coerce")
+                             ~~^^^^^^
+  File "/u/fjy3ws/.conda/envs/default/lib/python3.11/site-packages/pandas/core/frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/default/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'ID'
+ERROR: no matched pairs found in /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary
+ERROR: file not found: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/*_combined_summary.csv

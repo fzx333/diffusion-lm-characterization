@@ -1,0 +1,13 @@
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] model=llama3 hf_id=meta-llama/Meta-Llama-3-8B dtype=bf16 device=cuda batch_size=1
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:02<00:07,  2.61s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:06<00:06,  3.10s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:08<00:02,  2.79s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  1.73s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:08<00:00,  2.15s/it]
+[info] weights allocated: 14.958 GB (snapshot of cur_alloc post-load minus pre-load)
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[info] warming up...
+[info] warmup done. baseline_residual=0.0312 GB (persistent above-weights footprint after warmup)
+[info] --trace-only set, skipping sequence-length sweep
+[info] running per-step trace at in=1024 out=1024
+[info] wrote profile_out/llama3_step_trace.csv (1024 step records, reported total_steps=1024)
+[info] done.

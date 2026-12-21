@@ -1,0 +1,21 @@
+[profile] llama3-decode b=1 in=1024 out=1024 decode_step=1024
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+============================================================
+  Llama3-8B Nsight Compute Benchmark
+  mode            : decode
+  batch_size      : 1
+  input_len       : 1024
+  output_len      : 1024  (only used in 'full' mode)
+  decode_step_idx : 1024  (only used in 'decode' mode)
+  dtype           : bf16
+  device          : cuda
+============================================================
+
+[*] Loading tokenizer from meta-llama/Meta-Llama-3-8B ...
+[*] Loading model in bf16 ...
+`torch_dtype` is deprecated! Use `dtype` instead!
+==PROF== Connected to process 2618738 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [01:40<05:01, 100.40s/it]Loading checkpoint shards:  50%|█████     | 2/4 [03:05<03:02, 91.43s/it] slurmstepd: error: *** JOB 6190159 ON serval07 CANCELLED AT 2026-05-13T19:05:53 ***
+==PROF== Trying to shutdown target application

@@ -1,0 +1,1611 @@
+[profile] llada21-mini kvcache b=1 in=1024 out=1024 block=1 last_block=1023
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+==PROF== Connected to process 3708526 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 1024
+  output_len     : 1024
+  block_length   : 1
+  num_blocks     : 1024
+  profile_mode   : single-step
+  target_block   : 1023  (kv_cache_len = 2047, query_len M = 1)
+  captured step  : single forward pass of target block (KV-cache mode)
+
+  NOTE: KV-cache is used — M = block_length for every block.
+  KV-cache length grows with block index:
+    block   0  kv_cache_len =  1024, M = 1
+    block   1  kv_cache_len =  1025, M = 1
+    block   2  kv_cache_len =  1026, M = 1
+    block   3  kv_cache_len =  1027, M = 1
+    block   4  kv_cache_len =  1028, M = 1
+    block   5  kv_cache_len =  1029, M = 1
+    block   6  kv_cache_len =  1030, M = 1
+    block   7  kv_cache_len =  1031, M = 1
+    block   8  kv_cache_len =  1032, M = 1
+    block   9  kv_cache_len =  1033, M = 1
+    block  10  kv_cache_len =  1034, M = 1
+    block  11  kv_cache_len =  1035, M = 1
+    block  12  kv_cache_len =  1036, M = 1
+    block  13  kv_cache_len =  1037, M = 1
+    block  14  kv_cache_len =  1038, M = 1
+    block  15  kv_cache_len =  1039, M = 1
+    block  16  kv_cache_len =  1040, M = 1
+    block  17  kv_cache_len =  1041, M = 1
+    block  18  kv_cache_len =  1042, M = 1
+    block  19  kv_cache_len =  1043, M = 1
+    block  20  kv_cache_len =  1044, M = 1
+    block  21  kv_cache_len =  1045, M = 1
+    block  22  kv_cache_len =  1046, M = 1
+    block  23  kv_cache_len =  1047, M = 1
+    block  24  kv_cache_len =  1048, M = 1
+    block  25  kv_cache_len =  1049, M = 1
+    block  26  kv_cache_len =  1050, M = 1
+    block  27  kv_cache_len =  1051, M = 1
+    block  28  kv_cache_len =  1052, M = 1
+    block  29  kv_cache_len =  1053, M = 1
+    block  30  kv_cache_len =  1054, M = 1
+    block  31  kv_cache_len =  1055, M = 1
+    block  32  kv_cache_len =  1056, M = 1
+    block  33  kv_cache_len =  1057, M = 1
+    block  34  kv_cache_len =  1058, M = 1
+    block  35  kv_cache_len =  1059, M = 1
+    block  36  kv_cache_len =  1060, M = 1
+    block  37  kv_cache_len =  1061, M = 1
+    block  38  kv_cache_len =  1062, M = 1
+    block  39  kv_cache_len =  1063, M = 1
+    block  40  kv_cache_len =  1064, M = 1
+    block  41  kv_cache_len =  1065, M = 1
+    block  42  kv_cache_len =  1066, M = 1
+    block  43  kv_cache_len =  1067, M = 1
+    block  44  kv_cache_len =  1068, M = 1
+    block  45  kv_cache_len =  1069, M = 1
+    block  46  kv_cache_len =  1070, M = 1
+    block  47  kv_cache_len =  1071, M = 1
+    block  48  kv_cache_len =  1072, M = 1
+    block  49  kv_cache_len =  1073, M = 1
+    block  50  kv_cache_len =  1074, M = 1
+    block  51  kv_cache_len =  1075, M = 1
+    block  52  kv_cache_len =  1076, M = 1
+    block  53  kv_cache_len =  1077, M = 1
+    block  54  kv_cache_len =  1078, M = 1
+    block  55  kv_cache_len =  1079, M = 1
+    block  56  kv_cache_len =  1080, M = 1
+    block  57  kv_cache_len =  1081, M = 1
+    block  58  kv_cache_len =  1082, M = 1
+    block  59  kv_cache_len =  1083, M = 1
+    block  60  kv_cache_len =  1084, M = 1
+    block  61  kv_cache_len =  1085, M = 1
+    block  62  kv_cache_len =  1086, M = 1
+    block  63  kv_cache_len =  1087, M = 1
+    block  64  kv_cache_len =  1088, M = 1
+    block  65  kv_cache_len =  1089, M = 1
+    block  66  kv_cache_len =  1090, M = 1
+    block  67  kv_cache_len =  1091, M = 1
+    block  68  kv_cache_len =  1092, M = 1
+    block  69  kv_cache_len =  1093, M = 1
+    block  70  kv_cache_len =  1094, M = 1
+    block  71  kv_cache_len =  1095, M = 1
+    block  72  kv_cache_len =  1096, M = 1
+    block  73  kv_cache_len =  1097, M = 1
+    block  74  kv_cache_len =  1098, M = 1
+    block  75  kv_cache_len =  1099, M = 1
+    block  76  kv_cache_len =  1100, M = 1
+    block  77  kv_cache_len =  1101, M = 1
+    block  78  kv_cache_len =  1102, M = 1
+    block  79  kv_cache_len =  1103, M = 1
+    block  80  kv_cache_len =  1104, M = 1
+    block  81  kv_cache_len =  1105, M = 1
+    block  82  kv_cache_len =  1106, M = 1
+    block  83  kv_cache_len =  1107, M = 1
+    block  84  kv_cache_len =  1108, M = 1
+    block  85  kv_cache_len =  1109, M = 1
+    block  86  kv_cache_len =  1110, M = 1
+    block  87  kv_cache_len =  1111, M = 1
+    block  88  kv_cache_len =  1112, M = 1
+    block  89  kv_cache_len =  1113, M = 1
+    block  90  kv_cache_len =  1114, M = 1
+    block  91  kv_cache_len =  1115, M = 1
+    block  92  kv_cache_len =  1116, M = 1
+    block  93  kv_cache_len =  1117, M = 1
+    block  94  kv_cache_len =  1118, M = 1
+    block  95  kv_cache_len =  1119, M = 1
+    block  96  kv_cache_len =  1120, M = 1
+    block  97  kv_cache_len =  1121, M = 1
+    block  98  kv_cache_len =  1122, M = 1
+    block  99  kv_cache_len =  1123, M = 1
+    block 100  kv_cache_len =  1124, M = 1
+    block 101  kv_cache_len =  1125, M = 1
+    block 102  kv_cache_len =  1126, M = 1
+    block 103  kv_cache_len =  1127, M = 1
+    block 104  kv_cache_len =  1128, M = 1
+    block 105  kv_cache_len =  1129, M = 1
+    block 106  kv_cache_len =  1130, M = 1
+    block 107  kv_cache_len =  1131, M = 1
+    block 108  kv_cache_len =  1132, M = 1
+    block 109  kv_cache_len =  1133, M = 1
+    block 110  kv_cache_len =  1134, M = 1
+    block 111  kv_cache_len =  1135, M = 1
+    block 112  kv_cache_len =  1136, M = 1
+    block 113  kv_cache_len =  1137, M = 1
+    block 114  kv_cache_len =  1138, M = 1
+    block 115  kv_cache_len =  1139, M = 1
+    block 116  kv_cache_len =  1140, M = 1
+    block 117  kv_cache_len =  1141, M = 1
+    block 118  kv_cache_len =  1142, M = 1
+    block 119  kv_cache_len =  1143, M = 1
+    block 120  kv_cache_len =  1144, M = 1
+    block 121  kv_cache_len =  1145, M = 1
+    block 122  kv_cache_len =  1146, M = 1
+    block 123  kv_cache_len =  1147, M = 1
+    block 124  kv_cache_len =  1148, M = 1
+    block 125  kv_cache_len =  1149, M = 1
+    block 126  kv_cache_len =  1150, M = 1
+    block 127  kv_cache_len =  1151, M = 1
+    block 128  kv_cache_len =  1152, M = 1
+    block 129  kv_cache_len =  1153, M = 1
+    block 130  kv_cache_len =  1154, M = 1
+    block 131  kv_cache_len =  1155, M = 1
+    block 132  kv_cache_len =  1156, M = 1
+    block 133  kv_cache_len =  1157, M = 1
+    block 134  kv_cache_len =  1158, M = 1
+    block 135  kv_cache_len =  1159, M = 1
+    block 136  kv_cache_len =  1160, M = 1
+    block 137  kv_cache_len =  1161, M = 1
+    block 138  kv_cache_len =  1162, M = 1
+    block 139  kv_cache_len =  1163, M = 1
+    block 140  kv_cache_len =  1164, M = 1
+    block 141  kv_cache_len =  1165, M = 1
+    block 142  kv_cache_len =  1166, M = 1
+    block 143  kv_cache_len =  1167, M = 1
+    block 144  kv_cache_len =  1168, M = 1
+    block 145  kv_cache_len =  1169, M = 1
+    block 146  kv_cache_len =  1170, M = 1
+    block 147  kv_cache_len =  1171, M = 1
+    block 148  kv_cache_len =  1172, M = 1
+    block 149  kv_cache_len =  1173, M = 1
+    block 150  kv_cache_len =  1174, M = 1
+    block 151  kv_cache_len =  1175, M = 1
+    block 152  kv_cache_len =  1176, M = 1
+    block 153  kv_cache_len =  1177, M = 1
+    block 154  kv_cache_len =  1178, M = 1
+    block 155  kv_cache_len =  1179, M = 1
+    block 156  kv_cache_len =  1180, M = 1
+    block 157  kv_cache_len =  1181, M = 1
+    block 158  kv_cache_len =  1182, M = 1
+    block 159  kv_cache_len =  1183, M = 1
+    block 160  kv_cache_len =  1184, M = 1
+    block 161  kv_cache_len =  1185, M = 1
+    block 162  kv_cache_len =  1186, M = 1
+    block 163  kv_cache_len =  1187, M = 1
+    block 164  kv_cache_len =  1188, M = 1
+    block 165  kv_cache_len =  1189, M = 1
+    block 166  kv_cache_len =  1190, M = 1
+    block 167  kv_cache_len =  1191, M = 1
+    block 168  kv_cache_len =  1192, M = 1
+    block 169  kv_cache_len =  1193, M = 1
+    block 170  kv_cache_len =  1194, M = 1
+    block 171  kv_cache_len =  1195, M = 1
+    block 172  kv_cache_len =  1196, M = 1
+    block 173  kv_cache_len =  1197, M = 1
+    block 174  kv_cache_len =  1198, M = 1
+    block 175  kv_cache_len =  1199, M = 1
+    block 176  kv_cache_len =  1200, M = 1
+    block 177  kv_cache_len =  1201, M = 1
+    block 178  kv_cache_len =  1202, M = 1
+    block 179  kv_cache_len =  1203, M = 1
+    block 180  kv_cache_len =  1204, M = 1
+    block 181  kv_cache_len =  1205, M = 1
+    block 182  kv_cache_len =  1206, M = 1
+    block 183  kv_cache_len =  1207, M = 1
+    block 184  kv_cache_len =  1208, M = 1
+    block 185  kv_cache_len =  1209, M = 1
+    block 186  kv_cache_len =  1210, M = 1
+    block 187  kv_cache_len =  1211, M = 1
+    block 188  kv_cache_len =  1212, M = 1
+    block 189  kv_cache_len =  1213, M = 1
+    block 190  kv_cache_len =  1214, M = 1
+    block 191  kv_cache_len =  1215, M = 1
+    block 192  kv_cache_len =  1216, M = 1
+    block 193  kv_cache_len =  1217, M = 1
+    block 194  kv_cache_len =  1218, M = 1
+    block 195  kv_cache_len =  1219, M = 1
+    block 196  kv_cache_len =  1220, M = 1
+    block 197  kv_cache_len =  1221, M = 1
+    block 198  kv_cache_len =  1222, M = 1
+    block 199  kv_cache_len =  1223, M = 1
+    block 200  kv_cache_len =  1224, M = 1
+    block 201  kv_cache_len =  1225, M = 1
+    block 202  kv_cache_len =  1226, M = 1
+    block 203  kv_cache_len =  1227, M = 1
+    block 204  kv_cache_len =  1228, M = 1
+    block 205  kv_cache_len =  1229, M = 1
+    block 206  kv_cache_len =  1230, M = 1
+    block 207  kv_cache_len =  1231, M = 1
+    block 208  kv_cache_len =  1232, M = 1
+    block 209  kv_cache_len =  1233, M = 1
+    block 210  kv_cache_len =  1234, M = 1
+    block 211  kv_cache_len =  1235, M = 1
+    block 212  kv_cache_len =  1236, M = 1
+    block 213  kv_cache_len =  1237, M = 1
+    block 214  kv_cache_len =  1238, M = 1
+    block 215  kv_cache_len =  1239, M = 1
+    block 216  kv_cache_len =  1240, M = 1
+    block 217  kv_cache_len =  1241, M = 1
+    block 218  kv_cache_len =  1242, M = 1
+    block 219  kv_cache_len =  1243, M = 1
+    block 220  kv_cache_len =  1244, M = 1
+    block 221  kv_cache_len =  1245, M = 1
+    block 222  kv_cache_len =  1246, M = 1
+    block 223  kv_cache_len =  1247, M = 1
+    block 224  kv_cache_len =  1248, M = 1
+    block 225  kv_cache_len =  1249, M = 1
+    block 226  kv_cache_len =  1250, M = 1
+    block 227  kv_cache_len =  1251, M = 1
+    block 228  kv_cache_len =  1252, M = 1
+    block 229  kv_cache_len =  1253, M = 1
+    block 230  kv_cache_len =  1254, M = 1
+    block 231  kv_cache_len =  1255, M = 1
+    block 232  kv_cache_len =  1256, M = 1
+    block 233  kv_cache_len =  1257, M = 1
+    block 234  kv_cache_len =  1258, M = 1
+    block 235  kv_cache_len =  1259, M = 1
+    block 236  kv_cache_len =  1260, M = 1
+    block 237  kv_cache_len =  1261, M = 1
+    block 238  kv_cache_len =  1262, M = 1
+    block 239  kv_cache_len =  1263, M = 1
+    block 240  kv_cache_len =  1264, M = 1
+    block 241  kv_cache_len =  1265, M = 1
+    block 242  kv_cache_len =  1266, M = 1
+    block 243  kv_cache_len =  1267, M = 1
+    block 244  kv_cache_len =  1268, M = 1
+    block 245  kv_cache_len =  1269, M = 1
+    block 246  kv_cache_len =  1270, M = 1
+    block 247  kv_cache_len =  1271, M = 1
+    block 248  kv_cache_len =  1272, M = 1
+    block 249  kv_cache_len =  1273, M = 1
+    block 250  kv_cache_len =  1274, M = 1
+    block 251  kv_cache_len =  1275, M = 1
+    block 252  kv_cache_len =  1276, M = 1
+    block 253  kv_cache_len =  1277, M = 1
+    block 254  kv_cache_len =  1278, M = 1
+    block 255  kv_cache_len =  1279, M = 1
+    block 256  kv_cache_len =  1280, M = 1
+    block 257  kv_cache_len =  1281, M = 1
+    block 258  kv_cache_len =  1282, M = 1
+    block 259  kv_cache_len =  1283, M = 1
+    block 260  kv_cache_len =  1284, M = 1
+    block 261  kv_cache_len =  1285, M = 1
+    block 262  kv_cache_len =  1286, M = 1
+    block 263  kv_cache_len =  1287, M = 1
+    block 264  kv_cache_len =  1288, M = 1
+    block 265  kv_cache_len =  1289, M = 1
+    block 266  kv_cache_len =  1290, M = 1
+    block 267  kv_cache_len =  1291, M = 1
+    block 268  kv_cache_len =  1292, M = 1
+    block 269  kv_cache_len =  1293, M = 1
+    block 270  kv_cache_len =  1294, M = 1
+    block 271  kv_cache_len =  1295, M = 1
+    block 272  kv_cache_len =  1296, M = 1
+    block 273  kv_cache_len =  1297, M = 1
+    block 274  kv_cache_len =  1298, M = 1
+    block 275  kv_cache_len =  1299, M = 1
+    block 276  kv_cache_len =  1300, M = 1
+    block 277  kv_cache_len =  1301, M = 1
+    block 278  kv_cache_len =  1302, M = 1
+    block 279  kv_cache_len =  1303, M = 1
+    block 280  kv_cache_len =  1304, M = 1
+    block 281  kv_cache_len =  1305, M = 1
+    block 282  kv_cache_len =  1306, M = 1
+    block 283  kv_cache_len =  1307, M = 1
+    block 284  kv_cache_len =  1308, M = 1
+    block 285  kv_cache_len =  1309, M = 1
+    block 286  kv_cache_len =  1310, M = 1
+    block 287  kv_cache_len =  1311, M = 1
+    block 288  kv_cache_len =  1312, M = 1
+    block 289  kv_cache_len =  1313, M = 1
+    block 290  kv_cache_len =  1314, M = 1
+    block 291  kv_cache_len =  1315, M = 1
+    block 292  kv_cache_len =  1316, M = 1
+    block 293  kv_cache_len =  1317, M = 1
+    block 294  kv_cache_len =  1318, M = 1
+    block 295  kv_cache_len =  1319, M = 1
+    block 296  kv_cache_len =  1320, M = 1
+    block 297  kv_cache_len =  1321, M = 1
+    block 298  kv_cache_len =  1322, M = 1
+    block 299  kv_cache_len =  1323, M = 1
+    block 300  kv_cache_len =  1324, M = 1
+    block 301  kv_cache_len =  1325, M = 1
+    block 302  kv_cache_len =  1326, M = 1
+    block 303  kv_cache_len =  1327, M = 1
+    block 304  kv_cache_len =  1328, M = 1
+    block 305  kv_cache_len =  1329, M = 1
+    block 306  kv_cache_len =  1330, M = 1
+    block 307  kv_cache_len =  1331, M = 1
+    block 308  kv_cache_len =  1332, M = 1
+    block 309  kv_cache_len =  1333, M = 1
+    block 310  kv_cache_len =  1334, M = 1
+    block 311  kv_cache_len =  1335, M = 1
+    block 312  kv_cache_len =  1336, M = 1
+    block 313  kv_cache_len =  1337, M = 1
+    block 314  kv_cache_len =  1338, M = 1
+    block 315  kv_cache_len =  1339, M = 1
+    block 316  kv_cache_len =  1340, M = 1
+    block 317  kv_cache_len =  1341, M = 1
+    block 318  kv_cache_len =  1342, M = 1
+    block 319  kv_cache_len =  1343, M = 1
+    block 320  kv_cache_len =  1344, M = 1
+    block 321  kv_cache_len =  1345, M = 1
+    block 322  kv_cache_len =  1346, M = 1
+    block 323  kv_cache_len =  1347, M = 1
+    block 324  kv_cache_len =  1348, M = 1
+    block 325  kv_cache_len =  1349, M = 1
+    block 326  kv_cache_len =  1350, M = 1
+    block 327  kv_cache_len =  1351, M = 1
+    block 328  kv_cache_len =  1352, M = 1
+    block 329  kv_cache_len =  1353, M = 1
+    block 330  kv_cache_len =  1354, M = 1
+    block 331  kv_cache_len =  1355, M = 1
+    block 332  kv_cache_len =  1356, M = 1
+    block 333  kv_cache_len =  1357, M = 1
+    block 334  kv_cache_len =  1358, M = 1
+    block 335  kv_cache_len =  1359, M = 1
+    block 336  kv_cache_len =  1360, M = 1
+    block 337  kv_cache_len =  1361, M = 1
+    block 338  kv_cache_len =  1362, M = 1
+    block 339  kv_cache_len =  1363, M = 1
+    block 340  kv_cache_len =  1364, M = 1
+    block 341  kv_cache_len =  1365, M = 1
+    block 342  kv_cache_len =  1366, M = 1
+    block 343  kv_cache_len =  1367, M = 1
+    block 344  kv_cache_len =  1368, M = 1
+    block 345  kv_cache_len =  1369, M = 1
+    block 346  kv_cache_len =  1370, M = 1
+    block 347  kv_cache_len =  1371, M = 1
+    block 348  kv_cache_len =  1372, M = 1
+    block 349  kv_cache_len =  1373, M = 1
+    block 350  kv_cache_len =  1374, M = 1
+    block 351  kv_cache_len =  1375, M = 1
+    block 352  kv_cache_len =  1376, M = 1
+    block 353  kv_cache_len =  1377, M = 1
+    block 354  kv_cache_len =  1378, M = 1
+    block 355  kv_cache_len =  1379, M = 1
+    block 356  kv_cache_len =  1380, M = 1
+    block 357  kv_cache_len =  1381, M = 1
+    block 358  kv_cache_len =  1382, M = 1
+    block 359  kv_cache_len =  1383, M = 1
+    block 360  kv_cache_len =  1384, M = 1
+    block 361  kv_cache_len =  1385, M = 1
+    block 362  kv_cache_len =  1386, M = 1
+    block 363  kv_cache_len =  1387, M = 1
+    block 364  kv_cache_len =  1388, M = 1
+    block 365  kv_cache_len =  1389, M = 1
+    block 366  kv_cache_len =  1390, M = 1
+    block 367  kv_cache_len =  1391, M = 1
+    block 368  kv_cache_len =  1392, M = 1
+    block 369  kv_cache_len =  1393, M = 1
+    block 370  kv_cache_len =  1394, M = 1
+    block 371  kv_cache_len =  1395, M = 1
+    block 372  kv_cache_len =  1396, M = 1
+    block 373  kv_cache_len =  1397, M = 1
+    block 374  kv_cache_len =  1398, M = 1
+    block 375  kv_cache_len =  1399, M = 1
+    block 376  kv_cache_len =  1400, M = 1
+    block 377  kv_cache_len =  1401, M = 1
+    block 378  kv_cache_len =  1402, M = 1
+    block 379  kv_cache_len =  1403, M = 1
+    block 380  kv_cache_len =  1404, M = 1
+    block 381  kv_cache_len =  1405, M = 1
+    block 382  kv_cache_len =  1406, M = 1
+    block 383  kv_cache_len =  1407, M = 1
+    block 384  kv_cache_len =  1408, M = 1
+    block 385  kv_cache_len =  1409, M = 1
+    block 386  kv_cache_len =  1410, M = 1
+    block 387  kv_cache_len =  1411, M = 1
+    block 388  kv_cache_len =  1412, M = 1
+    block 389  kv_cache_len =  1413, M = 1
+    block 390  kv_cache_len =  1414, M = 1
+    block 391  kv_cache_len =  1415, M = 1
+    block 392  kv_cache_len =  1416, M = 1
+    block 393  kv_cache_len =  1417, M = 1
+    block 394  kv_cache_len =  1418, M = 1
+    block 395  kv_cache_len =  1419, M = 1
+    block 396  kv_cache_len =  1420, M = 1
+    block 397  kv_cache_len =  1421, M = 1
+    block 398  kv_cache_len =  1422, M = 1
+    block 399  kv_cache_len =  1423, M = 1
+    block 400  kv_cache_len =  1424, M = 1
+    block 401  kv_cache_len =  1425, M = 1
+    block 402  kv_cache_len =  1426, M = 1
+    block 403  kv_cache_len =  1427, M = 1
+    block 404  kv_cache_len =  1428, M = 1
+    block 405  kv_cache_len =  1429, M = 1
+    block 406  kv_cache_len =  1430, M = 1
+    block 407  kv_cache_len =  1431, M = 1
+    block 408  kv_cache_len =  1432, M = 1
+    block 409  kv_cache_len =  1433, M = 1
+    block 410  kv_cache_len =  1434, M = 1
+    block 411  kv_cache_len =  1435, M = 1
+    block 412  kv_cache_len =  1436, M = 1
+    block 413  kv_cache_len =  1437, M = 1
+    block 414  kv_cache_len =  1438, M = 1
+    block 415  kv_cache_len =  1439, M = 1
+    block 416  kv_cache_len =  1440, M = 1
+    block 417  kv_cache_len =  1441, M = 1
+    block 418  kv_cache_len =  1442, M = 1
+    block 419  kv_cache_len =  1443, M = 1
+    block 420  kv_cache_len =  1444, M = 1
+    block 421  kv_cache_len =  1445, M = 1
+    block 422  kv_cache_len =  1446, M = 1
+    block 423  kv_cache_len =  1447, M = 1
+    block 424  kv_cache_len =  1448, M = 1
+    block 425  kv_cache_len =  1449, M = 1
+    block 426  kv_cache_len =  1450, M = 1
+    block 427  kv_cache_len =  1451, M = 1
+    block 428  kv_cache_len =  1452, M = 1
+    block 429  kv_cache_len =  1453, M = 1
+    block 430  kv_cache_len =  1454, M = 1
+    block 431  kv_cache_len =  1455, M = 1
+    block 432  kv_cache_len =  1456, M = 1
+    block 433  kv_cache_len =  1457, M = 1
+    block 434  kv_cache_len =  1458, M = 1
+    block 435  kv_cache_len =  1459, M = 1
+    block 436  kv_cache_len =  1460, M = 1
+    block 437  kv_cache_len =  1461, M = 1
+    block 438  kv_cache_len =  1462, M = 1
+    block 439  kv_cache_len =  1463, M = 1
+    block 440  kv_cache_len =  1464, M = 1
+    block 441  kv_cache_len =  1465, M = 1
+    block 442  kv_cache_len =  1466, M = 1
+    block 443  kv_cache_len =  1467, M = 1
+    block 444  kv_cache_len =  1468, M = 1
+    block 445  kv_cache_len =  1469, M = 1
+    block 446  kv_cache_len =  1470, M = 1
+    block 447  kv_cache_len =  1471, M = 1
+    block 448  kv_cache_len =  1472, M = 1
+    block 449  kv_cache_len =  1473, M = 1
+    block 450  kv_cache_len =  1474, M = 1
+    block 451  kv_cache_len =  1475, M = 1
+    block 452  kv_cache_len =  1476, M = 1
+    block 453  kv_cache_len =  1477, M = 1
+    block 454  kv_cache_len =  1478, M = 1
+    block 455  kv_cache_len =  1479, M = 1
+    block 456  kv_cache_len =  1480, M = 1
+    block 457  kv_cache_len =  1481, M = 1
+    block 458  kv_cache_len =  1482, M = 1
+    block 459  kv_cache_len =  1483, M = 1
+    block 460  kv_cache_len =  1484, M = 1
+    block 461  kv_cache_len =  1485, M = 1
+    block 462  kv_cache_len =  1486, M = 1
+    block 463  kv_cache_len =  1487, M = 1
+    block 464  kv_cache_len =  1488, M = 1
+    block 465  kv_cache_len =  1489, M = 1
+    block 466  kv_cache_len =  1490, M = 1
+    block 467  kv_cache_len =  1491, M = 1
+    block 468  kv_cache_len =  1492, M = 1
+    block 469  kv_cache_len =  1493, M = 1
+    block 470  kv_cache_len =  1494, M = 1
+    block 471  kv_cache_len =  1495, M = 1
+    block 472  kv_cache_len =  1496, M = 1
+    block 473  kv_cache_len =  1497, M = 1
+    block 474  kv_cache_len =  1498, M = 1
+    block 475  kv_cache_len =  1499, M = 1
+    block 476  kv_cache_len =  1500, M = 1
+    block 477  kv_cache_len =  1501, M = 1
+    block 478  kv_cache_len =  1502, M = 1
+    block 479  kv_cache_len =  1503, M = 1
+    block 480  kv_cache_len =  1504, M = 1
+    block 481  kv_cache_len =  1505, M = 1
+    block 482  kv_cache_len =  1506, M = 1
+    block 483  kv_cache_len =  1507, M = 1
+    block 484  kv_cache_len =  1508, M = 1
+    block 485  kv_cache_len =  1509, M = 1
+    block 486  kv_cache_len =  1510, M = 1
+    block 487  kv_cache_len =  1511, M = 1
+    block 488  kv_cache_len =  1512, M = 1
+    block 489  kv_cache_len =  1513, M = 1
+    block 490  kv_cache_len =  1514, M = 1
+    block 491  kv_cache_len =  1515, M = 1
+    block 492  kv_cache_len =  1516, M = 1
+    block 493  kv_cache_len =  1517, M = 1
+    block 494  kv_cache_len =  1518, M = 1
+    block 495  kv_cache_len =  1519, M = 1
+    block 496  kv_cache_len =  1520, M = 1
+    block 497  kv_cache_len =  1521, M = 1
+    block 498  kv_cache_len =  1522, M = 1
+    block 499  kv_cache_len =  1523, M = 1
+    block 500  kv_cache_len =  1524, M = 1
+    block 501  kv_cache_len =  1525, M = 1
+    block 502  kv_cache_len =  1526, M = 1
+    block 503  kv_cache_len =  1527, M = 1
+    block 504  kv_cache_len =  1528, M = 1
+    block 505  kv_cache_len =  1529, M = 1
+    block 506  kv_cache_len =  1530, M = 1
+    block 507  kv_cache_len =  1531, M = 1
+    block 508  kv_cache_len =  1532, M = 1
+    block 509  kv_cache_len =  1533, M = 1
+    block 510  kv_cache_len =  1534, M = 1
+    block 511  kv_cache_len =  1535, M = 1
+    block 512  kv_cache_len =  1536, M = 1
+    block 513  kv_cache_len =  1537, M = 1
+    block 514  kv_cache_len =  1538, M = 1
+    block 515  kv_cache_len =  1539, M = 1
+    block 516  kv_cache_len =  1540, M = 1
+    block 517  kv_cache_len =  1541, M = 1
+    block 518  kv_cache_len =  1542, M = 1
+    block 519  kv_cache_len =  1543, M = 1
+    block 520  kv_cache_len =  1544, M = 1
+    block 521  kv_cache_len =  1545, M = 1
+    block 522  kv_cache_len =  1546, M = 1
+    block 523  kv_cache_len =  1547, M = 1
+    block 524  kv_cache_len =  1548, M = 1
+    block 525  kv_cache_len =  1549, M = 1
+    block 526  kv_cache_len =  1550, M = 1
+    block 527  kv_cache_len =  1551, M = 1
+    block 528  kv_cache_len =  1552, M = 1
+    block 529  kv_cache_len =  1553, M = 1
+    block 530  kv_cache_len =  1554, M = 1
+    block 531  kv_cache_len =  1555, M = 1
+    block 532  kv_cache_len =  1556, M = 1
+    block 533  kv_cache_len =  1557, M = 1
+    block 534  kv_cache_len =  1558, M = 1
+    block 535  kv_cache_len =  1559, M = 1
+    block 536  kv_cache_len =  1560, M = 1
+    block 537  kv_cache_len =  1561, M = 1
+    block 538  kv_cache_len =  1562, M = 1
+    block 539  kv_cache_len =  1563, M = 1
+    block 540  kv_cache_len =  1564, M = 1
+    block 541  kv_cache_len =  1565, M = 1
+    block 542  kv_cache_len =  1566, M = 1
+    block 543  kv_cache_len =  1567, M = 1
+    block 544  kv_cache_len =  1568, M = 1
+    block 545  kv_cache_len =  1569, M = 1
+    block 546  kv_cache_len =  1570, M = 1
+    block 547  kv_cache_len =  1571, M = 1
+    block 548  kv_cache_len =  1572, M = 1
+    block 549  kv_cache_len =  1573, M = 1
+    block 550  kv_cache_len =  1574, M = 1
+    block 551  kv_cache_len =  1575, M = 1
+    block 552  kv_cache_len =  1576, M = 1
+    block 553  kv_cache_len =  1577, M = 1
+    block 554  kv_cache_len =  1578, M = 1
+    block 555  kv_cache_len =  1579, M = 1
+    block 556  kv_cache_len =  1580, M = 1
+    block 557  kv_cache_len =  1581, M = 1
+    block 558  kv_cache_len =  1582, M = 1
+    block 559  kv_cache_len =  1583, M = 1
+    block 560  kv_cache_len =  1584, M = 1
+    block 561  kv_cache_len =  1585, M = 1
+    block 562  kv_cache_len =  1586, M = 1
+    block 563  kv_cache_len =  1587, M = 1
+    block 564  kv_cache_len =  1588, M = 1
+    block 565  kv_cache_len =  1589, M = 1
+    block 566  kv_cache_len =  1590, M = 1
+    block 567  kv_cache_len =  1591, M = 1
+    block 568  kv_cache_len =  1592, M = 1
+    block 569  kv_cache_len =  1593, M = 1
+    block 570  kv_cache_len =  1594, M = 1
+    block 571  kv_cache_len =  1595, M = 1
+    block 572  kv_cache_len =  1596, M = 1
+    block 573  kv_cache_len =  1597, M = 1
+    block 574  kv_cache_len =  1598, M = 1
+    block 575  kv_cache_len =  1599, M = 1
+    block 576  kv_cache_len =  1600, M = 1
+    block 577  kv_cache_len =  1601, M = 1
+    block 578  kv_cache_len =  1602, M = 1
+    block 579  kv_cache_len =  1603, M = 1
+    block 580  kv_cache_len =  1604, M = 1
+    block 581  kv_cache_len =  1605, M = 1
+    block 582  kv_cache_len =  1606, M = 1
+    block 583  kv_cache_len =  1607, M = 1
+    block 584  kv_cache_len =  1608, M = 1
+    block 585  kv_cache_len =  1609, M = 1
+    block 586  kv_cache_len =  1610, M = 1
+    block 587  kv_cache_len =  1611, M = 1
+    block 588  kv_cache_len =  1612, M = 1
+    block 589  kv_cache_len =  1613, M = 1
+    block 590  kv_cache_len =  1614, M = 1
+    block 591  kv_cache_len =  1615, M = 1
+    block 592  kv_cache_len =  1616, M = 1
+    block 593  kv_cache_len =  1617, M = 1
+    block 594  kv_cache_len =  1618, M = 1
+    block 595  kv_cache_len =  1619, M = 1
+    block 596  kv_cache_len =  1620, M = 1
+    block 597  kv_cache_len =  1621, M = 1
+    block 598  kv_cache_len =  1622, M = 1
+    block 599  kv_cache_len =  1623, M = 1
+    block 600  kv_cache_len =  1624, M = 1
+    block 601  kv_cache_len =  1625, M = 1
+    block 602  kv_cache_len =  1626, M = 1
+    block 603  kv_cache_len =  1627, M = 1
+    block 604  kv_cache_len =  1628, M = 1
+    block 605  kv_cache_len =  1629, M = 1
+    block 606  kv_cache_len =  1630, M = 1
+    block 607  kv_cache_len =  1631, M = 1
+    block 608  kv_cache_len =  1632, M = 1
+    block 609  kv_cache_len =  1633, M = 1
+    block 610  kv_cache_len =  1634, M = 1
+    block 611  kv_cache_len =  1635, M = 1
+    block 612  kv_cache_len =  1636, M = 1
+    block 613  kv_cache_len =  1637, M = 1
+    block 614  kv_cache_len =  1638, M = 1
+    block 615  kv_cache_len =  1639, M = 1
+    block 616  kv_cache_len =  1640, M = 1
+    block 617  kv_cache_len =  1641, M = 1
+    block 618  kv_cache_len =  1642, M = 1
+    block 619  kv_cache_len =  1643, M = 1
+    block 620  kv_cache_len =  1644, M = 1
+    block 621  kv_cache_len =  1645, M = 1
+    block 622  kv_cache_len =  1646, M = 1
+    block 623  kv_cache_len =  1647, M = 1
+    block 624  kv_cache_len =  1648, M = 1
+    block 625  kv_cache_len =  1649, M = 1
+    block 626  kv_cache_len =  1650, M = 1
+    block 627  kv_cache_len =  1651, M = 1
+    block 628  kv_cache_len =  1652, M = 1
+    block 629  kv_cache_len =  1653, M = 1
+    block 630  kv_cache_len =  1654, M = 1
+    block 631  kv_cache_len =  1655, M = 1
+    block 632  kv_cache_len =  1656, M = 1
+    block 633  kv_cache_len =  1657, M = 1
+    block 634  kv_cache_len =  1658, M = 1
+    block 635  kv_cache_len =  1659, M = 1
+    block 636  kv_cache_len =  1660, M = 1
+    block 637  kv_cache_len =  1661, M = 1
+    block 638  kv_cache_len =  1662, M = 1
+    block 639  kv_cache_len =  1663, M = 1
+    block 640  kv_cache_len =  1664, M = 1
+    block 641  kv_cache_len =  1665, M = 1
+    block 642  kv_cache_len =  1666, M = 1
+    block 643  kv_cache_len =  1667, M = 1
+    block 644  kv_cache_len =  1668, M = 1
+    block 645  kv_cache_len =  1669, M = 1
+    block 646  kv_cache_len =  1670, M = 1
+    block 647  kv_cache_len =  1671, M = 1
+    block 648  kv_cache_len =  1672, M = 1
+    block 649  kv_cache_len =  1673, M = 1
+    block 650  kv_cache_len =  1674, M = 1
+    block 651  kv_cache_len =  1675, M = 1
+    block 652  kv_cache_len =  1676, M = 1
+    block 653  kv_cache_len =  1677, M = 1
+    block 654  kv_cache_len =  1678, M = 1
+    block 655  kv_cache_len =  1679, M = 1
+    block 656  kv_cache_len =  1680, M = 1
+    block 657  kv_cache_len =  1681, M = 1
+    block 658  kv_cache_len =  1682, M = 1
+    block 659  kv_cache_len =  1683, M = 1
+    block 660  kv_cache_len =  1684, M = 1
+    block 661  kv_cache_len =  1685, M = 1
+    block 662  kv_cache_len =  1686, M = 1
+    block 663  kv_cache_len =  1687, M = 1
+    block 664  kv_cache_len =  1688, M = 1
+    block 665  kv_cache_len =  1689, M = 1
+    block 666  kv_cache_len =  1690, M = 1
+    block 667  kv_cache_len =  1691, M = 1
+    block 668  kv_cache_len =  1692, M = 1
+    block 669  kv_cache_len =  1693, M = 1
+    block 670  kv_cache_len =  1694, M = 1
+    block 671  kv_cache_len =  1695, M = 1
+    block 672  kv_cache_len =  1696, M = 1
+    block 673  kv_cache_len =  1697, M = 1
+    block 674  kv_cache_len =  1698, M = 1
+    block 675  kv_cache_len =  1699, M = 1
+    block 676  kv_cache_len =  1700, M = 1
+    block 677  kv_cache_len =  1701, M = 1
+    block 678  kv_cache_len =  1702, M = 1
+    block 679  kv_cache_len =  1703, M = 1
+    block 680  kv_cache_len =  1704, M = 1
+    block 681  kv_cache_len =  1705, M = 1
+    block 682  kv_cache_len =  1706, M = 1
+    block 683  kv_cache_len =  1707, M = 1
+    block 684  kv_cache_len =  1708, M = 1
+    block 685  kv_cache_len =  1709, M = 1
+    block 686  kv_cache_len =  1710, M = 1
+    block 687  kv_cache_len =  1711, M = 1
+    block 688  kv_cache_len =  1712, M = 1
+    block 689  kv_cache_len =  1713, M = 1
+    block 690  kv_cache_len =  1714, M = 1
+    block 691  kv_cache_len =  1715, M = 1
+    block 692  kv_cache_len =  1716, M = 1
+    block 693  kv_cache_len =  1717, M = 1
+    block 694  kv_cache_len =  1718, M = 1
+    block 695  kv_cache_len =  1719, M = 1
+    block 696  kv_cache_len =  1720, M = 1
+    block 697  kv_cache_len =  1721, M = 1
+    block 698  kv_cache_len =  1722, M = 1
+    block 699  kv_cache_len =  1723, M = 1
+    block 700  kv_cache_len =  1724, M = 1
+    block 701  kv_cache_len =  1725, M = 1
+    block 702  kv_cache_len =  1726, M = 1
+    block 703  kv_cache_len =  1727, M = 1
+    block 704  kv_cache_len =  1728, M = 1
+    block 705  kv_cache_len =  1729, M = 1
+    block 706  kv_cache_len =  1730, M = 1
+    block 707  kv_cache_len =  1731, M = 1
+    block 708  kv_cache_len =  1732, M = 1
+    block 709  kv_cache_len =  1733, M = 1
+    block 710  kv_cache_len =  1734, M = 1
+    block 711  kv_cache_len =  1735, M = 1
+    block 712  kv_cache_len =  1736, M = 1
+    block 713  kv_cache_len =  1737, M = 1
+    block 714  kv_cache_len =  1738, M = 1
+    block 715  kv_cache_len =  1739, M = 1
+    block 716  kv_cache_len =  1740, M = 1
+    block 717  kv_cache_len =  1741, M = 1
+    block 718  kv_cache_len =  1742, M = 1
+    block 719  kv_cache_len =  1743, M = 1
+    block 720  kv_cache_len =  1744, M = 1
+    block 721  kv_cache_len =  1745, M = 1
+    block 722  kv_cache_len =  1746, M = 1
+    block 723  kv_cache_len =  1747, M = 1
+    block 724  kv_cache_len =  1748, M = 1
+    block 725  kv_cache_len =  1749, M = 1
+    block 726  kv_cache_len =  1750, M = 1
+    block 727  kv_cache_len =  1751, M = 1
+    block 728  kv_cache_len =  1752, M = 1
+    block 729  kv_cache_len =  1753, M = 1
+    block 730  kv_cache_len =  1754, M = 1
+    block 731  kv_cache_len =  1755, M = 1
+    block 732  kv_cache_len =  1756, M = 1
+    block 733  kv_cache_len =  1757, M = 1
+    block 734  kv_cache_len =  1758, M = 1
+    block 735  kv_cache_len =  1759, M = 1
+    block 736  kv_cache_len =  1760, M = 1
+    block 737  kv_cache_len =  1761, M = 1
+    block 738  kv_cache_len =  1762, M = 1
+    block 739  kv_cache_len =  1763, M = 1
+    block 740  kv_cache_len =  1764, M = 1
+    block 741  kv_cache_len =  1765, M = 1
+    block 742  kv_cache_len =  1766, M = 1
+    block 743  kv_cache_len =  1767, M = 1
+    block 744  kv_cache_len =  1768, M = 1
+    block 745  kv_cache_len =  1769, M = 1
+    block 746  kv_cache_len =  1770, M = 1
+    block 747  kv_cache_len =  1771, M = 1
+    block 748  kv_cache_len =  1772, M = 1
+    block 749  kv_cache_len =  1773, M = 1
+    block 750  kv_cache_len =  1774, M = 1
+    block 751  kv_cache_len =  1775, M = 1
+    block 752  kv_cache_len =  1776, M = 1
+    block 753  kv_cache_len =  1777, M = 1
+    block 754  kv_cache_len =  1778, M = 1
+    block 755  kv_cache_len =  1779, M = 1
+    block 756  kv_cache_len =  1780, M = 1
+    block 757  kv_cache_len =  1781, M = 1
+    block 758  kv_cache_len =  1782, M = 1
+    block 759  kv_cache_len =  1783, M = 1
+    block 760  kv_cache_len =  1784, M = 1
+    block 761  kv_cache_len =  1785, M = 1
+    block 762  kv_cache_len =  1786, M = 1
+    block 763  kv_cache_len =  1787, M = 1
+    block 764  kv_cache_len =  1788, M = 1
+    block 765  kv_cache_len =  1789, M = 1
+    block 766  kv_cache_len =  1790, M = 1
+    block 767  kv_cache_len =  1791, M = 1
+    block 768  kv_cache_len =  1792, M = 1
+    block 769  kv_cache_len =  1793, M = 1
+    block 770  kv_cache_len =  1794, M = 1
+    block 771  kv_cache_len =  1795, M = 1
+    block 772  kv_cache_len =  1796, M = 1
+    block 773  kv_cache_len =  1797, M = 1
+    block 774  kv_cache_len =  1798, M = 1
+    block 775  kv_cache_len =  1799, M = 1
+    block 776  kv_cache_len =  1800, M = 1
+    block 777  kv_cache_len =  1801, M = 1
+    block 778  kv_cache_len =  1802, M = 1
+    block 779  kv_cache_len =  1803, M = 1
+    block 780  kv_cache_len =  1804, M = 1
+    block 781  kv_cache_len =  1805, M = 1
+    block 782  kv_cache_len =  1806, M = 1
+    block 783  kv_cache_len =  1807, M = 1
+    block 784  kv_cache_len =  1808, M = 1
+    block 785  kv_cache_len =  1809, M = 1
+    block 786  kv_cache_len =  1810, M = 1
+    block 787  kv_cache_len =  1811, M = 1
+    block 788  kv_cache_len =  1812, M = 1
+    block 789  kv_cache_len =  1813, M = 1
+    block 790  kv_cache_len =  1814, M = 1
+    block 791  kv_cache_len =  1815, M = 1
+    block 792  kv_cache_len =  1816, M = 1
+    block 793  kv_cache_len =  1817, M = 1
+    block 794  kv_cache_len =  1818, M = 1
+    block 795  kv_cache_len =  1819, M = 1
+    block 796  kv_cache_len =  1820, M = 1
+    block 797  kv_cache_len =  1821, M = 1
+    block 798  kv_cache_len =  1822, M = 1
+    block 799  kv_cache_len =  1823, M = 1
+    block 800  kv_cache_len =  1824, M = 1
+    block 801  kv_cache_len =  1825, M = 1
+    block 802  kv_cache_len =  1826, M = 1
+    block 803  kv_cache_len =  1827, M = 1
+    block 804  kv_cache_len =  1828, M = 1
+    block 805  kv_cache_len =  1829, M = 1
+    block 806  kv_cache_len =  1830, M = 1
+    block 807  kv_cache_len =  1831, M = 1
+    block 808  kv_cache_len =  1832, M = 1
+    block 809  kv_cache_len =  1833, M = 1
+    block 810  kv_cache_len =  1834, M = 1
+    block 811  kv_cache_len =  1835, M = 1
+    block 812  kv_cache_len =  1836, M = 1
+    block 813  kv_cache_len =  1837, M = 1
+    block 814  kv_cache_len =  1838, M = 1
+    block 815  kv_cache_len =  1839, M = 1
+    block 816  kv_cache_len =  1840, M = 1
+    block 817  kv_cache_len =  1841, M = 1
+    block 818  kv_cache_len =  1842, M = 1
+    block 819  kv_cache_len =  1843, M = 1
+    block 820  kv_cache_len =  1844, M = 1
+    block 821  kv_cache_len =  1845, M = 1
+    block 822  kv_cache_len =  1846, M = 1
+    block 823  kv_cache_len =  1847, M = 1
+    block 824  kv_cache_len =  1848, M = 1
+    block 825  kv_cache_len =  1849, M = 1
+    block 826  kv_cache_len =  1850, M = 1
+    block 827  kv_cache_len =  1851, M = 1
+    block 828  kv_cache_len =  1852, M = 1
+    block 829  kv_cache_len =  1853, M = 1
+    block 830  kv_cache_len =  1854, M = 1
+    block 831  kv_cache_len =  1855, M = 1
+    block 832  kv_cache_len =  1856, M = 1
+    block 833  kv_cache_len =  1857, M = 1
+    block 834  kv_cache_len =  1858, M = 1
+    block 835  kv_cache_len =  1859, M = 1
+    block 836  kv_cache_len =  1860, M = 1
+    block 837  kv_cache_len =  1861, M = 1
+    block 838  kv_cache_len =  1862, M = 1
+    block 839  kv_cache_len =  1863, M = 1
+    block 840  kv_cache_len =  1864, M = 1
+    block 841  kv_cache_len =  1865, M = 1
+    block 842  kv_cache_len =  1866, M = 1
+    block 843  kv_cache_len =  1867, M = 1
+    block 844  kv_cache_len =  1868, M = 1
+    block 845  kv_cache_len =  1869, M = 1
+    block 846  kv_cache_len =  1870, M = 1
+    block 847  kv_cache_len =  1871, M = 1
+    block 848  kv_cache_len =  1872, M = 1
+    block 849  kv_cache_len =  1873, M = 1
+    block 850  kv_cache_len =  1874, M = 1
+    block 851  kv_cache_len =  1875, M = 1
+    block 852  kv_cache_len =  1876, M = 1
+    block 853  kv_cache_len =  1877, M = 1
+    block 854  kv_cache_len =  1878, M = 1
+    block 855  kv_cache_len =  1879, M = 1
+    block 856  kv_cache_len =  1880, M = 1
+    block 857  kv_cache_len =  1881, M = 1
+    block 858  kv_cache_len =  1882, M = 1
+    block 859  kv_cache_len =  1883, M = 1
+    block 860  kv_cache_len =  1884, M = 1
+    block 861  kv_cache_len =  1885, M = 1
+    block 862  kv_cache_len =  1886, M = 1
+    block 863  kv_cache_len =  1887, M = 1
+    block 864  kv_cache_len =  1888, M = 1
+    block 865  kv_cache_len =  1889, M = 1
+    block 866  kv_cache_len =  1890, M = 1
+    block 867  kv_cache_len =  1891, M = 1
+    block 868  kv_cache_len =  1892, M = 1
+    block 869  kv_cache_len =  1893, M = 1
+    block 870  kv_cache_len =  1894, M = 1
+    block 871  kv_cache_len =  1895, M = 1
+    block 872  kv_cache_len =  1896, M = 1
+    block 873  kv_cache_len =  1897, M = 1
+    block 874  kv_cache_len =  1898, M = 1
+    block 875  kv_cache_len =  1899, M = 1
+    block 876  kv_cache_len =  1900, M = 1
+    block 877  kv_cache_len =  1901, M = 1
+    block 878  kv_cache_len =  1902, M = 1
+    block 879  kv_cache_len =  1903, M = 1
+    block 880  kv_cache_len =  1904, M = 1
+    block 881  kv_cache_len =  1905, M = 1
+    block 882  kv_cache_len =  1906, M = 1
+    block 883  kv_cache_len =  1907, M = 1
+    block 884  kv_cache_len =  1908, M = 1
+    block 885  kv_cache_len =  1909, M = 1
+    block 886  kv_cache_len =  1910, M = 1
+    block 887  kv_cache_len =  1911, M = 1
+    block 888  kv_cache_len =  1912, M = 1
+    block 889  kv_cache_len =  1913, M = 1
+    block 890  kv_cache_len =  1914, M = 1
+    block 891  kv_cache_len =  1915, M = 1
+    block 892  kv_cache_len =  1916, M = 1
+    block 893  kv_cache_len =  1917, M = 1
+    block 894  kv_cache_len =  1918, M = 1
+    block 895  kv_cache_len =  1919, M = 1
+    block 896  kv_cache_len =  1920, M = 1
+    block 897  kv_cache_len =  1921, M = 1
+    block 898  kv_cache_len =  1922, M = 1
+    block 899  kv_cache_len =  1923, M = 1
+    block 900  kv_cache_len =  1924, M = 1
+    block 901  kv_cache_len =  1925, M = 1
+    block 902  kv_cache_len =  1926, M = 1
+    block 903  kv_cache_len =  1927, M = 1
+    block 904  kv_cache_len =  1928, M = 1
+    block 905  kv_cache_len =  1929, M = 1
+    block 906  kv_cache_len =  1930, M = 1
+    block 907  kv_cache_len =  1931, M = 1
+    block 908  kv_cache_len =  1932, M = 1
+    block 909  kv_cache_len =  1933, M = 1
+    block 910  kv_cache_len =  1934, M = 1
+    block 911  kv_cache_len =  1935, M = 1
+    block 912  kv_cache_len =  1936, M = 1
+    block 913  kv_cache_len =  1937, M = 1
+    block 914  kv_cache_len =  1938, M = 1
+    block 915  kv_cache_len =  1939, M = 1
+    block 916  kv_cache_len =  1940, M = 1
+    block 917  kv_cache_len =  1941, M = 1
+    block 918  kv_cache_len =  1942, M = 1
+    block 919  kv_cache_len =  1943, M = 1
+    block 920  kv_cache_len =  1944, M = 1
+    block 921  kv_cache_len =  1945, M = 1
+    block 922  kv_cache_len =  1946, M = 1
+    block 923  kv_cache_len =  1947, M = 1
+    block 924  kv_cache_len =  1948, M = 1
+    block 925  kv_cache_len =  1949, M = 1
+    block 926  kv_cache_len =  1950, M = 1
+    block 927  kv_cache_len =  1951, M = 1
+    block 928  kv_cache_len =  1952, M = 1
+    block 929  kv_cache_len =  1953, M = 1
+    block 930  kv_cache_len =  1954, M = 1
+    block 931  kv_cache_len =  1955, M = 1
+    block 932  kv_cache_len =  1956, M = 1
+    block 933  kv_cache_len =  1957, M = 1
+    block 934  kv_cache_len =  1958, M = 1
+    block 935  kv_cache_len =  1959, M = 1
+    block 936  kv_cache_len =  1960, M = 1
+    block 937  kv_cache_len =  1961, M = 1
+    block 938  kv_cache_len =  1962, M = 1
+    block 939  kv_cache_len =  1963, M = 1
+    block 940  kv_cache_len =  1964, M = 1
+    block 941  kv_cache_len =  1965, M = 1
+    block 942  kv_cache_len =  1966, M = 1
+    block 943  kv_cache_len =  1967, M = 1
+    block 944  kv_cache_len =  1968, M = 1
+    block 945  kv_cache_len =  1969, M = 1
+    block 946  kv_cache_len =  1970, M = 1
+    block 947  kv_cache_len =  1971, M = 1
+    block 948  kv_cache_len =  1972, M = 1
+    block 949  kv_cache_len =  1973, M = 1
+    block 950  kv_cache_len =  1974, M = 1
+    block 951  kv_cache_len =  1975, M = 1
+    block 952  kv_cache_len =  1976, M = 1
+    block 953  kv_cache_len =  1977, M = 1
+    block 954  kv_cache_len =  1978, M = 1
+    block 955  kv_cache_len =  1979, M = 1
+    block 956  kv_cache_len =  1980, M = 1
+    block 957  kv_cache_len =  1981, M = 1
+    block 958  kv_cache_len =  1982, M = 1
+    block 959  kv_cache_len =  1983, M = 1
+    block 960  kv_cache_len =  1984, M = 1
+    block 961  kv_cache_len =  1985, M = 1
+    block 962  kv_cache_len =  1986, M = 1
+    block 963  kv_cache_len =  1987, M = 1
+    block 964  kv_cache_len =  1988, M = 1
+    block 965  kv_cache_len =  1989, M = 1
+    block 966  kv_cache_len =  1990, M = 1
+    block 967  kv_cache_len =  1991, M = 1
+    block 968  kv_cache_len =  1992, M = 1
+    block 969  kv_cache_len =  1993, M = 1
+    block 970  kv_cache_len =  1994, M = 1
+    block 971  kv_cache_len =  1995, M = 1
+    block 972  kv_cache_len =  1996, M = 1
+    block 973  kv_cache_len =  1997, M = 1
+    block 974  kv_cache_len =  1998, M = 1
+    block 975  kv_cache_len =  1999, M = 1
+    block 976  kv_cache_len =  2000, M = 1
+    block 977  kv_cache_len =  2001, M = 1
+    block 978  kv_cache_len =  2002, M = 1
+    block 979  kv_cache_len =  2003, M = 1
+    block 980  kv_cache_len =  2004, M = 1
+    block 981  kv_cache_len =  2005, M = 1
+    block 982  kv_cache_len =  2006, M = 1
+    block 983  kv_cache_len =  2007, M = 1
+    block 984  kv_cache_len =  2008, M = 1
+    block 985  kv_cache_len =  2009, M = 1
+    block 986  kv_cache_len =  2010, M = 1
+    block 987  kv_cache_len =  2011, M = 1
+    block 988  kv_cache_len =  2012, M = 1
+    block 989  kv_cache_len =  2013, M = 1
+    block 990  kv_cache_len =  2014, M = 1
+    block 991  kv_cache_len =  2015, M = 1
+    block 992  kv_cache_len =  2016, M = 1
+    block 993  kv_cache_len =  2017, M = 1
+    block 994  kv_cache_len =  2018, M = 1
+    block 995  kv_cache_len =  2019, M = 1
+    block 996  kv_cache_len =  2020, M = 1
+    block 997  kv_cache_len =  2021, M = 1
+    block 998  kv_cache_len =  2022, M = 1
+    block 999  kv_cache_len =  2023, M = 1
+    block 1000  kv_cache_len =  2024, M = 1
+    block 1001  kv_cache_len =  2025, M = 1
+    block 1002  kv_cache_len =  2026, M = 1
+    block 1003  kv_cache_len =  2027, M = 1
+    block 1004  kv_cache_len =  2028, M = 1
+    block 1005  kv_cache_len =  2029, M = 1
+    block 1006  kv_cache_len =  2030, M = 1
+    block 1007  kv_cache_len =  2031, M = 1
+    block 1008  kv_cache_len =  2032, M = 1
+    block 1009  kv_cache_len =  2033, M = 1
+    block 1010  kv_cache_len =  2034, M = 1
+    block 1011  kv_cache_len =  2035, M = 1
+    block 1012  kv_cache_len =  2036, M = 1
+    block 1013  kv_cache_len =  2037, M = 1
+    block 1014  kv_cache_len =  2038, M = 1
+    block 1015  kv_cache_len =  2039, M = 1
+    block 1016  kv_cache_len =  2040, M = 1
+    block 1017  kv_cache_len =  2041, M = 1
+    block 1018  kv_cache_len =  2042, M = 1
+    block 1019  kv_cache_len =  2043, M = 1
+    block 1020  kv_cache_len =  2044, M = 1
+    block 1021  kv_cache_len =  2045, M = 1
+    block 1022  kv_cache_len =  2046, M = 1
+    block 1023  kv_cache_len =  2047, M = 1  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [01:10<08:14, 70.71s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [01:57<05:39, 56.63s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [02:44<04:21, 52.36s/it]Loading checkpoint shards:  50%|█████     | 4/8 [03:33<03:23, 50.79s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [04:20<02:28, 49.46s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [05:07<01:37, 48.79s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [05:55<00:48, 48.57s/it]Loading checkpoint shards: 100%|██████████| 8/8 [06:42<00:00, 47.99s/it]Loading checkpoint shards: 100%|██████████| 8/8 [06:42<00:00, 50.33s/it]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=1023, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 1023, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 1023, first step)
+[profiler] cudaProfilerStart — block 1023, kv_cache_len = 2047, query_len (M) = 1
+[profiler] cudaProfilerStop — captured 1 forward pass.
+[timing] Average latency: 4747364.00 ms  (single-step (block 1023, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 3708526
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in1024_out1024_block1_kvcache_last_block_roofline_memory.ncu-rep
+[profile] llada21-mini kvcache b=1 in=1024 out=1024 block=4 last_block=255
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+==PROF== Connected to process 3815456 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 1024
+  output_len     : 1024
+  block_length   : 4
+  num_blocks     : 256
+  profile_mode   : single-step
+  target_block   : 255  (kv_cache_len = 2044, query_len M = 4)
+  captured step  : single forward pass of target block (KV-cache mode)
+
+  NOTE: KV-cache is used — M = block_length for every block.
+  KV-cache length grows with block index:
+    block   0  kv_cache_len =  1024, M = 4
+    block   1  kv_cache_len =  1028, M = 4
+    block   2  kv_cache_len =  1032, M = 4
+    block   3  kv_cache_len =  1036, M = 4
+    block   4  kv_cache_len =  1040, M = 4
+    block   5  kv_cache_len =  1044, M = 4
+    block   6  kv_cache_len =  1048, M = 4
+    block   7  kv_cache_len =  1052, M = 4
+    block   8  kv_cache_len =  1056, M = 4
+    block   9  kv_cache_len =  1060, M = 4
+    block  10  kv_cache_len =  1064, M = 4
+    block  11  kv_cache_len =  1068, M = 4
+    block  12  kv_cache_len =  1072, M = 4
+    block  13  kv_cache_len =  1076, M = 4
+    block  14  kv_cache_len =  1080, M = 4
+    block  15  kv_cache_len =  1084, M = 4
+    block  16  kv_cache_len =  1088, M = 4
+    block  17  kv_cache_len =  1092, M = 4
+    block  18  kv_cache_len =  1096, M = 4
+    block  19  kv_cache_len =  1100, M = 4
+    block  20  kv_cache_len =  1104, M = 4
+    block  21  kv_cache_len =  1108, M = 4
+    block  22  kv_cache_len =  1112, M = 4
+    block  23  kv_cache_len =  1116, M = 4
+    block  24  kv_cache_len =  1120, M = 4
+    block  25  kv_cache_len =  1124, M = 4
+    block  26  kv_cache_len =  1128, M = 4
+    block  27  kv_cache_len =  1132, M = 4
+    block  28  kv_cache_len =  1136, M = 4
+    block  29  kv_cache_len =  1140, M = 4
+    block  30  kv_cache_len =  1144, M = 4
+    block  31  kv_cache_len =  1148, M = 4
+    block  32  kv_cache_len =  1152, M = 4
+    block  33  kv_cache_len =  1156, M = 4
+    block  34  kv_cache_len =  1160, M = 4
+    block  35  kv_cache_len =  1164, M = 4
+    block  36  kv_cache_len =  1168, M = 4
+    block  37  kv_cache_len =  1172, M = 4
+    block  38  kv_cache_len =  1176, M = 4
+    block  39  kv_cache_len =  1180, M = 4
+    block  40  kv_cache_len =  1184, M = 4
+    block  41  kv_cache_len =  1188, M = 4
+    block  42  kv_cache_len =  1192, M = 4
+    block  43  kv_cache_len =  1196, M = 4
+    block  44  kv_cache_len =  1200, M = 4
+    block  45  kv_cache_len =  1204, M = 4
+    block  46  kv_cache_len =  1208, M = 4
+    block  47  kv_cache_len =  1212, M = 4
+    block  48  kv_cache_len =  1216, M = 4
+    block  49  kv_cache_len =  1220, M = 4
+    block  50  kv_cache_len =  1224, M = 4
+    block  51  kv_cache_len =  1228, M = 4
+    block  52  kv_cache_len =  1232, M = 4
+    block  53  kv_cache_len =  1236, M = 4
+    block  54  kv_cache_len =  1240, M = 4
+    block  55  kv_cache_len =  1244, M = 4
+    block  56  kv_cache_len =  1248, M = 4
+    block  57  kv_cache_len =  1252, M = 4
+    block  58  kv_cache_len =  1256, M = 4
+    block  59  kv_cache_len =  1260, M = 4
+    block  60  kv_cache_len =  1264, M = 4
+    block  61  kv_cache_len =  1268, M = 4
+    block  62  kv_cache_len =  1272, M = 4
+    block  63  kv_cache_len =  1276, M = 4
+    block  64  kv_cache_len =  1280, M = 4
+    block  65  kv_cache_len =  1284, M = 4
+    block  66  kv_cache_len =  1288, M = 4
+    block  67  kv_cache_len =  1292, M = 4
+    block  68  kv_cache_len =  1296, M = 4
+    block  69  kv_cache_len =  1300, M = 4
+    block  70  kv_cache_len =  1304, M = 4
+    block  71  kv_cache_len =  1308, M = 4
+    block  72  kv_cache_len =  1312, M = 4
+    block  73  kv_cache_len =  1316, M = 4
+    block  74  kv_cache_len =  1320, M = 4
+    block  75  kv_cache_len =  1324, M = 4
+    block  76  kv_cache_len =  1328, M = 4
+    block  77  kv_cache_len =  1332, M = 4
+    block  78  kv_cache_len =  1336, M = 4
+    block  79  kv_cache_len =  1340, M = 4
+    block  80  kv_cache_len =  1344, M = 4
+    block  81  kv_cache_len =  1348, M = 4
+    block  82  kv_cache_len =  1352, M = 4
+    block  83  kv_cache_len =  1356, M = 4
+    block  84  kv_cache_len =  1360, M = 4
+    block  85  kv_cache_len =  1364, M = 4
+    block  86  kv_cache_len =  1368, M = 4
+    block  87  kv_cache_len =  1372, M = 4
+    block  88  kv_cache_len =  1376, M = 4
+    block  89  kv_cache_len =  1380, M = 4
+    block  90  kv_cache_len =  1384, M = 4
+    block  91  kv_cache_len =  1388, M = 4
+    block  92  kv_cache_len =  1392, M = 4
+    block  93  kv_cache_len =  1396, M = 4
+    block  94  kv_cache_len =  1400, M = 4
+    block  95  kv_cache_len =  1404, M = 4
+    block  96  kv_cache_len =  1408, M = 4
+    block  97  kv_cache_len =  1412, M = 4
+    block  98  kv_cache_len =  1416, M = 4
+    block  99  kv_cache_len =  1420, M = 4
+    block 100  kv_cache_len =  1424, M = 4
+    block 101  kv_cache_len =  1428, M = 4
+    block 102  kv_cache_len =  1432, M = 4
+    block 103  kv_cache_len =  1436, M = 4
+    block 104  kv_cache_len =  1440, M = 4
+    block 105  kv_cache_len =  1444, M = 4
+    block 106  kv_cache_len =  1448, M = 4
+    block 107  kv_cache_len =  1452, M = 4
+    block 108  kv_cache_len =  1456, M = 4
+    block 109  kv_cache_len =  1460, M = 4
+    block 110  kv_cache_len =  1464, M = 4
+    block 111  kv_cache_len =  1468, M = 4
+    block 112  kv_cache_len =  1472, M = 4
+    block 113  kv_cache_len =  1476, M = 4
+    block 114  kv_cache_len =  1480, M = 4
+    block 115  kv_cache_len =  1484, M = 4
+    block 116  kv_cache_len =  1488, M = 4
+    block 117  kv_cache_len =  1492, M = 4
+    block 118  kv_cache_len =  1496, M = 4
+    block 119  kv_cache_len =  1500, M = 4
+    block 120  kv_cache_len =  1504, M = 4
+    block 121  kv_cache_len =  1508, M = 4
+    block 122  kv_cache_len =  1512, M = 4
+    block 123  kv_cache_len =  1516, M = 4
+    block 124  kv_cache_len =  1520, M = 4
+    block 125  kv_cache_len =  1524, M = 4
+    block 126  kv_cache_len =  1528, M = 4
+    block 127  kv_cache_len =  1532, M = 4
+    block 128  kv_cache_len =  1536, M = 4
+    block 129  kv_cache_len =  1540, M = 4
+    block 130  kv_cache_len =  1544, M = 4
+    block 131  kv_cache_len =  1548, M = 4
+    block 132  kv_cache_len =  1552, M = 4
+    block 133  kv_cache_len =  1556, M = 4
+    block 134  kv_cache_len =  1560, M = 4
+    block 135  kv_cache_len =  1564, M = 4
+    block 136  kv_cache_len =  1568, M = 4
+    block 137  kv_cache_len =  1572, M = 4
+    block 138  kv_cache_len =  1576, M = 4
+    block 139  kv_cache_len =  1580, M = 4
+    block 140  kv_cache_len =  1584, M = 4
+    block 141  kv_cache_len =  1588, M = 4
+    block 142  kv_cache_len =  1592, M = 4
+    block 143  kv_cache_len =  1596, M = 4
+    block 144  kv_cache_len =  1600, M = 4
+    block 145  kv_cache_len =  1604, M = 4
+    block 146  kv_cache_len =  1608, M = 4
+    block 147  kv_cache_len =  1612, M = 4
+    block 148  kv_cache_len =  1616, M = 4
+    block 149  kv_cache_len =  1620, M = 4
+    block 150  kv_cache_len =  1624, M = 4
+    block 151  kv_cache_len =  1628, M = 4
+    block 152  kv_cache_len =  1632, M = 4
+    block 153  kv_cache_len =  1636, M = 4
+    block 154  kv_cache_len =  1640, M = 4
+    block 155  kv_cache_len =  1644, M = 4
+    block 156  kv_cache_len =  1648, M = 4
+    block 157  kv_cache_len =  1652, M = 4
+    block 158  kv_cache_len =  1656, M = 4
+    block 159  kv_cache_len =  1660, M = 4
+    block 160  kv_cache_len =  1664, M = 4
+    block 161  kv_cache_len =  1668, M = 4
+    block 162  kv_cache_len =  1672, M = 4
+    block 163  kv_cache_len =  1676, M = 4
+    block 164  kv_cache_len =  1680, M = 4
+    block 165  kv_cache_len =  1684, M = 4
+    block 166  kv_cache_len =  1688, M = 4
+    block 167  kv_cache_len =  1692, M = 4
+    block 168  kv_cache_len =  1696, M = 4
+    block 169  kv_cache_len =  1700, M = 4
+    block 170  kv_cache_len =  1704, M = 4
+    block 171  kv_cache_len =  1708, M = 4
+    block 172  kv_cache_len =  1712, M = 4
+    block 173  kv_cache_len =  1716, M = 4
+    block 174  kv_cache_len =  1720, M = 4
+    block 175  kv_cache_len =  1724, M = 4
+    block 176  kv_cache_len =  1728, M = 4
+    block 177  kv_cache_len =  1732, M = 4
+    block 178  kv_cache_len =  1736, M = 4
+    block 179  kv_cache_len =  1740, M = 4
+    block 180  kv_cache_len =  1744, M = 4
+    block 181  kv_cache_len =  1748, M = 4
+    block 182  kv_cache_len =  1752, M = 4
+    block 183  kv_cache_len =  1756, M = 4
+    block 184  kv_cache_len =  1760, M = 4
+    block 185  kv_cache_len =  1764, M = 4
+    block 186  kv_cache_len =  1768, M = 4
+    block 187  kv_cache_len =  1772, M = 4
+    block 188  kv_cache_len =  1776, M = 4
+    block 189  kv_cache_len =  1780, M = 4
+    block 190  kv_cache_len =  1784, M = 4
+    block 191  kv_cache_len =  1788, M = 4
+    block 192  kv_cache_len =  1792, M = 4
+    block 193  kv_cache_len =  1796, M = 4
+    block 194  kv_cache_len =  1800, M = 4
+    block 195  kv_cache_len =  1804, M = 4
+    block 196  kv_cache_len =  1808, M = 4
+    block 197  kv_cache_len =  1812, M = 4
+    block 198  kv_cache_len =  1816, M = 4
+    block 199  kv_cache_len =  1820, M = 4
+    block 200  kv_cache_len =  1824, M = 4
+    block 201  kv_cache_len =  1828, M = 4
+    block 202  kv_cache_len =  1832, M = 4
+    block 203  kv_cache_len =  1836, M = 4
+    block 204  kv_cache_len =  1840, M = 4
+    block 205  kv_cache_len =  1844, M = 4
+    block 206  kv_cache_len =  1848, M = 4
+    block 207  kv_cache_len =  1852, M = 4
+    block 208  kv_cache_len =  1856, M = 4
+    block 209  kv_cache_len =  1860, M = 4
+    block 210  kv_cache_len =  1864, M = 4
+    block 211  kv_cache_len =  1868, M = 4
+    block 212  kv_cache_len =  1872, M = 4
+    block 213  kv_cache_len =  1876, M = 4
+    block 214  kv_cache_len =  1880, M = 4
+    block 215  kv_cache_len =  1884, M = 4
+    block 216  kv_cache_len =  1888, M = 4
+    block 217  kv_cache_len =  1892, M = 4
+    block 218  kv_cache_len =  1896, M = 4
+    block 219  kv_cache_len =  1900, M = 4
+    block 220  kv_cache_len =  1904, M = 4
+    block 221  kv_cache_len =  1908, M = 4
+    block 222  kv_cache_len =  1912, M = 4
+    block 223  kv_cache_len =  1916, M = 4
+    block 224  kv_cache_len =  1920, M = 4
+    block 225  kv_cache_len =  1924, M = 4
+    block 226  kv_cache_len =  1928, M = 4
+    block 227  kv_cache_len =  1932, M = 4
+    block 228  kv_cache_len =  1936, M = 4
+    block 229  kv_cache_len =  1940, M = 4
+    block 230  kv_cache_len =  1944, M = 4
+    block 231  kv_cache_len =  1948, M = 4
+    block 232  kv_cache_len =  1952, M = 4
+    block 233  kv_cache_len =  1956, M = 4
+    block 234  kv_cache_len =  1960, M = 4
+    block 235  kv_cache_len =  1964, M = 4
+    block 236  kv_cache_len =  1968, M = 4
+    block 237  kv_cache_len =  1972, M = 4
+    block 238  kv_cache_len =  1976, M = 4
+    block 239  kv_cache_len =  1980, M = 4
+    block 240  kv_cache_len =  1984, M = 4
+    block 241  kv_cache_len =  1988, M = 4
+    block 242  kv_cache_len =  1992, M = 4
+    block 243  kv_cache_len =  1996, M = 4
+    block 244  kv_cache_len =  2000, M = 4
+    block 245  kv_cache_len =  2004, M = 4
+    block 246  kv_cache_len =  2008, M = 4
+    block 247  kv_cache_len =  2012, M = 4
+    block 248  kv_cache_len =  2016, M = 4
+    block 249  kv_cache_len =  2020, M = 4
+    block 250  kv_cache_len =  2024, M = 4
+    block 251  kv_cache_len =  2028, M = 4
+    block 252  kv_cache_len =  2032, M = 4
+    block 253  kv_cache_len =  2036, M = 4
+    block 254  kv_cache_len =  2040, M = 4
+    block 255  kv_cache_len =  2044, M = 4  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:09,  1.39s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.11s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:05,  1.01s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:04<00:03,  1.04it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.08it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.10it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.05it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=255, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 255, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 255, first step)
+[profiler] cudaProfilerStart — block 255, kv_cache_len = 2044, query_len (M) = 4
+[profiler] cudaProfilerStop — captured 1 forward pass.
+[timing] Average latency: 5481061.04 ms  (single-step (block 255, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 3815456
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in1024_out1024_block4_kvcache_last_block_roofline_memory.ncu-rep
+[profile] llada21-mini kvcache b=1 in=1024 out=1024 block=16 last_block=63
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+==PROF== Connected to process 3949376 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 1024
+  output_len     : 1024
+  block_length   : 16
+  num_blocks     : 64
+  profile_mode   : single-step
+  target_block   : 63  (kv_cache_len = 2032, query_len M = 16)
+  captured step  : single forward pass of target block (KV-cache mode)
+
+  NOTE: KV-cache is used — M = block_length for every block.
+  KV-cache length grows with block index:
+    block   0  kv_cache_len =  1024, M = 16
+    block   1  kv_cache_len =  1040, M = 16
+    block   2  kv_cache_len =  1056, M = 16
+    block   3  kv_cache_len =  1072, M = 16
+    block   4  kv_cache_len =  1088, M = 16
+    block   5  kv_cache_len =  1104, M = 16
+    block   6  kv_cache_len =  1120, M = 16
+    block   7  kv_cache_len =  1136, M = 16
+    block   8  kv_cache_len =  1152, M = 16
+    block   9  kv_cache_len =  1168, M = 16
+    block  10  kv_cache_len =  1184, M = 16
+    block  11  kv_cache_len =  1200, M = 16
+    block  12  kv_cache_len =  1216, M = 16
+    block  13  kv_cache_len =  1232, M = 16
+    block  14  kv_cache_len =  1248, M = 16
+    block  15  kv_cache_len =  1264, M = 16
+    block  16  kv_cache_len =  1280, M = 16
+    block  17  kv_cache_len =  1296, M = 16
+    block  18  kv_cache_len =  1312, M = 16
+    block  19  kv_cache_len =  1328, M = 16
+    block  20  kv_cache_len =  1344, M = 16
+    block  21  kv_cache_len =  1360, M = 16
+    block  22  kv_cache_len =  1376, M = 16
+    block  23  kv_cache_len =  1392, M = 16
+    block  24  kv_cache_len =  1408, M = 16
+    block  25  kv_cache_len =  1424, M = 16
+    block  26  kv_cache_len =  1440, M = 16
+    block  27  kv_cache_len =  1456, M = 16
+    block  28  kv_cache_len =  1472, M = 16
+    block  29  kv_cache_len =  1488, M = 16
+    block  30  kv_cache_len =  1504, M = 16
+    block  31  kv_cache_len =  1520, M = 16
+    block  32  kv_cache_len =  1536, M = 16
+    block  33  kv_cache_len =  1552, M = 16
+    block  34  kv_cache_len =  1568, M = 16
+    block  35  kv_cache_len =  1584, M = 16
+    block  36  kv_cache_len =  1600, M = 16
+    block  37  kv_cache_len =  1616, M = 16
+    block  38  kv_cache_len =  1632, M = 16
+    block  39  kv_cache_len =  1648, M = 16
+    block  40  kv_cache_len =  1664, M = 16
+    block  41  kv_cache_len =  1680, M = 16
+    block  42  kv_cache_len =  1696, M = 16
+    block  43  kv_cache_len =  1712, M = 16
+    block  44  kv_cache_len =  1728, M = 16
+    block  45  kv_cache_len =  1744, M = 16
+    block  46  kv_cache_len =  1760, M = 16
+    block  47  kv_cache_len =  1776, M = 16
+    block  48  kv_cache_len =  1792, M = 16
+    block  49  kv_cache_len =  1808, M = 16
+    block  50  kv_cache_len =  1824, M = 16
+    block  51  kv_cache_len =  1840, M = 16
+    block  52  kv_cache_len =  1856, M = 16
+    block  53  kv_cache_len =  1872, M = 16
+    block  54  kv_cache_len =  1888, M = 16
+    block  55  kv_cache_len =  1904, M = 16
+    block  56  kv_cache_len =  1920, M = 16
+    block  57  kv_cache_len =  1936, M = 16
+    block  58  kv_cache_len =  1952, M = 16
+    block  59  kv_cache_len =  1968, M = 16
+    block  60  kv_cache_len =  1984, M = 16
+    block  61  kv_cache_len =  2000, M = 16
+    block  62  kv_cache_len =  2016, M = 16
+    block  63  kv_cache_len =  2032, M = 16  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:09,  1.39s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.11s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:05,  1.02s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:04<00:03,  1.04it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.07it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.10it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.09it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.04it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=63, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 63, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 63, first step)
+[profiler] cudaProfilerStart — block 63, kv_cache_len = 2032, query_len (M) = 16
+[profiler] cudaProfilerStop — captured 1 forward pass.
+[timing] Average latency: 6236826.09 ms  (single-step (block 63, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 3949376
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in1024_out1024_block16_kvcache_last_block_roofline_memory.ncu-rep
+[profile] llada21-mini kvcache b=1 in=1024 out=1024 block=64 last_block=15
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+==PROF== Connected to process 4099467 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 1024
+  output_len     : 1024
+  block_length   : 64
+  num_blocks     : 16
+  profile_mode   : single-step
+  target_block   : 15  (kv_cache_len = 1984, query_len M = 64)
+  captured step  : single forward pass of target block (KV-cache mode)
+
+  NOTE: KV-cache is used — M = block_length for every block.
+  KV-cache length grows with block index:
+    block   0  kv_cache_len =  1024, M = 64
+    block   1  kv_cache_len =  1088, M = 64
+    block   2  kv_cache_len =  1152, M = 64
+    block   3  kv_cache_len =  1216, M = 64
+    block   4  kv_cache_len =  1280, M = 64
+    block   5  kv_cache_len =  1344, M = 64
+    block   6  kv_cache_len =  1408, M = 64
+    block   7  kv_cache_len =  1472, M = 64
+    block   8  kv_cache_len =  1536, M = 64
+    block   9  kv_cache_len =  1600, M = 64
+    block  10  kv_cache_len =  1664, M = 64
+    block  11  kv_cache_len =  1728, M = 64
+    block  12  kv_cache_len =  1792, M = 64
+    block  13  kv_cache_len =  1856, M = 64
+    block  14  kv_cache_len =  1920, M = 64
+    block  15  kv_cache_len =  1984, M = 64  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:09,  1.39s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.10s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:05,  1.01s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:04<00:03,  1.05it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.08it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.10it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.13it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.06it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=15, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 15, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 15, first step)
+[profiler] cudaProfilerStart — block 15, kv_cache_len = 1984, query_len (M) = 64
+[profiler] cudaProfilerStop — captured 1 forward pass.
+[timing] Average latency: 6592574.00 ms  (single-step (block 15, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 4099467
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in1024_out1024_block64_kvcache_last_block_roofline_memory.ncu-rep
+[profile] llada21-mini kvcache b=1 in=1024 out=1024 block=256 last_block=3
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+==PROF== Connected to process 65376 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 1024
+  output_len     : 1024
+  block_length   : 256
+  num_blocks     : 4
+  profile_mode   : single-step
+  target_block   : 3  (kv_cache_len = 1792, query_len M = 256)
+  captured step  : single forward pass of target block (KV-cache mode)
+
+  NOTE: KV-cache is used — M = block_length for every block.
+  KV-cache length grows with block index:
+    block   0  kv_cache_len =  1024, M = 256
+    block   1  kv_cache_len =  1280, M = 256
+    block   2  kv_cache_len =  1536, M = 256
+    block   3  kv_cache_len =  1792, M = 256  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:09,  1.39s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.11s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:05,  1.02s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:04<00:03,  1.04it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.08it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.10it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.12it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.06it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=3, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 3, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 3, first step)
+[profiler] cudaProfilerStart — block 3, kv_cache_len = 1792, query_len (M) = 256
+[profiler] cudaProfilerStop — captured 1 forward pass.
+[timing] Average latency: 7150696.68 ms  (single-step (block 3, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 65376
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in1024_out1024_block256_kvcache_last_block_roofline_memory.ncu-rep
+[profile] llada21-mini kvcache b=1 in=1024 out=1024 block=1024 last_block=0
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+==PROF== Connected to process 234424 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 1024
+  output_len     : 1024
+  block_length   : 1024
+  num_blocks     : 1
+  profile_mode   : single-step
+  target_block   : 0  (kv_cache_len = 1024, query_len M = 1024)
+  captured step  : single forward pass of target block (KV-cache mode)
+
+  NOTE: KV-cache is used — M = block_length for every block.
+  KV-cache length grows with block index:
+    block   0  kv_cache_len =  1024, M = 1024  <-- THIS BLOCK
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:01<00:09,  1.39s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:02<00:06,  1.11s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:03<00:05,  1.01s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:04<00:03,  1.04it/s]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:04<00:02,  1.08it/s]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:05<00:01,  1.10it/s]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:06<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.09it/s]Loading checkpoint shards: 100%|██████████| 8/8 [00:07<00:00,  1.04it/s]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=0, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 0, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 0, first step)
+[profiler] cudaProfilerStart — block 0, kv_cache_len = 1024, query_len (M) = 1024
+[profiler] cudaProfilerStop — captured 1 forward pass.
+[timing] Average latency: 7353196.50 ms  (single-step (block 0, first step))
+
+[done] Benchmark complete.
+==PROF== Disconnected from process 234424
+==PROF== Report: /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_reports/llada21_mini_profile_b1_in1024_out1024_block1024_kvcache_last_block_roofline_memory.ncu-rep

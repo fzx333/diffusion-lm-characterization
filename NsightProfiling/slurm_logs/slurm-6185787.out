@@ -1,0 +1,1905 @@
+[skip] sections already exists: dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory
+[skip] sections already exists: dream_profile_b1_in32_out224_steps32_single_step_roofline_memory
+[skip] sections already exists: dream_profile_b1_in32_out32_steps32_single_step_roofline_memory
+[skip] sections already exists: dream_profile_b1_in32_out480_steps32_single_step_roofline_memory
+[skip] sections already exists: dream_profile_b1_in32_out96_steps32_single_step_roofline_memory
+[skip] sections already exists: dream_profile_b1_in32_out992_steps32_single_step_roofline_memory
+[1/2] Exporting sections: llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory
+[skip] sections already exists: llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory
+[skip] sections already exists: llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory
+[1/2] Exporting sections: llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory
+[skip] sections already exists: llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory
+[1/2] Exporting sections: llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory
+[skip] sections already exists: llada_profile_b1_in32_out0_steps8_block0_roofline_memory
+[skip] sections already exists: llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory
+[skip] sections already exists: llada_profile_b1_in32_out224_steps8_block224_roofline_memory
+[skip] sections already exists: llada_profile_b1_in32_out32_steps8_block32_roofline_memory
+[skip] sections already exists: llada_profile_b1_in32_out480_steps8_block480_roofline_memory
+[skip] sections already exists: llada_profile_b1_in32_out96_steps8_block96_roofline_memory
+[skip] sections already exists: llada_profile_b1_in32_out992_steps8_block992_roofline_memory
+[skip] sections already exists: llama3_profile_b1_in1024_out2016_prefill_roofline_memory
+[skip] sections already exists: llama3_profile_b1_in128_out2016_prefill_roofline_memory
+[skip] sections already exists: llama3_profile_b1_in2048_out2016_prefill_roofline_memory
+[skip] sections already exists: llama3_profile_b1_in256_out2016_prefill_roofline_memory
+[skip] sections already exists: llama3_profile_b1_in32_out0_decode_step0_roofline_memory
+[skip] sections already exists: llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory
+[skip] sections already exists: llama3_profile_b1_in32_out2016_prefill_roofline_memory
+[skip] sections already exists: llama3_profile_b1_in32_out224_decode_step224_roofline_memory
+[skip] sections already exists: llama3_profile_b1_in32_out32_decode_step32_roofline_memory
+[skip] sections already exists: llama3_profile_b1_in32_out480_decode_step480_roofline_memory
+[skip] sections already exists: llama3_profile_b1_in32_out96_decode_step96_roofline_memory
+[skip] sections already exists: llama3_profile_b1_in32_out992_decode_step992_roofline_memory
+[skip] sections already exists: llama3_profile_b1_in512_out2016_prefill_roofline_memory
+[skip] sections already exists: llama3_profile_b1_in64_out2016_prefill_roofline_memory
+[skip] raw already exists: dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory
+[skip] raw already exists: dream_profile_b1_in32_out224_steps32_single_step_roofline_memory
+[skip] raw already exists: dream_profile_b1_in32_out32_steps32_single_step_roofline_memory
+[skip] raw already exists: dream_profile_b1_in32_out480_steps32_single_step_roofline_memory
+[skip] raw already exists: dream_profile_b1_in32_out96_steps32_single_step_roofline_memory
+[skip] raw already exists: dream_profile_b1_in32_out992_steps32_single_step_roofline_memory
+[2/2] Exporting raw:      llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory
+[skip] raw already exists: llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory
+[skip] raw already exists: llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory
+[2/2] Exporting raw:      llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory
+[skip] raw already exists: llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory
+[2/2] Exporting raw:      llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory
+[skip] raw already exists: llada_profile_b1_in32_out0_steps8_block0_roofline_memory
+[skip] raw already exists: llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory
+[skip] raw already exists: llada_profile_b1_in32_out224_steps8_block224_roofline_memory
+[skip] raw already exists: llada_profile_b1_in32_out32_steps8_block32_roofline_memory
+[skip] raw already exists: llada_profile_b1_in32_out480_steps8_block480_roofline_memory
+[skip] raw already exists: llada_profile_b1_in32_out96_steps8_block96_roofline_memory
+[skip] raw already exists: llada_profile_b1_in32_out992_steps8_block992_roofline_memory
+[skip] raw already exists: llama3_profile_b1_in1024_out2016_prefill_roofline_memory
+[skip] raw already exists: llama3_profile_b1_in128_out2016_prefill_roofline_memory
+[skip] raw already exists: llama3_profile_b1_in2048_out2016_prefill_roofline_memory
+[skip] raw already exists: llama3_profile_b1_in256_out2016_prefill_roofline_memory
+[skip] raw already exists: llama3_profile_b1_in32_out0_decode_step0_roofline_memory
+[skip] raw already exists: llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory
+[skip] raw already exists: llama3_profile_b1_in32_out2016_prefill_roofline_memory
+[skip] raw already exists: llama3_profile_b1_in32_out224_decode_step224_roofline_memory
+[skip] raw already exists: llama3_profile_b1_in32_out32_decode_step32_roofline_memory
+[skip] raw already exists: llama3_profile_b1_in32_out480_decode_step480_roofline_memory
+[skip] raw already exists: llama3_profile_b1_in32_out96_decode_step96_roofline_memory
+[skip] raw already exists: llama3_profile_b1_in32_out992_decode_step992_roofline_memory
+[skip] raw already exists: llama3_profile_b1_in512_out2016_prefill_roofline_memory
+[skip] raw already exists: llama3_profile_b1_in64_out2016_prefill_roofline_memory
+[1/5] Reading dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_sections.csv ...
+[2/5] Dropped 6415 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_sections_metadata.txt
+[1/5] Reading dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_sections.csv ...
+[2/5] Dropped 9289 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_sections_metadata.txt
+[1/5] Reading dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_sections.csv ...
+[2/5] Dropped 10221 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_sections_metadata.txt
+[1/5] Reading dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_sections.csv ...
+[2/5] Dropped 7654 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_sections_metadata.txt
+[1/5] Reading dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_sections.csv ...
+[2/5] Dropped 9932 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_sections_metadata.txt
+[1/5] Reading dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_sections.csv ...
+[2/5] Dropped 6966 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_sections_metadata.txt
+[1/5] Reading llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory_sections.csv ...
+[2/5] Dropped 30124 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory_sections_metadata.txt
+[1/5] Reading llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_sections.csv ...
+[2/5] Dropped 31888 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_sections_metadata.txt
+[1/5] Reading llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_sections.csv ...
+[2/5] Dropped 36160 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_sections_metadata.txt
+[1/5] Reading llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory_sections.csv ...
+[2/5] Dropped 32464 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory_sections_metadata.txt
+[1/5] Reading llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_sections.csv ...
+[2/5] Dropped 40818 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_sections_metadata.txt
+[1/5] Reading llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory_sections.csv ...
+[2/5] Dropped 29846 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory_sections_metadata.txt
+[1/5] Reading llada_profile_b1_in32_out0_steps8_block0_roofline_memory_sections.csv ...
+[2/5] Dropped 11687 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out0_steps8_block0_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out0_steps8_block0_roofline_memory_sections_metadata.txt
+[1/5] Reading llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_sections.csv ...
+[2/5] Dropped 6609 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_sections_metadata.txt
+[1/5] Reading llada_profile_b1_in32_out224_steps8_block224_roofline_memory_sections.csv ...
+[2/5] Dropped 9733 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out224_steps8_block224_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out224_steps8_block224_roofline_memory_sections_metadata.txt
+[1/5] Reading llada_profile_b1_in32_out32_steps8_block32_roofline_memory_sections.csv ...
+[2/5] Dropped 11061 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out32_steps8_block32_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out32_steps8_block32_roofline_memory_sections_metadata.txt
+[1/5] Reading llada_profile_b1_in32_out480_steps8_block480_roofline_memory_sections.csv ...
+[2/5] Dropped 8609 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out480_steps8_block480_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out480_steps8_block480_roofline_memory_sections_metadata.txt
+[1/5] Reading llada_profile_b1_in32_out96_steps8_block96_roofline_memory_sections.csv ...
+[2/5] Dropped 9960 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out96_steps8_block96_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out96_steps8_block96_roofline_memory_sections_metadata.txt
+[1/5] Reading llada_profile_b1_in32_out992_steps8_block992_roofline_memory_sections.csv ...
+[2/5] Dropped 7193 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out992_steps8_block992_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out992_steps8_block992_roofline_memory_sections_metadata.txt
+[1/5] Reading llama3_profile_b1_in1024_out2016_prefill_roofline_memory_sections.csv ...
+[2/5] Dropped 7773 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in1024_out2016_prefill_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in1024_out2016_prefill_roofline_memory_sections_metadata.txt
+[1/5] Reading llama3_profile_b1_in128_out2016_prefill_roofline_memory_sections.csv ...
+[2/5] Dropped 10345 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in128_out2016_prefill_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in128_out2016_prefill_roofline_memory_sections_metadata.txt
+[1/5] Reading llama3_profile_b1_in2048_out2016_prefill_roofline_memory_sections.csv ...
+[2/5] Dropped 7080 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in2048_out2016_prefill_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in2048_out2016_prefill_roofline_memory_sections_metadata.txt
+[1/5] Reading llama3_profile_b1_in256_out2016_prefill_roofline_memory_sections.csv ...
+[2/5] Dropped 10347 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in256_out2016_prefill_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in256_out2016_prefill_roofline_memory_sections_metadata.txt
+[1/5] Reading llama3_profile_b1_in32_out0_decode_step0_roofline_memory_sections.csv ...
+[2/5] Dropped 10593 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out0_decode_step0_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out0_decode_step0_roofline_memory_sections_metadata.txt
+[1/5] Reading llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_sections.csv ...
+[2/5] Dropped 10655 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_sections_metadata.txt
+[1/5] Reading llama3_profile_b1_in32_out2016_prefill_roofline_memory_sections.csv ...
+[2/5] Dropped 11743 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out2016_prefill_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out2016_prefill_roofline_memory_sections_metadata.txt
+[1/5] Reading llama3_profile_b1_in32_out224_decode_step224_roofline_memory_sections.csv ...
+[2/5] Dropped 10732 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out224_decode_step224_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out224_decode_step224_roofline_memory_sections_metadata.txt
+[1/5] Reading llama3_profile_b1_in32_out32_decode_step32_roofline_memory_sections.csv ...
+[2/5] Dropped 10574 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out32_decode_step32_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out32_decode_step32_roofline_memory_sections_metadata.txt
+[1/5] Reading llama3_profile_b1_in32_out480_decode_step480_roofline_memory_sections.csv ...
+[2/5] Dropped 10834 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out480_decode_step480_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out480_decode_step480_roofline_memory_sections_metadata.txt
+[1/5] Reading llama3_profile_b1_in32_out96_decode_step96_roofline_memory_sections.csv ...
+[2/5] Dropped 10817 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out96_decode_step96_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out96_decode_step96_roofline_memory_sections_metadata.txt
+[1/5] Reading llama3_profile_b1_in32_out992_decode_step992_roofline_memory_sections.csv ...
+[2/5] Dropped 10644 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out992_decode_step992_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out992_decode_step992_roofline_memory_sections_metadata.txt
+[1/5] Reading llama3_profile_b1_in512_out2016_prefill_roofline_memory_sections.csv ...
+[2/5] Dropped 8739 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in512_out2016_prefill_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in512_out2016_prefill_roofline_memory_sections_metadata.txt
+[1/5] Reading llama3_profile_b1_in64_out2016_prefill_roofline_memory_sections.csv ...
+[2/5] Dropped 11113 advisor-rule rows (SOLBottleneck, LaunchConfiguration, etc.)
+[3/5] Normalizing units to SI base ...
+[4/5] Pivoting to wide format ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in64_out2016_prefill_roofline_memory_sections_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in64_out2016_prefill_roofline_memory_sections_metadata.txt
+[1/5] Reading dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llada_profile_b1_in32_out0_steps8_block0_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out0_steps8_block0_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out0_steps8_block0_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llada_profile_b1_in32_out224_steps8_block224_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out224_steps8_block224_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out224_steps8_block224_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llada_profile_b1_in32_out32_steps8_block32_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out32_steps8_block32_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out32_steps8_block32_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llada_profile_b1_in32_out480_steps8_block480_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out480_steps8_block480_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out480_steps8_block480_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llada_profile_b1_in32_out96_steps8_block96_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out96_steps8_block96_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out96_steps8_block96_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llada_profile_b1_in32_out992_steps8_block992_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out992_steps8_block992_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out992_steps8_block992_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llama3_profile_b1_in1024_out2016_prefill_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in1024_out2016_prefill_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in1024_out2016_prefill_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llama3_profile_b1_in128_out2016_prefill_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in128_out2016_prefill_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in128_out2016_prefill_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llama3_profile_b1_in2048_out2016_prefill_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in2048_out2016_prefill_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in2048_out2016_prefill_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llama3_profile_b1_in256_out2016_prefill_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in256_out2016_prefill_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in256_out2016_prefill_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llama3_profile_b1_in32_out0_decode_step0_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out0_decode_step0_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out0_decode_step0_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llama3_profile_b1_in32_out2016_prefill_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out2016_prefill_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out2016_prefill_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llama3_profile_b1_in32_out224_decode_step224_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out224_decode_step224_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out224_decode_step224_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llama3_profile_b1_in32_out32_decode_step32_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out32_decode_step32_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out32_decode_step32_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llama3_profile_b1_in32_out480_decode_step480_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out480_decode_step480_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out480_decode_step480_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llama3_profile_b1_in32_out96_decode_step96_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out96_decode_step96_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out96_decode_step96_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llama3_profile_b1_in32_out992_decode_step992_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out992_decode_step992_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out992_decode_step992_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llama3_profile_b1_in512_out2016_prefill_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in512_out2016_prefill_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in512_out2016_prefill_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+[1/5] Reading llama3_profile_b1_in64_out2016_prefill_roofline_memory_raw.csv ...
+[2/5] Extracting run-level constants ...
+[3/5] Filtering columns ...
+[4/5] Normalizing units ...
+[5/5] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in64_out2016_prefill_roofline_memory_raw_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in64_out2016_prefill_roofline_memory_raw_metadata.txt
+  columns: 1568 -> 1331
+WARNING: 30 sections file(s) have no matching raw partner (will be skipped):
+  dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_combined_summary.csv  (looked for dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_combined_raw_summary.csv)
+  dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_combined_summary.csv  (looked for dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_combined_raw_summary.csv)
+  dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_combined_summary.csv  (looked for dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_combined_raw_summary.csv)
+  dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_combined_summary.csv  (looked for dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_combined_raw_summary.csv)
+  dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_combined_summary.csv  (looked for dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_combined_raw_summary.csv)
+  dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_combined_summary.csv  (looked for dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_combined_raw_summary.csv)
+  llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_combined_summary.csv  (looked for llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_combined_raw_summary.csv)
+  llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_combined_summary.csv  (looked for llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_combined_raw_summary.csv)
+  llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_combined_summary.csv  (looked for llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_combined_raw_summary.csv)
+  llada_profile_b1_in32_out0_steps8_block0_roofline_memory_combined_summary.csv  (looked for llada_profile_b1_in32_out0_steps8_block0_roofline_memory_combined_raw_summary.csv)
+  llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_combined_summary.csv  (looked for llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_combined_raw_summary.csv)
+  llada_profile_b1_in32_out224_steps8_block224_roofline_memory_combined_summary.csv  (looked for llada_profile_b1_in32_out224_steps8_block224_roofline_memory_combined_raw_summary.csv)
+  llada_profile_b1_in32_out32_steps8_block32_roofline_memory_combined_summary.csv  (looked for llada_profile_b1_in32_out32_steps8_block32_roofline_memory_combined_raw_summary.csv)
+  llada_profile_b1_in32_out480_steps8_block480_roofline_memory_combined_summary.csv  (looked for llada_profile_b1_in32_out480_steps8_block480_roofline_memory_combined_raw_summary.csv)
+  llada_profile_b1_in32_out96_steps8_block96_roofline_memory_combined_summary.csv  (looked for llada_profile_b1_in32_out96_steps8_block96_roofline_memory_combined_raw_summary.csv)
+  llada_profile_b1_in32_out992_steps8_block992_roofline_memory_combined_summary.csv  (looked for llada_profile_b1_in32_out992_steps8_block992_roofline_memory_combined_raw_summary.csv)
+  llama3_profile_b1_in1024_out2016_prefill_roofline_memory_combined_summary.csv  (looked for llama3_profile_b1_in1024_out2016_prefill_roofline_memory_combined_raw_summary.csv)
+  llama3_profile_b1_in128_out2016_prefill_roofline_memory_combined_summary.csv  (looked for llama3_profile_b1_in128_out2016_prefill_roofline_memory_combined_raw_summary.csv)
+  llama3_profile_b1_in2048_out2016_prefill_roofline_memory_combined_summary.csv  (looked for llama3_profile_b1_in2048_out2016_prefill_roofline_memory_combined_raw_summary.csv)
+  llama3_profile_b1_in256_out2016_prefill_roofline_memory_combined_summary.csv  (looked for llama3_profile_b1_in256_out2016_prefill_roofline_memory_combined_raw_summary.csv)
+  llama3_profile_b1_in32_out0_decode_step0_roofline_memory_combined_summary.csv  (looked for llama3_profile_b1_in32_out0_decode_step0_roofline_memory_combined_raw_summary.csv)
+  llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_combined_summary.csv  (looked for llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_combined_raw_summary.csv)
+  llama3_profile_b1_in32_out2016_prefill_roofline_memory_combined_summary.csv  (looked for llama3_profile_b1_in32_out2016_prefill_roofline_memory_combined_raw_summary.csv)
+  llama3_profile_b1_in32_out224_decode_step224_roofline_memory_combined_summary.csv  (looked for llama3_profile_b1_in32_out224_decode_step224_roofline_memory_combined_raw_summary.csv)
+  llama3_profile_b1_in32_out32_decode_step32_roofline_memory_combined_summary.csv  (looked for llama3_profile_b1_in32_out32_decode_step32_roofline_memory_combined_raw_summary.csv)
+  llama3_profile_b1_in32_out480_decode_step480_roofline_memory_combined_summary.csv  (looked for llama3_profile_b1_in32_out480_decode_step480_roofline_memory_combined_raw_summary.csv)
+  llama3_profile_b1_in32_out96_decode_step96_roofline_memory_combined_summary.csv  (looked for llama3_profile_b1_in32_out96_decode_step96_roofline_memory_combined_raw_summary.csv)
+  llama3_profile_b1_in32_out992_decode_step992_roofline_memory_combined_summary.csv  (looked for llama3_profile_b1_in32_out992_decode_step992_roofline_memory_combined_raw_summary.csv)
+  llama3_profile_b1_in512_out2016_prefill_roofline_memory_combined_summary.csv  (looked for llama3_profile_b1_in512_out2016_prefill_roofline_memory_combined_raw_summary.csv)
+  llama3_profile_b1_in64_out2016_prefill_roofline_memory_combined_summary.csv  (looked for llama3_profile_b1_in64_out2016_prefill_roofline_memory_combined_raw_summary.csv)
+Found 33 matched pair(s) in /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary:
+  dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory: dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_sections_summary.csv  +  dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_raw_summary.csv
+  dream_profile_b1_in32_out224_steps32_single_step_roofline_memory: dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_sections_summary.csv  +  dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_raw_summary.csv
+  dream_profile_b1_in32_out32_steps32_single_step_roofline_memory: dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_sections_summary.csv  +  dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_raw_summary.csv
+  dream_profile_b1_in32_out480_steps32_single_step_roofline_memory: dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_sections_summary.csv  +  dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_raw_summary.csv
+  dream_profile_b1_in32_out96_steps32_single_step_roofline_memory: dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_sections_summary.csv  +  dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_raw_summary.csv
+  dream_profile_b1_in32_out992_steps32_single_step_roofline_memory: dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_sections_summary.csv  +  dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_raw_summary.csv
+  llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory: llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory_sections_summary.csv  +  llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory_raw_summary.csv
+  llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory: llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_sections_summary.csv  +  llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_raw_summary.csv
+  llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory: llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_sections_summary.csv  +  llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_raw_summary.csv
+  llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory: llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory_sections_summary.csv  +  llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory_raw_summary.csv
+  llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory: llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_sections_summary.csv  +  llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_raw_summary.csv
+  llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory: llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory_sections_summary.csv  +  llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory_raw_summary.csv
+  llada_profile_b1_in32_out0_steps8_block0_roofline_memory: llada_profile_b1_in32_out0_steps8_block0_roofline_memory_sections_summary.csv  +  llada_profile_b1_in32_out0_steps8_block0_roofline_memory_raw_summary.csv
+  llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory: llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_sections_summary.csv  +  llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_raw_summary.csv
+  llada_profile_b1_in32_out224_steps8_block224_roofline_memory: llada_profile_b1_in32_out224_steps8_block224_roofline_memory_sections_summary.csv  +  llada_profile_b1_in32_out224_steps8_block224_roofline_memory_raw_summary.csv
+  llada_profile_b1_in32_out32_steps8_block32_roofline_memory: llada_profile_b1_in32_out32_steps8_block32_roofline_memory_sections_summary.csv  +  llada_profile_b1_in32_out32_steps8_block32_roofline_memory_raw_summary.csv
+  llada_profile_b1_in32_out480_steps8_block480_roofline_memory: llada_profile_b1_in32_out480_steps8_block480_roofline_memory_sections_summary.csv  +  llada_profile_b1_in32_out480_steps8_block480_roofline_memory_raw_summary.csv
+  llada_profile_b1_in32_out96_steps8_block96_roofline_memory: llada_profile_b1_in32_out96_steps8_block96_roofline_memory_sections_summary.csv  +  llada_profile_b1_in32_out96_steps8_block96_roofline_memory_raw_summary.csv
+  llada_profile_b1_in32_out992_steps8_block992_roofline_memory: llada_profile_b1_in32_out992_steps8_block992_roofline_memory_sections_summary.csv  +  llada_profile_b1_in32_out992_steps8_block992_roofline_memory_raw_summary.csv
+  llama3_profile_b1_in1024_out2016_prefill_roofline_memory: llama3_profile_b1_in1024_out2016_prefill_roofline_memory_sections_summary.csv  +  llama3_profile_b1_in1024_out2016_prefill_roofline_memory_raw_summary.csv
+  llama3_profile_b1_in128_out2016_prefill_roofline_memory: llama3_profile_b1_in128_out2016_prefill_roofline_memory_sections_summary.csv  +  llama3_profile_b1_in128_out2016_prefill_roofline_memory_raw_summary.csv
+  llama3_profile_b1_in2048_out2016_prefill_roofline_memory: llama3_profile_b1_in2048_out2016_prefill_roofline_memory_sections_summary.csv  +  llama3_profile_b1_in2048_out2016_prefill_roofline_memory_raw_summary.csv
+  llama3_profile_b1_in256_out2016_prefill_roofline_memory: llama3_profile_b1_in256_out2016_prefill_roofline_memory_sections_summary.csv  +  llama3_profile_b1_in256_out2016_prefill_roofline_memory_raw_summary.csv
+  llama3_profile_b1_in32_out0_decode_step0_roofline_memory: llama3_profile_b1_in32_out0_decode_step0_roofline_memory_sections_summary.csv  +  llama3_profile_b1_in32_out0_decode_step0_roofline_memory_raw_summary.csv
+  llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory: llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_sections_summary.csv  +  llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_raw_summary.csv
+  llama3_profile_b1_in32_out2016_prefill_roofline_memory: llama3_profile_b1_in32_out2016_prefill_roofline_memory_sections_summary.csv  +  llama3_profile_b1_in32_out2016_prefill_roofline_memory_raw_summary.csv
+  llama3_profile_b1_in32_out224_decode_step224_roofline_memory: llama3_profile_b1_in32_out224_decode_step224_roofline_memory_sections_summary.csv  +  llama3_profile_b1_in32_out224_decode_step224_roofline_memory_raw_summary.csv
+  llama3_profile_b1_in32_out32_decode_step32_roofline_memory: llama3_profile_b1_in32_out32_decode_step32_roofline_memory_sections_summary.csv  +  llama3_profile_b1_in32_out32_decode_step32_roofline_memory_raw_summary.csv
+  llama3_profile_b1_in32_out480_decode_step480_roofline_memory: llama3_profile_b1_in32_out480_decode_step480_roofline_memory_sections_summary.csv  +  llama3_profile_b1_in32_out480_decode_step480_roofline_memory_raw_summary.csv
+  llama3_profile_b1_in32_out96_decode_step96_roofline_memory: llama3_profile_b1_in32_out96_decode_step96_roofline_memory_sections_summary.csv  +  llama3_profile_b1_in32_out96_decode_step96_roofline_memory_raw_summary.csv
+  llama3_profile_b1_in32_out992_decode_step992_roofline_memory: llama3_profile_b1_in32_out992_decode_step992_roofline_memory_sections_summary.csv  +  llama3_profile_b1_in32_out992_decode_step992_roofline_memory_raw_summary.csv
+  llama3_profile_b1_in512_out2016_prefill_roofline_memory: llama3_profile_b1_in512_out2016_prefill_roofline_memory_sections_summary.csv  +  llama3_profile_b1_in512_out2016_prefill_roofline_memory_raw_summary.csv
+  llama3_profile_b1_in64_out2016_prefill_roofline_memory: llama3_profile_b1_in64_out2016_prefill_roofline_memory_sections_summary.csv  +  llama3_profile_b1_in64_out2016_prefill_roofline_memory_raw_summary.csv
+
+=== [1/33] Merging dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1252 unique IDs
+  raw:      1252 unique IDs
+  matching: 1252 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_combined_metadata.txt
+  merged: 1252 rows x 1390 cols
+
+=== [2/33] Merging dream_profile_b1_in32_out224_steps32_single_step_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1280 unique IDs
+  raw:      1280 unique IDs
+  matching: 1280 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_combined_metadata.txt
+  merged: 1280 rows x 1390 cols
+
+=== [3/33] Merging dream_profile_b1_in32_out32_steps32_single_step_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1364 unique IDs
+  raw:      1364 unique IDs
+  matching: 1364 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_combined_metadata.txt
+  merged: 1364 rows x 1390 cols
+
+=== [4/33] Merging dream_profile_b1_in32_out480_steps32_single_step_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1252 unique IDs
+  raw:      1252 unique IDs
+  matching: 1252 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_combined_metadata.txt
+  merged: 1252 rows x 1390 cols
+
+=== [5/33] Merging dream_profile_b1_in32_out96_steps32_single_step_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1364 unique IDs
+  raw:      1364 unique IDs
+  matching: 1364 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_combined_metadata.txt
+  merged: 1364 rows x 1390 cols
+
+=== [6/33] Merging dream_profile_b1_in32_out992_steps32_single_step_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1252 unique IDs
+  raw:      1252 unique IDs
+  matching: 1252 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_combined_metadata.txt
+  merged: 1252 rows x 1390 cols
+
+=== [7/33] Merging llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 4224 unique IDs
+  raw:      4224 unique IDs
+  matching: 4224 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory_combined_metadata.txt
+  merged: 4224 rows x 1390 cols
+
+=== [8/33] Merging llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 4013 unique IDs
+  raw:      4168 unique IDs
+  matching: 4013 IDs
+  WARNING: 155 IDs only in raw (first few: [4013, 4014, 4015, 4016, 4017])
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_combined_metadata.txt
+  merged: 4013 rows x 1390 cols
+
+=== [9/33] Merging llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 4534 unique IDs
+  raw:      4534 unique IDs
+  matching: 4534 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_combined_metadata.txt
+  merged: 4534 rows x 1390 cols
+
+=== [10/33] Merging llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 4193 unique IDs
+  raw:      4193 unique IDs
+  matching: 4193 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory_combined_metadata.txt
+  merged: 4193 rows x 1390 cols
+
+=== [11/33] Merging llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 5128 unique IDs
+  raw:      5672 unique IDs
+  matching: 5128 IDs
+  WARNING: 544 IDs only in raw (first few: [5128, 5129, 5130, 5131, 5132])
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_combined_metadata.txt
+  merged: 5128 rows x 1390 cols
+
+=== [12/33] Merging llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 4084 unique IDs
+  raw:      4084 unique IDs
+  matching: 4084 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory_combined_metadata.txt
+  merged: 4084 rows x 1390 cols
+
+=== [13/33] Merging llada_profile_b1_in32_out0_steps8_block0_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1516 unique IDs
+  raw:      1516 unique IDs
+  matching: 1516 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out0_steps8_block0_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out0_steps8_block0_roofline_memory_combined_metadata.txt
+  merged: 1516 rows x 1390 cols
+
+=== [14/33] Merging llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1356 unique IDs
+  raw:      1356 unique IDs
+  matching: 1356 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_combined_metadata.txt
+  merged: 1356 rows x 1390 cols
+
+=== [15/33] Merging llada_profile_b1_in32_out224_steps8_block224_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1420 unique IDs
+  raw:      1420 unique IDs
+  matching: 1420 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out224_steps8_block224_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out224_steps8_block224_roofline_memory_combined_metadata.txt
+  merged: 1420 rows x 1390 cols
+
+=== [16/33] Merging llada_profile_b1_in32_out32_steps8_block32_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1516 unique IDs
+  raw:      1516 unique IDs
+  matching: 1516 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out32_steps8_block32_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out32_steps8_block32_roofline_memory_combined_metadata.txt
+  merged: 1516 rows x 1390 cols
+
+=== [17/33] Merging llada_profile_b1_in32_out480_steps8_block480_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1356 unique IDs
+  raw:      1356 unique IDs
+  matching: 1356 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out480_steps8_block480_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out480_steps8_block480_roofline_memory_combined_metadata.txt
+  merged: 1356 rows x 1390 cols
+
+=== [18/33] Merging llada_profile_b1_in32_out96_steps8_block96_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1388 unique IDs
+  raw:      1388 unique IDs
+  matching: 1388 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out96_steps8_block96_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out96_steps8_block96_roofline_memory_combined_metadata.txt
+  merged: 1388 rows x 1390 cols
+
+=== [19/33] Merging llada_profile_b1_in32_out992_steps8_block992_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1356 unique IDs
+  raw:      1356 unique IDs
+  matching: 1356 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out992_steps8_block992_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llada_profile_b1_in32_out992_steps8_block992_roofline_memory_combined_metadata.txt
+  merged: 1356 rows x 1390 cols
+
+=== [20/33] Merging llama3_profile_b1_in1024_out2016_prefill_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1300 unique IDs
+  raw:      1300 unique IDs
+  matching: 1300 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in1024_out2016_prefill_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in1024_out2016_prefill_roofline_memory_combined_metadata.txt
+  merged: 1300 rows x 1390 cols
+
+=== [21/33] Merging llama3_profile_b1_in128_out2016_prefill_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1396 unique IDs
+  raw:      1396 unique IDs
+  matching: 1396 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in128_out2016_prefill_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in128_out2016_prefill_roofline_memory_combined_metadata.txt
+  merged: 1396 rows x 1390 cols
+
+=== [22/33] Merging llama3_profile_b1_in2048_out2016_prefill_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1300 unique IDs
+  raw:      1300 unique IDs
+  matching: 1300 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in2048_out2016_prefill_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in2048_out2016_prefill_roofline_memory_combined_metadata.txt
+  merged: 1300 rows x 1390 cols
+
+=== [23/33] Merging llama3_profile_b1_in256_out2016_prefill_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1428 unique IDs
+  raw:      1428 unique IDs
+  matching: 1428 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in256_out2016_prefill_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in256_out2016_prefill_roofline_memory_combined_metadata.txt
+  merged: 1428 rows x 1390 cols
+
+=== [24/33] Merging llama3_profile_b1_in32_out0_decode_step0_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1460 unique IDs
+  raw:      1460 unique IDs
+  matching: 1460 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out0_decode_step0_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out0_decode_step0_roofline_memory_combined_metadata.txt
+  merged: 1460 rows x 1390 cols
+
+=== [25/33] Merging llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1492 unique IDs
+  raw:      1492 unique IDs
+  matching: 1492 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_combined_metadata.txt
+  merged: 1492 rows x 1390 cols
+
+=== [26/33] Merging llama3_profile_b1_in32_out2016_prefill_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1460 unique IDs
+  raw:      1460 unique IDs
+  matching: 1460 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out2016_prefill_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out2016_prefill_roofline_memory_combined_metadata.txt
+  merged: 1460 rows x 1390 cols
+
+=== [27/33] Merging llama3_profile_b1_in32_out224_decode_step224_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1492 unique IDs
+  raw:      1492 unique IDs
+  matching: 1492 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out224_decode_step224_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out224_decode_step224_roofline_memory_combined_metadata.txt
+  merged: 1492 rows x 1390 cols
+
+=== [28/33] Merging llama3_profile_b1_in32_out32_decode_step32_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1460 unique IDs
+  raw:      1460 unique IDs
+  matching: 1460 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out32_decode_step32_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out32_decode_step32_roofline_memory_combined_metadata.txt
+  merged: 1460 rows x 1390 cols
+
+=== [29/33] Merging llama3_profile_b1_in32_out480_decode_step480_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1492 unique IDs
+  raw:      1492 unique IDs
+  matching: 1492 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out480_decode_step480_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out480_decode_step480_roofline_memory_combined_metadata.txt
+  merged: 1492 rows x 1390 cols
+
+=== [30/33] Merging llama3_profile_b1_in32_out96_decode_step96_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1492 unique IDs
+  raw:      1492 unique IDs
+  matching: 1492 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out96_decode_step96_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out96_decode_step96_roofline_memory_combined_metadata.txt
+  merged: 1492 rows x 1390 cols
+
+=== [31/33] Merging llama3_profile_b1_in32_out992_decode_step992_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1492 unique IDs
+  raw:      1492 unique IDs
+  matching: 1492 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out992_decode_step992_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in32_out992_decode_step992_roofline_memory_combined_metadata.txt
+  merged: 1492 rows x 1390 cols
+
+=== [32/33] Merging llama3_profile_b1_in512_out2016_prefill_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1300 unique IDs
+  raw:      1300 unique IDs
+  matching: 1300 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in512_out2016_prefill_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in512_out2016_prefill_roofline_memory_combined_metadata.txt
+  merged: 1300 rows x 1390 cols
+
+=== [33/33] Merging llama3_profile_b1_in64_out2016_prefill_roofline_memory ===
+[1/4] Loading inputs ...
+  sections: 1460 unique IDs
+  raw:      1460 unique IDs
+  matching: 1460 IDs
+[2/4] Verifying kernel name consistency ...
+[3/4] Merging on ID ...
+[4/4] Writing outputs ...
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in64_out2016_prefill_roofline_memory_combined_summary.csv
+  -> /bigtemp/fjy3ws/diffusion_models/NCUProfiling/roofline_memory_summary/llama3_profile_b1_in64_out2016_prefill_roofline_memory_combined_metadata.txt
+  merged: 1460 rows x 1390 cols
+
+[1/5] Reading dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    27 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     59.3%
+      attention_fwd                                   17.2%
+      elementwise_mul                                  7.9%
+      elementwise_copy                                 6.1%
+      memory_cat                                       2.7%
+      elementwise_add                                  2.2%
+      elementwise_silu                                 1.9%
+      elementwise_pow                                  1.1%
+      at::reduce_kernel                                0.9%
+      elementwise_neg                                  0.5%
+      elementwise_rsqrt                                0.1%
+      at::vectorized_gather_kernel                     0.0%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/dream_profile_b1_in32_out2016_steps32_single_step_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    30 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     60.6%
+      elementwise_mul                                 10.1%
+      elementwise_copy                                 7.9%
+      memory_cat                                       4.4%
+      at::reduce_kernel                                4.2%
+      elementwise_add                                  4.0%
+      attention_fwd                                    3.3%
+      elementwise_silu                                 1.8%
+      elementwise_pow                                  1.5%
+      elementwise_neg                                  1.4%
+      elementwise_rsqrt                                0.7%
+      at::vectorized_gather_kernel                     0.0%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/dream_profile_b1_in32_out224_steps32_single_step_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    31 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     48.4%
+      elementwise_mul                                 12.1%
+      elementwise_copy                                 9.5%
+      at::reduce_kernel                                8.3%
+      memory_cat                                       5.9%
+      elementwise_add                                  5.8%
+      attention_fwd                                    2.9%
+      elementwise_neg                                  2.6%
+      elementwise_pow                                  1.6%
+      elementwise_silu                                 1.5%
+      elementwise_rsqrt                                1.4%
+      elementwise_sin                                  0.0%
+      elementwise_cos                                  0.0%
+      at::vectorized_gather_kernel                     0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/dream_profile_b1_in32_out32_steps32_single_step_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    28 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     63.3%
+      elementwise_mul                                  9.4%
+      elementwise_copy                                 7.4%
+      attention_fwd                                    5.3%
+      memory_cat                                       3.8%
+      elementwise_add                                  3.3%
+      at::reduce_kernel                                2.5%
+      elementwise_silu                                 2.0%
+      elementwise_pow                                  1.4%
+      elementwise_neg                                  1.0%
+      elementwise_rsqrt                                0.5%
+      at::vectorized_gather_kernel                     0.0%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/dream_profile_b1_in32_out480_steps32_single_step_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    32 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     53.0%
+      elementwise_mul                                 11.0%
+      elementwise_copy                                 8.3%
+      at::reduce_kernel                                6.3%
+      memory_cat                                       5.3%
+      elementwise_add                                  5.0%
+      attention_fwd                                    4.6%
+      elementwise_neg                                  2.1%
+      elementwise_pow                                  1.6%
+      elementwise_silu                                 1.6%
+      elementwise_rsqrt                                1.1%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      at::vectorized_gather_kernel                     0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/dream_profile_b1_in32_out96_steps32_single_step_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    27 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     61.7%
+      attention_fwd                                   10.6%
+      elementwise_mul                                  8.9%
+      elementwise_copy                                 6.9%
+      memory_cat                                       3.3%
+      elementwise_add                                  2.8%
+      elementwise_silu                                 2.0%
+      at::reduce_kernel                                1.5%
+      elementwise_pow                                  1.3%
+      elementwise_neg                                  0.8%
+      elementwise_rsqrt                                0.3%
+      at::vectorized_gather_kernel                     0.0%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/dream_profile_b1_in32_out992_steps32_single_step_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    141 unique full names -> 21 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     31.7%
+      topk_sampling                                   14.4%
+      attention_fwd                                   12.5%
+      elementwise_mul                                 11.7%
+      elementwise_copy                                11.2%
+      memory_cat                                       5.0%
+      native::reduce_kernel                            4.1%
+      elementwise_silu                                 3.3%
+      elementwise_add                                  2.3%
+      elementwise_pow                                  1.3%
+      native::vectorized_gather_kernel                 0.9%
+      elementwise_neg                                  0.4%
+      elementwise_rsqrt                                0.4%
+      elementwise_other                                0.3%
+      elementwise_masked_fill                          0.1%
+      elementwise_div                                  0.1%
+      elementwise_sigmoid                              0.1%
+      elementwise_bitwise_not                          0.1%
+      elementwise_sin                                  0.0%
+      elementwise_cos                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory_combined_roofline.csv  (21 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory_combined_roofline_kernels.csv  (21 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory_combined_memory.csv  (21 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada21_mini_profile_b1_in32_out2016_block32_single_step_roofline_memory_combined_memory_kernels.csv  (21 kernel categories)
+[5/5] Done.
+[1/5] Reading llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    79 unique full names -> 21 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     49.0%
+      elementwise_mul                                 11.7%
+      topk_sampling                                    9.1%
+      elementwise_silu                                 7.5%
+      elementwise_copy                                 6.0%
+      at::reduce_kernel                                4.7%
+      memory_cat                                       3.3%
+      elementwise_add                                  2.9%
+      attention_fwd                                    1.4%
+      elementwise_pow                                  1.0%
+      elementwise_rsqrt                                0.8%
+      elementwise_neg                                  0.7%
+      elementwise_other                                0.6%
+      at::vectorized_gather_kernel                     0.4%
+      elementwise_div                                  0.3%
+      elementwise_sigmoid                              0.2%
+      elementwise_masked_fill                          0.2%
+      elementwise_bitwise_not                          0.2%
+      <unnamed>::elementwise_kernel_with_index         0.2%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_combined_roofline.csv  (21 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_combined_roofline_kernels.csv  (21 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_combined_memory.csv  (21 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada21_mini_profile_b1_in32_out224_block32_single_step_roofline_memory_combined_memory_kernels.csv  (21 kernel categories)
+[5/5] Done.
+[1/5] Reading llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    63 unique full names -> 21 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     50.4%
+      elementwise_mul                                 12.0%
+      topk_sampling                                    8.4%
+      elementwise_silu                                 7.5%
+      elementwise_copy                                 6.1%
+      at::reduce_kernel                                4.6%
+      elementwise_add                                  3.1%
+      memory_cat                                       2.4%
+      elementwise_pow                                  0.9%
+      elementwise_rsqrt                                0.9%
+      attention_fwd                                    0.8%
+      elementwise_neg                                  0.8%
+      elementwise_other                                0.7%
+      elementwise_div                                  0.3%
+      at::vectorized_gather_kernel                     0.3%
+      elementwise_sigmoid                              0.2%
+      elementwise_masked_fill                          0.2%
+      elementwise_bitwise_not                          0.2%
+      <unnamed>::elementwise_kernel_with_index         0.2%
+      elementwise_sin                                  0.0%
+      elementwise_cos                                  0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_combined_roofline.csv  (21 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_combined_roofline_kernels.csv  (21 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_combined_memory.csv  (21 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada21_mini_profile_b1_in32_out32_block32_single_step_roofline_memory_combined_memory_kernels.csv  (21 kernel categories)
+[5/5] Done.
+[1/5] Reading llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    95 unique full names -> 21 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     42.9%
+      elementwise_mul                                 11.7%
+      topk_sampling                                   11.4%
+      elementwise_copy                                 8.1%
+      elementwise_silu                                 5.8%
+      at::reduce_kernel                                5.6%
+      memory_cat                                       4.4%
+      elementwise_add                                  3.0%
+      attention_fwd                                    2.3%
+      elementwise_pow                                  1.2%
+      elementwise_rsqrt                                0.7%
+      elementwise_neg                                  0.7%
+      elementwise_other                                0.6%
+      at::vectorized_gather_kernel                     0.5%
+      elementwise_div                                  0.2%
+      elementwise_sigmoid                              0.2%
+      elementwise_masked_fill                          0.2%
+      elementwise_bitwise_not                          0.2%
+      <unnamed>::elementwise_kernel_with_index         0.1%
+      elementwise_sin                                  0.0%
+      elementwise_cos                                  0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory_combined_roofline.csv  (21 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory_combined_roofline_kernels.csv  (21 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory_combined_memory.csv  (21 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada21_mini_profile_b1_in32_out480_block32_single_step_roofline_memory_combined_memory_kernels.csv  (21 kernel categories)
+[5/5] Done.
+[1/5] Reading llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    72 unique full names -> 21 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     54.8%
+      elementwise_mul                                 11.6%
+      elementwise_silu                                 8.5%
+      topk_sampling                                    7.3%
+      elementwise_copy                                 4.8%
+      at::reduce_kernel                                3.7%
+      elementwise_add                                  2.5%
+      memory_cat                                       2.3%
+      elementwise_pow                                  0.8%
+      attention_fwd                                    0.7%
+      elementwise_rsqrt                                0.7%
+      elementwise_neg                                  0.6%
+      elementwise_other                                0.5%
+      at::vectorized_gather_kernel                     0.3%
+      elementwise_div                                  0.2%
+      elementwise_sigmoid                              0.2%
+      elementwise_masked_fill                          0.2%
+      elementwise_bitwise_not                          0.2%
+      <unnamed>::elementwise_kernel_with_index         0.1%
+      elementwise_sin                                  0.0%
+      elementwise_cos                                  0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_combined_roofline.csv  (21 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_combined_roofline_kernels.csv  (21 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_combined_memory.csv  (21 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada21_mini_profile_b1_in32_out96_block32_single_step_roofline_memory_combined_memory_kernels.csv  (21 kernel categories)
+[5/5] Done.
+[1/5] Reading llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    119 unique full names -> 21 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     35.8%
+      topk_sampling                                   15.4%
+      elementwise_mul                                 11.9%
+      elementwise_copy                                10.1%
+      memory_cat                                       5.5%
+      attention_fwd                                    5.0%
+      native::reduce_kernel                            4.7%
+      elementwise_silu                                 4.3%
+      elementwise_add                                  2.8%
+      elementwise_pow                                  1.3%
+      native::vectorized_gather_kernel                 0.7%
+      elementwise_rsqrt                                0.6%
+      elementwise_neg                                  0.6%
+      elementwise_other                                0.5%
+      elementwise_div                                  0.2%
+      elementwise_sigmoid                              0.2%
+      elementwise_masked_fill                          0.2%
+      elementwise_bitwise_not                          0.2%
+      elementwise_sin                                  0.0%
+      elementwise_cos                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory_combined_roofline.csv  (21 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory_combined_roofline_kernels.csv  (21 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory_combined_memory.csv  (21 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada21_mini_profile_b1_in32_out992_block32_single_step_roofline_memory_combined_memory_kernels.csv  (21 kernel categories)
+[5/5] Done.
+[1/5] Reading llada_profile_b1_in32_out0_steps8_block0_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    23 unique full names -> 13 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     50.1%
+      elementwise_mul                                 11.5%
+      at::reduce_kernel                               10.2%
+      elementwise_copy                                 9.6%
+      elementwise_add                                  5.8%
+      memory_cat                                       3.5%
+      attention_fwd                                    2.6%
+      elementwise_neg                                  2.4%
+      elementwise_pow                                  1.7%
+      elementwise_rsqrt                                1.6%
+      elementwise_silu                                 1.1%
+      elementwise_other                                0.0%
+      at::vectorized_gather_kernel                     0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada_profile_b1_in32_out0_steps8_block0_roofline_memory_combined_roofline.csv  (13 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada_profile_b1_in32_out0_steps8_block0_roofline_memory_combined_roofline_kernels.csv  (13 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada_profile_b1_in32_out0_steps8_block0_roofline_memory_combined_memory.csv  (13 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada_profile_b1_in32_out0_steps8_block0_roofline_memory_combined_memory_kernels.csv  (13 kernel categories)
+[5/5] Done.
+[1/5] Reading llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    20 unique full names -> 13 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     58.6%
+      attention_fwd                                   10.6%
+      elementwise_mul                                 10.5%
+      elementwise_copy                                 6.7%
+      elementwise_add                                  4.0%
+      memory_cat                                       3.8%
+      at::reduce_kernel                                1.6%
+      elementwise_pow                                  1.4%
+      elementwise_silu                                 1.4%
+      elementwise_neg                                  1.2%
+      elementwise_rsqrt                                0.2%
+      at::vectorized_gather_kernel                     0.0%
+      elementwise_other                                0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_combined_roofline.csv  (13 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_combined_roofline_kernels.csv  (13 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_combined_memory.csv  (13 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory_combined_memory_kernels.csv  (13 kernel categories)
+[5/5] Done.
+[1/5] Reading llada_profile_b1_in32_out224_steps8_block224_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    24 unique full names -> 13 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     49.7%
+      elementwise_mul                                 12.6%
+      elementwise_copy                                 8.6%
+      at::reduce_kernel                                7.1%
+      elementwise_add                                  5.8%
+      attention_fwd                                    5.1%
+      memory_cat                                       4.5%
+      elementwise_neg                                  2.0%
+      elementwise_pow                                  1.9%
+      elementwise_silu                                 1.5%
+      elementwise_rsqrt                                1.2%
+      elementwise_other                                0.0%
+      at::vectorized_gather_kernel                     0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada_profile_b1_in32_out224_steps8_block224_roofline_memory_combined_roofline.csv  (13 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada_profile_b1_in32_out224_steps8_block224_roofline_memory_combined_roofline_kernels.csv  (13 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada_profile_b1_in32_out224_steps8_block224_roofline_memory_combined_memory.csv  (13 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada_profile_b1_in32_out224_steps8_block224_roofline_memory_combined_memory_kernels.csv  (13 kernel categories)
+[5/5] Done.
+[1/5] Reading llada_profile_b1_in32_out32_steps8_block32_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    23 unique full names -> 13 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     49.5%
+      elementwise_mul                                 11.8%
+      at::reduce_kernel                                9.9%
+      elementwise_copy                                 9.5%
+      elementwise_add                                  5.8%
+      memory_cat                                       4.0%
+      attention_fwd                                    2.6%
+      elementwise_neg                                  2.3%
+      elementwise_pow                                  1.8%
+      elementwise_rsqrt                                1.6%
+      elementwise_silu                                 1.2%
+      at::vectorized_gather_kernel                     0.0%
+      elementwise_other                                0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada_profile_b1_in32_out32_steps8_block32_roofline_memory_combined_roofline.csv  (13 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada_profile_b1_in32_out32_steps8_block32_roofline_memory_combined_roofline_kernels.csv  (13 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada_profile_b1_in32_out32_steps8_block32_roofline_memory_combined_memory.csv  (13 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada_profile_b1_in32_out32_steps8_block32_roofline_memory_combined_memory_kernels.csv  (13 kernel categories)
+[5/5] Done.
+[1/5] Reading llada_profile_b1_in32_out480_steps8_block480_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    21 unique full names -> 13 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     56.7%
+      elementwise_mul                                 11.9%
+      elementwise_copy                                 8.1%
+      elementwise_add                                  5.1%
+      at::reduce_kernel                                4.7%
+      memory_cat                                       4.3%
+      attention_fwd                                    3.5%
+      elementwise_neg                                  1.7%
+      elementwise_pow                                  1.7%
+      elementwise_silu                                 1.5%
+      elementwise_rsqrt                                0.8%
+      elementwise_other                                0.0%
+      at::vectorized_gather_kernel                     0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada_profile_b1_in32_out480_steps8_block480_roofline_memory_combined_roofline.csv  (13 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada_profile_b1_in32_out480_steps8_block480_roofline_memory_combined_roofline_kernels.csv  (13 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada_profile_b1_in32_out480_steps8_block480_roofline_memory_combined_memory.csv  (13 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada_profile_b1_in32_out480_steps8_block480_roofline_memory_combined_memory_kernels.csv  (13 kernel categories)
+[5/5] Done.
+[1/5] Reading llada_profile_b1_in32_out96_steps8_block96_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    23 unique full names -> 13 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     47.0%
+      elementwise_mul                                 12.9%
+      elementwise_copy                                 9.7%
+      at::reduce_kernel                                9.4%
+      elementwise_add                                  6.1%
+      memory_cat                                       4.5%
+      attention_fwd                                    3.1%
+      elementwise_neg                                  2.3%
+      elementwise_pow                                  2.0%
+      elementwise_silu                                 1.5%
+      elementwise_rsqrt                                1.5%
+      elementwise_other                                0.0%
+      at::vectorized_gather_kernel                     0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada_profile_b1_in32_out96_steps8_block96_roofline_memory_combined_roofline.csv  (13 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada_profile_b1_in32_out96_steps8_block96_roofline_memory_combined_roofline_kernels.csv  (13 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada_profile_b1_in32_out96_steps8_block96_roofline_memory_combined_memory.csv  (13 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada_profile_b1_in32_out96_steps8_block96_roofline_memory_combined_memory_kernels.csv  (13 kernel categories)
+[5/5] Done.
+[1/5] Reading llada_profile_b1_in32_out992_steps8_block992_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    20 unique full names -> 13 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     59.5%
+      elementwise_mul                                 11.3%
+      elementwise_copy                                 7.4%
+      attention_fwd                                    5.7%
+      elementwise_add                                  4.5%
+      memory_cat                                       4.1%
+      at::reduce_kernel                                2.8%
+      elementwise_pow                                  1.6%
+      elementwise_silu                                 1.4%
+      elementwise_neg                                  1.4%
+      elementwise_rsqrt                                0.4%
+      at::vectorized_gather_kernel                     0.0%
+      elementwise_other                                0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada_profile_b1_in32_out992_steps8_block992_roofline_memory_combined_roofline.csv  (13 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llada_profile_b1_in32_out992_steps8_block992_roofline_memory_combined_roofline_kernels.csv  (13 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada_profile_b1_in32_out992_steps8_block992_roofline_memory_combined_memory.csv  (13 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llada_profile_b1_in32_out992_steps8_block992_roofline_memory_combined_memory_kernels.csv  (13 kernel categories)
+[5/5] Done.
+[1/5] Reading llama3_profile_b1_in1024_out2016_prefill_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    26 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     63.0%
+      elementwise_mul                                 10.6%
+      attention_fwd                                    5.7%
+      memory_cat                                       5.1%
+      elementwise_copy                                 3.9%
+      elementwise_add                                  3.8%
+      at::reduce_kernel                                2.9%
+      elementwise_silu                                 1.7%
+      elementwise_pow                                  1.7%
+      elementwise_neg                                  1.2%
+      elementwise_rsqrt                                0.4%
+      at::vectorized_gather_kernel                     0.0%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in1024_out2016_prefill_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in1024_out2016_prefill_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in1024_out2016_prefill_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in1024_out2016_prefill_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading llama3_profile_b1_in128_out2016_prefill_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    28 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     48.5%
+      elementwise_mul                                 13.0%
+      at::reduce_kernel                                9.1%
+      memory_cat                                       7.0%
+      elementwise_add                                  6.2%
+      elementwise_copy                                 4.8%
+      attention_fwd                                    3.7%
+      elementwise_neg                                  2.7%
+      elementwise_pow                                  1.9%
+      elementwise_silu                                 1.5%
+      elementwise_rsqrt                                1.5%
+      at::vectorized_gather_kernel                     0.0%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in128_out2016_prefill_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in128_out2016_prefill_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in128_out2016_prefill_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in128_out2016_prefill_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading llama3_profile_b1_in2048_out2016_prefill_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    25 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     63.0%
+      elementwise_mul                                 10.0%
+      attention_fwd                                    9.2%
+      memory_cat                                       4.7%
+      elementwise_copy                                 3.7%
+      elementwise_add                                  3.3%
+      at::reduce_kernel                                1.7%
+      elementwise_silu                                 1.7%
+      elementwise_pow                                  1.5%
+      elementwise_neg                                  0.9%
+      elementwise_rsqrt                                0.2%
+      at::vectorized_gather_kernel                     0.0%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in2048_out2016_prefill_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in2048_out2016_prefill_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in2048_out2016_prefill_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in2048_out2016_prefill_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading llama3_profile_b1_in256_out2016_prefill_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    29 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     52.7%
+      elementwise_mul                                 12.2%
+      at::reduce_kernel                                7.1%
+      memory_cat                                       6.4%
+      elementwise_add                                  5.5%
+      attention_fwd                                    5.0%
+      elementwise_copy                                 4.3%
+      elementwise_neg                                  2.1%
+      elementwise_pow                                  1.9%
+      elementwise_silu                                 1.6%
+      elementwise_rsqrt                                1.1%
+      at::vectorized_gather_kernel                     0.0%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in256_out2016_prefill_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in256_out2016_prefill_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in256_out2016_prefill_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in256_out2016_prefill_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading llama3_profile_b1_in32_out0_decode_step0_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    28 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     56.7%
+      elementwise_mul                                 11.8%
+      memory_cat                                       6.4%
+      elementwise_copy                                 5.4%
+      elementwise_add                                  5.4%
+      at::reduce_kernel                                3.5%
+      elementwise_neg                                  3.2%
+      attention_fwd                                    2.8%
+      elementwise_rsqrt                                1.9%
+      elementwise_pow                                  1.8%
+      elementwise_silu                                 1.1%
+      at::<unnamed>::indexSelectSmallIndex             0.0%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out0_decode_step0_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out0_decode_step0_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out0_decode_step0_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out0_decode_step0_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    29 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     51.7%
+      elementwise_mul                                 10.7%
+      memory_cat                                      10.5%
+      attention_fwd                                    7.0%
+      elementwise_copy                                 4.8%
+      elementwise_add                                  4.8%
+      at::reduce_kernel                                3.2%
+      elementwise_neg                                  2.9%
+      elementwise_pow                                  1.7%
+      elementwise_rsqrt                                1.6%
+      elementwise_silu                                 1.0%
+      at::<unnamed>::indexSelectSmallIndex             0.0%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out2016_decode_step2016_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading llama3_profile_b1_in32_out2016_prefill_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    28 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     49.3%
+      elementwise_mul                                 12.6%
+      at::reduce_kernel                               10.0%
+      elementwise_add                                  6.3%
+      memory_cat                                       6.3%
+      elementwise_copy                                 4.8%
+      attention_fwd                                    3.2%
+      elementwise_neg                                  2.9%
+      elementwise_pow                                  1.7%
+      elementwise_rsqrt                                1.6%
+      elementwise_silu                                 1.1%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      at::vectorized_gather_kernel                     0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out2016_prefill_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out2016_prefill_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out2016_prefill_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out2016_prefill_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading llama3_profile_b1_in32_out224_decode_step224_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    29 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     54.7%
+      elementwise_mul                                 11.8%
+      memory_cat                                       6.7%
+      elementwise_copy                                 5.3%
+      elementwise_add                                  5.2%
+      attention_fwd                                    4.8%
+      at::reduce_kernel                                3.5%
+      elementwise_neg                                  3.3%
+      elementwise_rsqrt                                1.8%
+      elementwise_pow                                  1.8%
+      elementwise_silu                                 1.1%
+      at::<unnamed>::indexSelectSmallIndex             0.0%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out224_decode_step224_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out224_decode_step224_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out224_decode_step224_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out224_decode_step224_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading llama3_profile_b1_in32_out32_decode_step32_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    28 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     56.0%
+      elementwise_mul                                 11.9%
+      memory_cat                                       6.3%
+      elementwise_copy                                 5.3%
+      elementwise_add                                  5.3%
+      at::reduce_kernel                                3.6%
+      attention_fwd                                    3.5%
+      elementwise_neg                                  3.2%
+      elementwise_pow                                  1.8%
+      elementwise_rsqrt                                1.8%
+      elementwise_silu                                 1.1%
+      at::<unnamed>::indexSelectSmallIndex             0.0%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out32_decode_step32_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out32_decode_step32_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out32_decode_step32_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out32_decode_step32_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading llama3_profile_b1_in32_out480_decode_step480_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    29 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     54.2%
+      elementwise_mul                                 11.6%
+      memory_cat                                       7.4%
+      elementwise_copy                                 5.2%
+      elementwise_add                                  5.2%
+      attention_fwd                                    5.0%
+      at::reduce_kernel                                3.5%
+      elementwise_neg                                  3.1%
+      elementwise_rsqrt                                1.8%
+      elementwise_pow                                  1.8%
+      elementwise_silu                                 1.1%
+      at::<unnamed>::indexSelectSmallIndex             0.0%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out480_decode_step480_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out480_decode_step480_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out480_decode_step480_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out480_decode_step480_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading llama3_profile_b1_in32_out96_decode_step96_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    29 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     55.3%
+      elementwise_mul                                 11.7%
+      memory_cat                                       6.2%
+      elementwise_copy                                 5.3%
+      elementwise_add                                  5.2%
+      attention_fwd                                    4.7%
+      at::reduce_kernel                                3.5%
+      elementwise_neg                                  3.2%
+      elementwise_rsqrt                                1.9%
+      elementwise_pow                                  1.8%
+      elementwise_silu                                 1.1%
+      at::<unnamed>::indexSelectSmallIndex             0.0%
+      elementwise_sin                                  0.0%
+      elementwise_cos                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out96_decode_step96_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out96_decode_step96_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out96_decode_step96_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out96_decode_step96_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading llama3_profile_b1_in32_out992_decode_step992_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    29 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     53.4%
+      elementwise_mul                                 11.4%
+      memory_cat                                       8.1%
+      attention_fwd                                    5.6%
+      elementwise_copy                                 5.1%
+      elementwise_add                                  5.1%
+      at::reduce_kernel                                3.5%
+      elementwise_neg                                  3.1%
+      elementwise_pow                                  1.8%
+      elementwise_rsqrt                                1.7%
+      elementwise_silu                                 1.0%
+      at::<unnamed>::indexSelectSmallIndex             0.0%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out992_decode_step992_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in32_out992_decode_step992_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out992_decode_step992_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in32_out992_decode_step992_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading llama3_profile_b1_in512_out2016_prefill_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    26 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     60.7%
+      elementwise_mul                                 11.1%
+      memory_cat                                       5.6%
+      at::reduce_kernel                                4.6%
+      elementwise_add                                  4.5%
+      elementwise_copy                                 4.1%
+      attention_fwd                                    3.7%
+      elementwise_pow                                  1.7%
+      elementwise_silu                                 1.6%
+      elementwise_neg                                  1.5%
+      elementwise_rsqrt                                0.8%
+      at::vectorized_gather_kernel                     0.0%
+      elementwise_cos                                  0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in512_out2016_prefill_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in512_out2016_prefill_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in512_out2016_prefill_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in512_out2016_prefill_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.
+[1/5] Reading llama3_profile_b1_in64_out2016_prefill_roofline_memory_combined_summary.csv ...
+[2/5] Categorizing and grouping kernel names ...
+    28 unique full names -> 15 logical kernels after elementwise categorisation and grouping
+    Logical kernels (sorted by total duration):
+      gemm_linear                                     49.3%
+      elementwise_mul                                 12.8%
+      at::reduce_kernel                                9.7%
+      memory_cat                                       6.7%
+      elementwise_add                                  6.2%
+      elementwise_copy                                 4.7%
+      attention_fwd                                    3.2%
+      elementwise_neg                                  2.8%
+      elementwise_pow                                  1.7%
+      elementwise_rsqrt                                1.5%
+      elementwise_silu                                 1.2%
+      elementwise_cos                                  0.0%
+      at::vectorized_gather_kernel                     0.0%
+      elementwise_sin                                  0.0%
+      <unnamed>::elementwise_kernel_with_index         0.0%
+[3/5] Aggregating roofline view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in64_out2016_prefill_roofline_memory_combined_roofline.csv  (15 rows, 9 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/roofline_aggregated/llama3_profile_b1_in64_out2016_prefill_roofline_memory_combined_roofline_kernels.csv  (15 kernel categories)
+[4/5] Aggregating memory view ...
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in64_out2016_prefill_roofline_memory_combined_memory.csv  (15 rows, 14 cols)
+    -> /u/fjy3ws/diffusion_model/NsightProfiling/results/memory_aggregated/llama3_profile_b1_in64_out2016_prefill_roofline_memory_combined_memory_kernels.csv  (15 kernel categories)
+[5/5] Done.

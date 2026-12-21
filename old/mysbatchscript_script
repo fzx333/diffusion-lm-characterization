@@ -1,0 +1,13 @@
+#!/bin/bash
+#SBATCH --job-name=processing_trace_cpu
+#SBATCH --mem=300000
+#SBATCH -n 1
+#SBATCH -t 24:00:00
+#SBATCH -p cpu
+#SBATCH --mail-type=begin,end
+#SBATCH --mail-user=fjy3ws@virginia.edu
+#SBATCH --output ./slurm_logs/processing_trace_cpu--%A_%a.out
+
+# /u/fjy3ws/.conda/envs/default/bin/python trace_to_excel_shapes.py
+
+/u/fjy3ws/.conda/envs/default/bin/python trace_to_excel_summary.py

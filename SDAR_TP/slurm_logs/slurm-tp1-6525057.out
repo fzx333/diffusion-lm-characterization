@@ -1,0 +1,37 @@
+HF_HOME=/bigtemp/fjy3ws/huggingface_cache
+Allocated GPU (Slurm view): 0
+Node: serval06
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_machines` was set to a value of `1`
+	`--mixed_precision` was set to a value of `'no'`
+	`--dynamo_backend` was set to a value of `'no'`
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Traceback (most recent call last):
+  File "/u/fjy3ws/diffusion_model/SDAR_TP/profile_sdar.py", line 428, in <module>
+    main()
+  File "/u/fjy3ws/diffusion_model/SDAR_TP/profile_sdar.py", line 381, in main
+    engine = LLM(
+             ^^^^
+  File "/u/fjy3ws/diffusion_model/SDAR_TP/JetEngine/jetengine/engine/llm_engine.py", line 29, in __init__
+    config = Config(model, **config_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 24, in __init__
+  File "/u/fjy3ws/diffusion_model/SDAR_TP/JetEngine/jetengine/config.py", line 39, in __post_init__
+    assert os.path.isdir(self.model)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "/u/fjy3ws/.conda/envs/diffusion_model/bin/accelerate", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/accelerate/commands/accelerate_cli.py", line 50, in main
+    args.func(args)
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/accelerate/commands/launch.py", line 1281, in launch_command
+    simple_launcher(args)
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/accelerate/commands/launch.py", line 869, in simple_launcher
+    raise subprocess.CalledProcessError(returncode=process.returncode, cmd=cmd)
+subprocess.CalledProcessError: Command '['/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12', 'profile_sdar.py', '--tp', '1', '--model_map', '4=JetLM/SDAR-30B-A3B-Chat,32=JetLM/SDAR-30B-A3B-Chat-b32', '--seq_lens', '128,512,2048', '--block_lengths', '4,32', '--out_dir', './results']' returned non-zero exit status 1.

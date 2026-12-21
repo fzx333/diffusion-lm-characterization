@@ -1,0 +1,92 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[info] model=llama3 hf_id=meta-llama/Meta-Llama-3-8B dtype=bf16 device=cuda batch_size=1
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:09,  3.24s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:09<00:10,  5.16s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:16<00:05,  5.75s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:16<00:00,  3.58s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:16<00:00,  4.11s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[info] weights allocated: 14.958 GB (snapshot of cur_alloc post-load minus pre-load)
+[info] warming up...
+[info] warmup done.
+[info] starting sequence-length sweep
+[sweep] in=32 out=32 peak=14.998 GB weights=14.958 kv=0.039 act=0.001
+[sweep] in=32 out=96 peak=15.005 GB weights=14.958 kv=0.047 act=0.001
+[sweep] in=32 out=224 peak=15.021 GB weights=14.958 kv=0.062 act=0.001
+[sweep] in=32 out=480 peak=15.053 GB weights=14.958 kv=0.094 act=0.001
+[sweep] in=32 out=992 peak=15.116 GB weights=14.958 kv=0.156 act=0.002
+[sweep] in=32 out=2016 peak=15.244 GB weights=14.958 kv=0.281 act=0.005
+[info] wrote profile_out/llama3_seq_sweep.csv
+[info] running per-step trace at in=1024 out=1024
+[info] wrote profile_out/llama3_step_trace.csv (1024 step records, reported total_steps=1024)
+[info] done.
+[info] model=llada hf_id=GSAI-ML/LLaDA-8B-Base dtype=bf16 device=cuda batch_size=1
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:01<00:08,  1.75s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:03<00:05,  1.48s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:08<00:09,  3.16s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:16<00:10,  5.12s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:18<00:03,  3.90s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:19<00:00,  3.03s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:19<00:00,  3.24s/it]
+[info] weights allocated: 14.930 GB (snapshot of cur_alloc post-load minus pre-load)
+[info] warming up...
+[info] warmup done.
+[info] starting sequence-length sweep
+[sweep] in=32 out=32 peak=15.163 GB weights=14.930 kv=0.000 act=0.232
+[sweep] in=32 out=96 peak=15.359 GB weights=14.930 kv=0.000 act=0.429
+[sweep] in=32 out=224 peak=15.752 GB weights=14.930 kv=0.000 act=0.822
+[sweep] in=32 out=480 peak=16.534 GB weights=14.930 kv=0.000 act=1.604
+[sweep] in=32 out=992 peak=18.102 GB weights=14.930 kv=0.000 act=3.172
+[sweep] in=32 out=2016 peak=21.237 GB weights=14.930 kv=0.000 act=6.307
+[info] wrote profile_out/llada_seq_sweep.csv
+[info] running per-step trace at in=1024 out=1024
+[info] wrote profile_out/llada_step_trace.csv (1024 step records, reported total_steps=1024)
+[info] done.
+[info] model=dream hf_id=Dream-org/Dream-v0-Base-7B dtype=bf16 device=cuda batch_size=1
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:03<00:11,  3.77s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:09<00:09,  4.83s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:13<00:04,  4.39s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:13<00:00,  3.32s/it]
+[info] weights allocated: 14.227 GB (snapshot of cur_alloc post-load minus pre-load)
+[info] warming up...
+[info] warmup done.
+[info] starting sequence-length sweep
+[sweep] in=32 out=32 peak=14.323 GB weights=14.227 kv=0.000 act=0.096
+[sweep] in=32 out=96 peak=14.433 GB weights=14.227 kv=0.000 act=0.206
+[sweep] in=32 out=224 peak=14.649 GB weights=14.227 kv=0.000 act=0.422
+[sweep] in=32 out=480 peak=15.087 GB weights=14.227 kv=0.000 act=0.860
+[sweep] in=32 out=992 peak=15.956 GB weights=14.227 kv=0.000 act=1.729
+[sweep] in=32 out=2016 peak=17.695 GB weights=14.227 kv=0.000 act=3.467
+[info] wrote profile_out/dream_seq_sweep.csv
+[info] running per-step trace at in=1024 out=1024
+Traceback (most recent call last):
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 836, in <module>
+    main()
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 813, in main
+    runner.run_inference(
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/diffusion_model/PytorchMemory/profile_memory.py", line 509, in run_inference
+    _ = self.model.diffusion_generate(ids, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/bigtemp/fjy3ws/huggingface_cache/modules/transformers_modules/Dream_hyphen_org/Dream_hyphen_v0_hyphen_Base_hyphen_7B/6572adb5535263e4d1a337b56942ba48b6dee2a9/generation_utils.py", line 355, in diffusion_generate
+    result = self._sample(
+             ^^^^^^^^^^^^^
+  File "/bigtemp/fjy3ws/huggingface_cache/modules/transformers_modules/Dream_hyphen_org/Dream_hyphen_v0_hyphen_Base_hyphen_7B/6572adb5535263e4d1a337b56942ba48b6dee2a9/generation_utils.py", line 411, in _sample
+    logits = self(x, attention_mask, tok_idx).logits
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/bigtemp/fjy3ws/huggingface_cache/modules/transformers_modules/Dream_hyphen_org/Dream_hyphen_v0_hyphen_Base_hyphen_7B/6572adb5535263e4d1a337b56942ba48b6dee2a9/modeling_dream.py", line 794, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/bigtemp/fjy3ws/huggingface_cache/modules/transformers_modules/Dream_hyphen_org/Dream_hyphen_v0_hyphen_Base_hyphen_7B/6572adb5535263e4d1a337b56942ba48b6dee2a9/modeling_dream.py", line 655, in forward
+    raise ValueError("You must specify exactly one of input_ids or inputs_embeds")
+ValueError: You must specify exactly one of input_ids or inputs_embeds
+[info] model=llada2 hf_id=inclusionAI/LLaDA2.1-mini dtype=bf16 device=cuda batch_size=1
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:49<05:45, 49.43s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [01:55<05:53, 58.95s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [02:36<04:15, 51.16s/it]Loading checkpoint shards:  50%|█████     | 4/8 [03:47<03:55, 58.75s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [04:39<02:48, 56.33s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [05:45<01:59, 59.79s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [06:41<00:58, 58.56s/it]Loading checkpoint shards: 100%|██████████| 8/8 [07:46<00:00, 60.64s/it]Loading checkpoint shards: 100%|██████████| 8/8 [07:46<00:00, 58.37s/it]
+slurmstepd: error: *** JOB 6126475 ON serval06 CANCELLED AT 2026-05-01T13:29:31 ***

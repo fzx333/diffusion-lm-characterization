@@ -1,0 +1,48 @@
+Profile for Qwen/Qwen2.5-7B-Instruct
+Loading model: Qwen/Qwen2.5-7B-Instruct
+Using dtype: torch.bfloat16
+Multi-GPU (device_map): False
+Trust remote code: False
+Loading model on single GPU (cuda:0)
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [07:36<22:48, 456.32s/it]Fetching 4 files: 100%|██████████| 4/4 [07:36<00:00, 114.08s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.52it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.08it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.09s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.09it/s]
+Max sequence length: 32768
+Model loaded successfully!
+
+
+================================================================================
+Starting Batch Profiling
+Total configurations: 1
+Output directory: /bigtemp/fjy3ws/diffusion_models/Qwen/Qwen2.5-7B-Instruct/quick_test
+================================================================================
+
+
+[1/1] Processing configuration...
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+================================================================================
+Profiling Configuration:
+  Model: Qwen/Qwen2.5-7B-Instruct
+  Batch Size: 1
+  Input Length: 128
+  Output Length: 2
+  Trace: qwen2.5_7b_instruct_bs1_in128_out2
+================================================================================
+  Running 3 warmup iterations...
+  Warmup completed!
+  Starting profiling...
+  ✅ Profiling completed!
+  Wall time: 0.1542s
+  Throughput: 842.88 tokens/sec
+  Trace saved to: /bigtemp/fjy3ws/diffusion_models/Qwen/Qwen2.5-7B-Instruct/quick_test/traces/qwen2.5_7b_instruct_bs1_in128_out2.json
+  Metadata saved to: /bigtemp/fjy3ws/diffusion_models/Qwen/Qwen2.5-7B-Instruct/quick_test/metadata/qwen2.5_7b_instruct_bs1_in128_out2_metadata.json
+
+================================================================================
+Batch Profiling Summary
+================================================================================
+Total configurations: 1
+Completed: 1
+Skipped: 0
+Output directory: /bigtemp/fjy3ws/diffusion_models/Qwen/Qwen2.5-7B-Instruct/quick_test
+================================================================================
+

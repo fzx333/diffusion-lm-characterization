@@ -1,0 +1,69 @@
+[profile] llada21-mini b=1 in=1024 out=1024 block=32
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+==PROF== Connected to process 3714264 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+======================================================================
+LLaDA2.1-mini NSight Compute Benchmark
+======================================================================
+  model          : inclusionAI/LLaDA2.1-mini
+  batch_size     : 1
+  input_len      : 1024
+  output_len     : 1024
+  block_length   : 32
+  num_blocks     : 32
+  profile_mode   : single-step
+  target_block   : 0  (kv_cache_len = 1024, query_len M = 32)
+  captured step  : single forward pass of target block (KV-cache mode)
+
+  NOTE: KV-cache is used — M = block_length for every block.
+  KV-cache length grows with block index:
+    block   0  kv_cache_len =  1024, M = 32  <-- THIS BLOCK
+    block   1  kv_cache_len =  1056, M = 32
+    block   2  kv_cache_len =  1088, M = 32
+    block   3  kv_cache_len =  1120, M = 32
+    block   4  kv_cache_len =  1152, M = 32
+    block   5  kv_cache_len =  1184, M = 32
+    block   6  kv_cache_len =  1216, M = 32
+    block   7  kv_cache_len =  1248, M = 32
+    block   8  kv_cache_len =  1280, M = 32
+    block   9  kv_cache_len =  1312, M = 32
+    block  10  kv_cache_len =  1344, M = 32
+    block  11  kv_cache_len =  1376, M = 32
+    block  12  kv_cache_len =  1408, M = 32
+    block  13  kv_cache_len =  1440, M = 32
+    block  14  kv_cache_len =  1472, M = 32
+    block  15  kv_cache_len =  1504, M = 32
+    block  16  kv_cache_len =  1536, M = 32
+    block  17  kv_cache_len =  1568, M = 32
+    block  18  kv_cache_len =  1600, M = 32
+    block  19  kv_cache_len =  1632, M = 32
+    block  20  kv_cache_len =  1664, M = 32
+    block  21  kv_cache_len =  1696, M = 32
+    block  22  kv_cache_len =  1728, M = 32
+    block  23  kv_cache_len =  1760, M = 32
+    block  24  kv_cache_len =  1792, M = 32
+    block  25  kv_cache_len =  1824, M = 32
+    block  26  kv_cache_len =  1856, M = 32
+    block  27  kv_cache_len =  1888, M = 32
+    block  28  kv_cache_len =  1920, M = 32
+    block  29  kv_cache_len =  1952, M = 32
+    block  30  kv_cache_len =  1984, M = 32
+    block  31  kv_cache_len =  2016, M = 32
+
+  Use --target-block <N> to profile a different block.
+======================================================================
+
+[setup] Loading tokenizer …
+[setup] Loading model (bf16) …
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:02<00:14,  2.12s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:03<00:09,  1.51s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:04<00:06,  1.32s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:05<00:04,  1.22s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:06<00:03,  1.16s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:07<00:02,  1.13s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:08<00:01,  1.11s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:09<00:00,  1.18s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:09<00:00,  1.24s/it]
+[setup] Model loaded.
+[setup] mask_token_id = 156895
+
+[run] Profiling mode: single-step (block=0, first step)
+
+[timing] Warming up (1 iter(s)) for: single-step (block 0, first step)
+[timing] Measuring (1 iter(s)) for: single-step (block 0, first step)
+[profiler] cudaProfilerStart — block 0, kv_cache_len = 1024, query_len (M) = 32
+slurmstepd: error: *** JOB 6190265 ON serval07 CANCELLED AT 2026-05-15T15:17:34 ***
+==PROF== Trying to shutdown target application

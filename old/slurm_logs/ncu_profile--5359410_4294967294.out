@@ -1,0 +1,48 @@
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:21<01:45, 21.15s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:59<02:04, 31.14s/it]Loading checkpoint shards:  50%|█████     | 3/6 [01:32<01:36, 32.14s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [02:03<01:03, 31.81s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [02:33<00:31, 31.16s/it]Loading checkpoint shards: 100%|██████████| 6/6 [02:53<00:00, 27.26s/it]Loading checkpoint shards: 100%|██████████| 6/6 [02:53<00:00, 28.93s/it]
+==PROF== Connected to process 1924288 (/u/fjy3ws/.conda/envs/diffusion_model/bin/python3.12)
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Warming up...
+Warmed up.
+Starting profile...
+==WARNING== Unable to access the following 6 metrics: ctc__rx_bytes_data_user.sum, ctc__rx_bytes_data_user.sum.pct_of_peak_sustained_elapsed, ctc__rx_bytes_data_user.sum.per_second, ctc__tx_bytes_data_user.sum, ctc__tx_bytes_data_user.sum.pct_of_peak_sustained_elapsed, ctc__tx_bytes_data_user.sum.per_second.
+
+
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+==PROF== Profiling "flash_fwd_kernel": 0%....50%....100% - 39 passes
+Stopping profile...
+the
+--------------------------------------------------
+==PROF== Disconnected from process 1924288
+==PROF== Report: /u/fjy3ws/diffusion_model/LLaDA/./ncu_profile/attn_full.ncu-rep

@@ -1,0 +1,43 @@
+HF_HOME=/bigtemp/fjy3ws/huggingface_cache
+Allocated GPUs (Slurm view): 0,1
+Node: serval06
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+The following values were not passed to `accelerate launch` and had defaults used instead:
+		More than one GPU was found, enabling multi-GPU training.
+		If this was unintended please pass in `--num_processes=1`.
+	`--num_machines` was set to a value of `1`
+	`--mixed_precision` was set to a value of `'no'`
+	`--dynamo_backend` was set to a value of `'no'`
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[KVCache] Estimating 8,192 blocks (96.00 GiB) for up to 512 active sequences of length 4,096 tokens.
+[KVCache] Estimating 8,192 blocks (96.00 GiB) for up to 512 active sequences of length 4,096 tokens.
+[rank 1][KVCache] Allocated 3,190 blocks (37.38 GiB) based on peak memory usage.
+[rank 0][KVCache] Allocated 3,190 blocks (37.38 GiB) based on peak memory usage.
+[flashinfer] Created 128 wrappers (CUDA graph mode), page_size=256
+[flashinfer] Created 128 wrappers (CUDA graph mode), page_size=256
+[TP=2] block_length=4 L=256 ...
+  -> wallclock=104.330ms compute=9.301ms memory=0.895ms nccl=29.579ms sync/other=64.554ms
+[TP=2] block_length=4 L=1024 ...
+  -> wallclock=105.258ms compute=9.911ms memory=0.896ms nccl=26.897ms sync/other=67.554ms
+[TP=2] block_length=4 L=4096 ...
+  -> wallclock=105.239ms compute=12.515ms memory=0.901ms nccl=31.299ms sync/other=60.524ms
+[KVCache] Estimating 8,192 blocks (96.00 GiB) for up to 512 active sequences of length 4,096 tokens.
+[KVCache] Estimating 8,192 blocks (96.00 GiB) for up to 512 active sequences of length 4,096 tokens.
+[rank 1][KVCache] Allocated 3,176 blocks (37.22 GiB) based on peak memory usage.
+[rank 0][KVCache] Allocated 3,176 blocks (37.22 GiB) based on peak memory usage.
+[flashinfer] Created 128 wrappers (CUDA graph mode), page_size=256
+[flashinfer] Created 128 wrappers (CUDA graph mode), page_size=256
+[TP=2] block_length=64 L=256 ...
+  -> wallclock=107.928ms compute=16.127ms memory=1.445ms nccl=43.902ms sync/other=46.455ms
+[TP=2] block_length=64 L=1024 ...
+  -> wallclock=108.967ms compute=16.747ms memory=1.447ms nccl=35.411ms sync/other=55.361ms
+[TP=2] block_length=64 L=4096 ...
+slurmstepd: error: *** JOB 6525988 ON serval06 CANCELLED AT 2026-07-28T18:01:50 ***
+W0728 18:01:50.779000 1011627 site-packages/torch/distributed/elastic/agent/server/api.py:725] Received 15 death signal, shutting down workers
+W0728 18:01:50.815000 1011627 site-packages/torch/distributed/elastic/multiprocessing/api.py:908] Sending process 1011660 closing signal SIGTERM
+W0728 18:01:50.816000 1011627 site-packages/torch/distributed/elastic/multiprocessing/api.py:908] Sending process 1011661 closing signal SIGTERM

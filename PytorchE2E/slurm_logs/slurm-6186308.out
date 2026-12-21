@@ -1,0 +1,93 @@
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] benchmarking llada2.1-mini (inclusionAI/LLaDA2.1-mini)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] inclusionAI/LLaDA2.1-mini (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:17<02:04, 17.85s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:32<01:36, 16.06s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:52<01:28, 17.70s/it]Loading checkpoint shards:  50%|█████     | 4/8 [01:20<01:27, 21.87s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [01:41<01:04, 21.36s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [01:59<00:40, 20.32s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [02:16<00:19, 19.45s/it]Loading checkpoint shards: 100%|██████████| 8/8 [02:35<00:00, 19.23s/it]Loading checkpoint shards: 100%|██████████| 8/8 [02:35<00:00, 19.47s/it]
+[run] model=llada2.1-mini bs=1 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 103225.28 ms
+[iter 2/10] 103233.71 ms
+[iter 3/10] 104631.68 ms
+[iter 4/10] 104891.17 ms
+[iter 5/10] 102524.72 ms
+[iter 6/10] 103471.61 ms
+[iter 7/10] 104956.35 ms
+[iter 8/10] 105111.01 ms
+[iter 9/10] 104685.05 ms
+[iter 10/10] 103352.56 ms
+[run] model=llada2.1-mini bs=2 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 210984.26 ms
+[iter 2/10] 208840.98 ms
+[iter 3/10] 202304.89 ms
+[iter 4/10] 203322.05 ms
+[iter 5/10] 202606.36 ms
+[iter 6/10] 201589.85 ms
+[iter 7/10] 201535.97 ms
+[iter 8/10] 201330.36 ms
+[iter 9/10] 200797.67 ms
+[iter 10/10] 209621.75 ms
+[run] model=llada2.1-mini bs=4 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 422047.56 ms
+[iter 2/10] 422271.21 ms
+[iter 3/10] 419926.81 ms
+[iter 4/10] 424280.17 ms
+[iter 5/10] 420524.23 ms
+[iter 6/10] 416477.21 ms
+[iter 7/10] 414219.23 ms
+[iter 8/10] 426452.68 ms
+[iter 9/10] 429732.75 ms
+[iter 10/10] 426792.91 ms
+[run] model=llada2.1-mini bs=8 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 820834.07 ms
+[iter 2/10] 836598.20 ms
+[iter 3/10] 843464.50 ms
+[iter 4/10] 820391.54 ms
+[iter 5/10] 839021.89 ms
+[iter 6/10] 841348.35 ms
+[iter 7/10] 848863.56 ms
+[iter 8/10] 844360.33 ms
+[iter 9/10] 844803.76 ms
+[iter 10/10] 847512.28 ms
+[run] model=llada2.1-mini bs=16 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 1663480.20 ms
+[iter 2/10] 1653469.21 ms
+[iter 3/10] 1672344.22 ms
+[iter 4/10] 1684717.71 ms
+[iter 5/10] 1709572.20 ms
+[iter 6/10] 1722843.86 ms
+[iter 7/10] 1722965.71 ms
+[iter 8/10] 1715108.09 ms
+[iter 9/10] 1708940.27 ms
+[iter 10/10] 1709661.72 ms
+[run] model=llada2.1-mini bs=32 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 3383414.93 ms
+[iter 2/10] 3382414.72 ms
+[iter 3/10] 3398583.63 ms
+[iter 4/10] 3406844.86 ms
+[iter 5/10] 3403439.42 ms
+[iter 6/10] 3391542.47 ms
+[iter 7/10] 3406810.75 ms
+[iter 8/10] 3413518.77 ms
+[iter 9/10] 3413415.68 ms
+[iter 10/10] 3400626.37 ms
+[csv] wrote 6 rows -> profile_out/results_llada2.1-mini_batch_20260508_132252.csv
+[done]

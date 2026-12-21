@@ -1,0 +1,144 @@
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] benchmarking llada2.1-mini (inclusionAI/LLaDA2.1-mini)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] inclusionAI/LLaDA2.1-mini (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:19<02:18, 19.78s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:37<01:49, 18.28s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:56<01:34, 18.99s/it]Loading checkpoint shards:  50%|█████     | 4/8 [01:13<01:12, 18.21s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [01:31<00:53, 17.93s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [01:48<00:35, 17.63s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [02:04<00:17, 17.30s/it]Loading checkpoint shards: 100%|██████████| 8/8 [02:22<00:00, 17.41s/it]Loading checkpoint shards: 100%|██████████| 8/8 [02:22<00:00, 17.83s/it]
+[run] model=llada2.1-mini bs=1 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 100560.63 ms
+[iter 2/10] 100517.70 ms
+[iter 3/10] 100571.88 ms
+[iter 4/10] 100510.47 ms
+[iter 5/10] 100559.56 ms
+[iter 6/10] 100535.17 ms
+[iter 7/10] 100546.82 ms
+[iter 8/10] 100602.37 ms
+[iter 9/10] 100566.08 ms
+[iter 10/10] 100536.62 ms
+[csv] wrote 1 rows -> llada2.1-mini_batch_1_block32.csv
+[done]
+/var/spool/slurmd/job6190035/slurm_script: line 42: --block-size: command not found
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] benchmarking llada2.1-mini (inclusionAI/LLaDA2.1-mini)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] inclusionAI/LLaDA2.1-mini (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:11<01:21, 11.58s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:22<01:08, 11.44s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:37<01:05, 13.01s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:54<00:57, 14.32s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [01:08<00:43, 14.40s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [01:21<00:27, 13.77s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [01:34<00:13, 13.50s/it]Loading checkpoint shards: 100%|██████████| 8/8 [01:47<00:00, 13.32s/it]Loading checkpoint shards: 100%|██████████| 8/8 [01:47<00:00, 13.39s/it]
+[run] model=llada2.1-mini bs=1 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 102313.40 ms
+[iter 2/10] 102134.57 ms
+[iter 3/10] 102158.11 ms
+[iter 4/10] 102216.04 ms
+[iter 5/10] 102232.28 ms
+[iter 6/10] 102512.68 ms
+[iter 7/10] 102350.16 ms
+[iter 8/10] 102402.62 ms
+[iter 9/10] 102118.53 ms
+[iter 10/10] 102275.42 ms
+[csv] wrote 1 rows -> llada2.1-mini_batch_1_block64.csv
+[done]
+/var/spool/slurmd/job6190035/slurm_script: line 47: --block-size: command not found
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] benchmarking llada2.1-mini (inclusionAI/LLaDA2.1-mini)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] inclusionAI/LLaDA2.1-mini (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:06<00:43,  6.24s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:11<00:35,  5.95s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:17<00:29,  5.95s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:23<00:23,  5.97s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:29<00:17,  5.96s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:35<00:11,  5.96s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:41<00:05,  5.96s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:47<00:00,  5.97s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:47<00:00,  5.97s/it]
+[run] model=llada2.1-mini bs=1 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 100336.03 ms
+[iter 2/10] 100269.03 ms
+[iter 3/10] 100246.20 ms
+[iter 4/10] 100367.99 ms
+[iter 5/10] 100046.99 ms
+[iter 6/10] 100243.29 ms
+[iter 7/10] 100310.17 ms
+[iter 8/10] 100071.44 ms
+[iter 9/10] 100185.64 ms
+[iter 10/10] 100141.31 ms
+[csv] wrote 1 rows -> llada2.1-mini_batch_1_block128.csv
+[done]
+/var/spool/slurmd/job6190035/slurm_script: line 52: --block-size: command not found
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] benchmarking llada2.1-mini (inclusionAI/LLaDA2.1-mini)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] inclusionAI/LLaDA2.1-mini (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:07<00:49,  7.00s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:13<00:39,  6.66s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [00:19<00:32,  6.50s/it]Loading checkpoint shards:  50%|█████     | 4/8 [00:26<00:25,  6.42s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [00:32<00:19,  6.40s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [00:38<00:12,  6.42s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [00:45<00:06,  6.35s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:51<00:00,  6.36s/it]Loading checkpoint shards: 100%|██████████| 8/8 [00:51<00:00,  6.43s/it]
+[run] model=llada2.1-mini bs=1 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 100088.49 ms
+[iter 2/10] 99968.64 ms
+[iter 3/10] 99980.06 ms
+[iter 4/10] 99958.50 ms
+[iter 5/10] 100108.53 ms
+[iter 6/10] 100008.45 ms
+[iter 7/10] 99954.68 ms
+[iter 8/10] 100026.35 ms
+[iter 9/10] 100002.26 ms
+[iter 10/10] 99984.30 ms
+[csv] wrote 1 rows -> llada2.1-mini_batch_1_block256.csv
+[done]
+/var/spool/slurmd/job6190035/slurm_script: line 57: --block-size: command not found
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] benchmarking llada2.1-mini (inclusionAI/LLaDA2.1-mini)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] inclusionAI/LLaDA2.1-mini (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:21<02:33, 21.94s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [00:50<02:33, 25.55s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [01:09<01:54, 22.88s/it]Loading checkpoint shards:  50%|█████     | 4/8 [01:30<01:28, 22.01s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [01:44<00:57, 19.12s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [01:58<00:34, 17.38s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [02:11<00:16, 16.10s/it]Loading checkpoint shards: 100%|██████████| 8/8 [02:27<00:00, 15.81s/it]Loading checkpoint shards: 100%|██████████| 8/8 [02:27<00:00, 18.38s/it]
+[run] model=llada2.1-mini bs=1 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 100711.31 ms
+[iter 2/10] 100781.94 ms
+[iter 3/10] 100787.14 ms
+[iter 4/10] 100837.80 ms
+[iter 5/10] 100790.96 ms
+[iter 6/10] 100814.32 ms
+[iter 7/10] 100794.06 ms
+[iter 8/10] 100804.40 ms
+[iter 9/10] 100782.65 ms
+[iter 10/10] 100794.66 ms
+[csv] wrote 1 rows -> llada2.1-mini_batch_1_block512.csv
+[done]
+/var/spool/slurmd/job6190035/slurm_script: line 62: --block-size: command not found
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] benchmarking llada2.1-mini (inclusionAI/LLaDA2.1-mini)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] inclusionAI/LLaDA2.1-mini (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/8 [00:00<?, ?it/s]Loading checkpoint shards:  12%|█▎        | 1/8 [00:59<06:56, 59.51s/it]Loading checkpoint shards:  25%|██▌       | 2/8 [02:06<06:24, 64.04s/it]Loading checkpoint shards:  38%|███▊      | 3/8 [03:14<05:28, 65.65s/it]Loading checkpoint shards:  50%|█████     | 4/8 [04:23<04:28, 67.02s/it]Loading checkpoint shards:  62%|██████▎   | 5/8 [05:29<03:19, 66.54s/it]Loading checkpoint shards:  75%|███████▌  | 6/8 [05:57<01:47, 53.72s/it]Loading checkpoint shards:  88%|████████▊ | 7/8 [06:27<00:45, 45.98s/it]Loading checkpoint shards: 100%|██████████| 8/8 [06:48<00:00, 37.97s/it]Loading checkpoint shards: 100%|██████████| 8/8 [06:48<00:00, 51.10s/it]
+[run] model=llada2.1-mini bs=1 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 102416.86 ms
+[iter 2/10] 102225.29 ms
+[iter 3/10] 102209.36 ms
+[iter 4/10] 102250.95 ms
+[iter 5/10] 102189.13 ms
+[iter 6/10] 102277.47 ms
+[iter 7/10] 102266.85 ms
+[iter 8/10] 102354.24 ms
+[iter 9/10] 102288.58 ms
+[iter 10/10] 102366.98 ms
+[csv] wrote 1 rows -> llada2.1-mini_batch_1_block1024.csv
+[done]
+/var/spool/slurmd/job6190035/slurm_script: line 67: --block-size: command not found

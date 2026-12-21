@@ -1,0 +1,37 @@
+#!/bin/bash
+#SBATCH --job-name=processing_trace
+#SBATCH --mem=200000
+#SBATCH -n 1
+#SBATCH -t 24:00:00
+#SBATCH -p cpu
+#SBATCH --mail-type=begin,end
+#SBATCH --mail-user=fjy3ws@virginia.edu
+
+# # Batch mode — process everything
+# /u/fjy3ws/.conda/envs/default/bin/python extract_trace_metrics.py /bigtemp/fjy3ws/diffusion_models/
+
+# Batch mode — writes to <model_dir>/nnlayerbreakdown/
+# # LLaDA-8B-Instruct
+# /u/fjy3ws/.conda/envs/default/bin/python extract_nnlayers_llada.py
+
+# # Llama-3-8B-Instruct
+# /u/fjy3ws/.conda/envs/default/bin/python extract_nnlayers_llama.py
+
+# # Mistral-7B-v0.1
+# /u/fjy3ws/.conda/envs/default/bin/python extract_nnlayers_mistral.py
+
+# Dream-v0-Instruct-7B
+/u/fjy3ws/.conda/envs/default/bin/python extract_nnlayers_dream.py
+
+
+
+# # Single file mode still works (original behaviour preserved)
+# python extract_trace_metrics_batch.py /bigtemp/fjy3ws/diffusion_models/LLaDA-8B-Instruct/traces/llada_8b_instruct_bs1_in512_out512_steps512_blk512_bfloat16.json
+
+# # Override subdirectory names if yours differ
+# python extract_trace_metrics_batch.py /bigtemp/fjy3ws/diffusion_models/ \
+#     --traces-subdir traces \
+#     --output-subdir extracted_metrics
+
+# Single-file (original behaviour, optional output path still works)
+# python extract_nnlayers_llada.py trace.json [output.json]

@@ -1,0 +1,14 @@
+[profile] llama3-prefill b=1 in=32 out=2016
+==ERROR== Unable to write to file llama3_profile_b1_in32_out2016_prefill_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llama3-prefill b=1 in=64 out=2016
+==ERROR== Unable to write to file llama3_profile_b1_in64_out2016_prefill_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llama3-prefill b=1 in=128 out=2016
+==ERROR== Unable to write to file llama3_profile_b1_in128_out2016_prefill_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llama3-prefill b=1 in=256 out=2016
+==ERROR== Unable to write to file llama3_profile_b1_in256_out2016_prefill_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llama3-prefill b=1 in=512 out=2016
+==ERROR== Unable to write to file llama3_profile_b1_in512_out2016_prefill_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llama3-prefill b=1 in=1024 out=2016
+==ERROR== Unable to write to file llama3_profile_b1_in1024_out2016_prefill_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llama3-prefill b=1 in=2048 out=2016
+==ERROR== Unable to write to file llama3_profile_b1_in2048_out2016_prefill_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.

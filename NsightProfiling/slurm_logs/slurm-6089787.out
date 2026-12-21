@@ -1,0 +1,67 @@
+[profile] llama3-prefill b=1 in=32, out=4064
+usage: llama3-8b_benchmark.py [-h] [--model_id MODEL_ID] [--hf_token HF_TOKEN]
+                              [--mode {full,single_forward,prefill,decode}]
+                              [--batch_size BATCH_SIZE]
+                              [--input_len INPUT_LEN]
+                              [--output_len OUTPUT_LEN]
+                              [--decode_step_idx DECODE_STEP_IDX]
+                              [--dtype {fp16,bf16,fp32}] [--device DEVICE]
+                              [--no_warmup] [--compile]
+llama3-8b_benchmark.py: error: argument --input_len: invalid int value: '32,'
+==ERROR== The application returned an error code (2).
+[profile] llama3-prefill b=1 in=64, out=4064
+usage: llama3-8b_benchmark.py [-h] [--model_id MODEL_ID] [--hf_token HF_TOKEN]
+                              [--mode {full,single_forward,prefill,decode}]
+                              [--batch_size BATCH_SIZE]
+                              [--input_len INPUT_LEN]
+                              [--output_len OUTPUT_LEN]
+                              [--decode_step_idx DECODE_STEP_IDX]
+                              [--dtype {fp16,bf16,fp32}] [--device DEVICE]
+                              [--no_warmup] [--compile]
+llama3-8b_benchmark.py: error: argument --input_len: invalid int value: '64,'
+==ERROR== The application returned an error code (2).
+[profile] llama3-prefill b=1 in=128, out=4064
+usage: llama3-8b_benchmark.py [-h] [--model_id MODEL_ID] [--hf_token HF_TOKEN]
+                              [--mode {full,single_forward,prefill,decode}]
+                              [--batch_size BATCH_SIZE]
+                              [--input_len INPUT_LEN]
+                              [--output_len OUTPUT_LEN]
+                              [--decode_step_idx DECODE_STEP_IDX]
+                              [--dtype {fp16,bf16,fp32}] [--device DEVICE]
+                              [--no_warmup] [--compile]
+llama3-8b_benchmark.py: error: argument --input_len: invalid int value: '128,'
+==ERROR== The application returned an error code (2).
+[profile] llama3-prefill b=1 in=256, out=4064
+usage: llama3-8b_benchmark.py [-h] [--model_id MODEL_ID] [--hf_token HF_TOKEN]
+                              [--mode {full,single_forward,prefill,decode}]
+                              [--batch_size BATCH_SIZE]
+                              [--input_len INPUT_LEN]
+                              [--output_len OUTPUT_LEN]
+                              [--decode_step_idx DECODE_STEP_IDX]
+                              [--dtype {fp16,bf16,fp32}] [--device DEVICE]
+                              [--no_warmup] [--compile]
+llama3-8b_benchmark.py: error: argument --input_len: invalid int value: '256,'
+==ERROR== The application returned an error code (2).
+[profile] llama3-prefill b=1 in=512, out=4064
+usage: llama3-8b_benchmark.py [-h] [--model_id MODEL_ID] [--hf_token HF_TOKEN]
+                              [--mode {full,single_forward,prefill,decode}]
+                              [--batch_size BATCH_SIZE]
+                              [--input_len INPUT_LEN]
+                              [--output_len OUTPUT_LEN]
+                              [--decode_step_idx DECODE_STEP_IDX]
+                              [--dtype {fp16,bf16,fp32}] [--device DEVICE]
+                              [--no_warmup] [--compile]
+llama3-8b_benchmark.py: error: argument --input_len: invalid int value: '512,'
+==ERROR== The application returned an error code (2).
+[profile] llama3-prefill b=1 in=1024, out=4064
+usage: llama3-8b_benchmark.py [-h] [--model_id MODEL_ID] [--hf_token HF_TOKEN]
+                              [--mode {full,single_forward,prefill,decode}]
+                              [--batch_size BATCH_SIZE]
+                              [--input_len INPUT_LEN]
+                              [--output_len OUTPUT_LEN]
+                              [--decode_step_idx DECODE_STEP_IDX]
+                              [--dtype {fp16,bf16,fp32}] [--device DEVICE]
+                              [--no_warmup] [--compile]
+llama3-8b_benchmark.py: error: argument --input_len: invalid int value: '1024,'
+==ERROR== The application returned an error code (2).
+[skip] already exists: llama3_profile_b1_in2048_out4064_prefill_roofline_memory

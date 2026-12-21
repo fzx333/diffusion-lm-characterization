@@ -1,0 +1,34 @@
+#!/bin/bash
+#SBATCH --job-name=profile_llada_1H100_94gb
+#SBATCH --gres=gpu:1
+#SBATCH --constraint="h100_94gb"
+#SBATCH --mem=200000
+#SBATCH -n 1
+#SBATCH -t 24:00:00
+#SBATCH -p gpu
+#SBATCH --mail-type=begin,end
+#SBATCH --mail-user=fjy3ws@virginia.edu
+#SBATCH --output ./slurm_logs/ncu_profile--%A_%a.out
+export TMPDIR=./ncu_profile
+
+# /sw/ubuntu2204/ebu082024/software/common/core/cuda/12.8.1/nsight-compute-2025.1.1/ncu \
+# -o ./ncu_profile/profile_run_v1 --force-overwrite --set full \
+# /u/fjy3ws/.conda/envs/diffusion_model/bin/python ./my_scripts/generate_ncu_profile.py
+
+# /sw/ubuntu2204/ebu082024/software/common/core/cuda/12.8.1/nsight-compute-2025.1.1/ncu \
+# -o ./ncu_profile/gemm_roofline --force-overwrite --set roofline \
+# --nvtx --nvtx-include "PROFILE_REGION" \
+# -k "regex:.*(nvjet|gemm|mma|cutlass|cublas|wgmma).*" \
+# /u/fjy3ws/.conda/envs/diffusion_model/bin/python ./my_scripts/generate_ncu_profile.py
+
+# /sw/ubuntu2204/ebu082024/software/common/core/cuda/12.8.1/nsight-compute-2025.1.1/ncu \
+# -o ./ncu_profile/attn_full --force-overwrite --set full \
+# --nvtx --nvtx-include "PROFILE_REGION" \
+# -k "regex:.*(flash|fmha|attn|attention).*" \
+# /u/fjy3ws/.conda/envs/diffusion_model/bin/python ./my_scripts/generate_ncu_profile.py
+
+/sw/ubuntu2204/ebu082024/software/common/core/cuda/12.8.1/nsight-compute-2025.1.1/ncu \
+-o ./ncu_profile/elementwise_full --force-overwrite --set full \
+--nvtx --nvtx-include "PROFILE_REGION" \
+-k "regex:.*(elementwise|layernorm|rmsnorm|vectorized).*" \
+/u/fjy3ws/.conda/envs/diffusion_model/bin/python ./my_scripts/generate_ncu_profile.py

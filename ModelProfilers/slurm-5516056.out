@@ -1,0 +1,20 @@
+Model already at /bigtemp/fjy3ws/diffusion_models/Local_Model_Hub/LLaDA2_0_flash
+Profile for LLaDA 2.0-flash (100B) with DeepSpeed
+df: /u/fjy3ws/.triton/autotune: No such file or directory
+Warning: The cache directory for DeepSpeed Triton autotune, /u/fjy3ws/.triton/autotune, appears to be on an NFS system. While this is generally acceptable, if you experience slowdowns or hanging when DeepSpeed exits, it is recommended to set the TRITON_CACHE_DIR environment variable to a non-NFS path.
+Traceback (most recent call last):
+  File "/u/fjy3ws/.conda/envs/diffusion_model/bin/deepspeed", line 3, in <module>
+    from deepspeed.launcher.runner import main
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/deepspeed/__init__.py", line 25, in <module>
+    from . import ops
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/deepspeed/ops/__init__.py", line 15, in <module>
+    from ..git_version_info import compatible_ops as __compatible_ops__
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/deepspeed/git_version_info.py", line 29, in <module>
+    op_compatible = builder.is_compatible()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/deepspeed/ops/op_builder/fp_quantizer.py", line 35, in is_compatible
+    sys_cuda_major, _ = installed_cuda_version()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/deepspeed/ops/op_builder/builder.py", line 51, in installed_cuda_version
+    raise MissingCUDAException("CUDA_HOME does not exist, unable to compile CUDA op(s)")
+deepspeed.ops.op_builder.builder.MissingCUDAException: CUDA_HOME does not exist, unable to compile CUDA op(s)

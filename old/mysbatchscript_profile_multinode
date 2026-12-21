@@ -1,0 +1,82 @@
+#!/bin/bash
+#SBATCH --job-name=profile_4H100_tp
+#SBATCH --nodes=2
+#SBATCH --ntasks-per-node=1          # one launcher task per node
+#SBATCH --gres=gpu:2                 # 2x H100 94GB per node (4 total)
+#SBATCH --constraint="h100_94gb"
+#SBATCH --mem=800000                 # 800 GB RAM per node
+#SBATCH --cpus-per-task=16
+#SBATCH -t 24:00:00
+#SBATCH -p gpu
+#SBATCH --mail-type=begin,end
+#SBATCH --mail-user=fjy3ws@virginia.edu
+
+# ---------------------------------------------------------------------------
+# Environment
+# ---------------------------------------------------------------------------
+export HF_HOME=/bigtemp/fjy3ws/huggingface_cache
+export TOKENIZERS_PARALLELISM=false
+
+# NCCL tuning for H100 NVLink
+export NCCL_DEBUG=WARN
+export NCCL_IB_DISABLE=0
+export NCCL_NET_GDR_LEVEL=2
+
+# ---------------------------------------------------------------------------
+# Model selection (uncomment one)
+# ---------------------------------------------------------------------------
+OUTPUT_DIR="/bigtemp/fjy3ws/diffusion_models/LLaDA2.0-flash"
+HUB_MODEL_NAME="inclusionAI/LLaDA2.0-flash"
+LOCAL_MODEL_DIR="/bigtemp/fjy3ws/diffusion_models/Local_Model_Hub/LLaDA2_0_flash"
+
+# OUTPUT_DIR="/bigtemp/fjy3ws/diffusion_models/LLaDA2.0-mini"
+# HUB_MODEL_NAME="inclusionAI/LLaDA2.0-mini"
+# LOCAL_MODEL_DIR="/bigtemp/fjy3ws/diffusion_models/Local_Model_Hub/LLaDA2_0_mini"
+
+# ---------------------------------------------------------------------------
+# Download model once (only the node that runs srun rank 0 downloads)
+# ---------------------------------------------------------------------------
+/u/fjy3ws/.conda/envs/diffusion_model/bin/python -c "
+from huggingface_hub import snapshot_download
+import os
+local_dir = '${LOCAL_MODEL_DIR}'
+if not os.path.isfile(os.path.join(local_dir, 'config.json')):
+    print('Downloading model to', local_dir)
+    snapshot_download('${HUB_MODEL_NAME}', local_dir=local_dir)
+else:
+    print('Model already at', local_dir)
+"
+MODEL_NAME="${LOCAL_MODEL_DIR}"
+
+# ---------------------------------------------------------------------------
+# Distributed launch configuration
+# ---------------------------------------------------------------------------
+export MASTER_ADDR=$(scontrol show hostnames "$SLURM_JOB_NODELIST" | head -n 1)
+export MASTER_PORT=29500
+GPUS_PER_NODE=2
+
+echo "MASTER_ADDR=${MASTER_ADDR}  NNODES=${SLURM_NNODES}  GPUS_PER_NODE=${GPUS_PER_NODE}"
+
+# ---------------------------------------------------------------------------
+# Launch: srun starts one task per node; each task runs torchrun with
+# --nproc_per_node GPUs.  torchrun on each node uses $SLURM_NODEID as the
+# node rank so all 4 processes form one process group.
+# ---------------------------------------------------------------------------
+srun bash -c "
+    torchrun \
+        --nnodes=${SLURM_NNODES} \
+        --nproc_per_node=${GPUS_PER_NODE} \
+        --node_rank=\${SLURM_NODEID} \
+        --master_addr=${MASTER_ADDR} \
+        --master_port=${MASTER_PORT} \
+        /u/fjy3ws/diffusion_model/ModelProfilers/profile_llada2.py \
+            --model_name \"${MODEL_NAME}\" \
+            --tensor_parallel \
+            --batch_sizes 1 \
+            --input_lengths 128 \
+            --gen_lengths 128 \
+            --steps 2 \
+            --block_lengths 32 \
+            --dtype bfloat16 \
+            --output_dir \"${OUTPUT_DIR}/quick_test_4GPUs_tp\"
+"

@@ -1,0 +1,115 @@
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] benchmarking llada-8b (GSAI-ML/LLaDA-8B-Base)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] GSAI-ML/LLaDA-8B-Base (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:01<00:05,  1.01s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:01<00:03,  1.13it/s]Loading checkpoint shards:  50%|█████     | 3/6 [00:04<00:05,  1.92s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:08<00:04,  2.42s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:09<00:02,  2.12s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:10<00:00,  1.71s/it]Loading checkpoint shards: 100%|██████████| 6/6 [00:10<00:00,  1.77s/it]
+[run] model=llada-8b bs=1 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 29980.78 ms
+[iter 2/10] 29980.31 ms
+[iter 3/10] 29983.74 ms
+[iter 4/10] 29991.93 ms
+[iter 5/10] 29998.40 ms
+[iter 6/10] 29996.44 ms
+[iter 7/10] 30000.01 ms
+[iter 8/10] 30000.36 ms
+[iter 9/10] 30000.93 ms
+[iter 10/10] 29995.88 ms
+[csv] wrote 1 rows -> llada-8b_block1.csv
+[done]
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] benchmarking llada-8b (GSAI-ML/LLaDA-8B-Base)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] GSAI-ML/LLaDA-8B-Base (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:00<00:00,  9.80it/s]Loading checkpoint shards:  50%|█████     | 3/6 [00:00<00:00,  7.54it/s]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:00<00:00,  6.45it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00,  8.41it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00,  7.99it/s]
+[run] model=llada-8b bs=1 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 29937.49 ms
+[iter 2/10] 29939.38 ms
+[iter 3/10] 29948.59 ms
+[iter 4/10] 29957.16 ms
+[iter 5/10] 29950.15 ms
+[iter 6/10] 29934.16 ms
+[iter 7/10] 29920.30 ms
+[iter 8/10] 29916.55 ms
+[iter 9/10] 29907.81 ms
+[iter 10/10] 29901.97 ms
+[csv] wrote 1 rows -> llada-8b_block4.csv
+[done]
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] benchmarking llada-8b (GSAI-ML/LLaDA-8B-Base)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] GSAI-ML/LLaDA-8B-Base (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:00<00:00,  9.84it/s]Loading checkpoint shards:  50%|█████     | 3/6 [00:00<00:00,  7.57it/s]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:00<00:00,  6.42it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00,  8.34it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00,  7.95it/s]
+[run] model=llada-8b bs=1 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 29924.27 ms
+[iter 2/10] 29924.45 ms
+[iter 3/10] 29943.12 ms
+[iter 4/10] 29937.23 ms
+[iter 5/10] 29922.05 ms
+[iter 6/10] 29905.09 ms
+[iter 7/10] 29897.67 ms
+[iter 8/10] 29894.67 ms
+[iter 9/10] 29889.09 ms
+[iter 10/10] 29884.26 ms
+[csv] wrote 1 rows -> llada-8b_block16.csv
+[done]
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] benchmarking llada-8b (GSAI-ML/LLaDA-8B-Base)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] GSAI-ML/LLaDA-8B-Base (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 302.99it/s]
+[run] model=llada-8b bs=1 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 29953.81 ms
+[iter 2/10] 29947.35 ms
+[iter 3/10] 29946.84 ms
+[iter 4/10] 29948.69 ms
+[iter 5/10] 29946.31 ms
+[iter 6/10] 29950.84 ms
+[iter 7/10] 29951.36 ms
+[iter 8/10] 29955.75 ms
+[iter 9/10] 29958.13 ms
+[iter 10/10] 29941.71 ms
+[csv] wrote 1 rows -> llada-8b_block64.csv
+[done]
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] benchmarking llada-8b (GSAI-ML/LLaDA-8B-Base)  family=diffusion
+[info] device=cuda:0  dtype=bf16  sweep=batch  warmup=3  iters=10
+[load] GSAI-ML/LLaDA-8B-Base (dtype=torch.bfloat16, device=cuda:0)
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 305.13it/s]
+[run] model=llada-8b bs=1 in=512 out=512 warmup=3 iters=10
+[warmup 1/3] done
+[warmup 2/3] done
+[warmup 3/3] done
+[iter 1/10] 29914.03 ms
+[iter 2/10] 29921.63 ms
+[iter 3/10] 29920.65 ms
+[iter 4/10] 29922.84 ms
+[iter 5/10] 29910.98 ms
+[iter 6/10] 29907.00 ms
+[iter 7/10] 29902.22 ms
+[iter 8/10] 29890.86 ms
+[iter 9/10] 29882.95 ms
+[iter 10/10] 29889.42 ms
+[csv] wrote 1 rows -> llada-8b_block256.csv
+[done]

@@ -1,0 +1,2 @@
+[profile] llada21-mini b=1 in=32 out=0 block=32
+slurmstepd: error: *** JOB 6190271 ON serval09 CANCELLED AT 2026-05-15T15:23:26 ***

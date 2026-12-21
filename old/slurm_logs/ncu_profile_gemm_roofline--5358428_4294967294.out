@@ -1,0 +1,2 @@
+/var/spool/slurmd/job5358428/slurm_script: line 20: syntax error near unexpected token `('
+/var/spool/slurmd/job5358428/slurm_script: line 20: `-k regex:.*(nvjet|gemm|mma|cutlass|cublas|wgmma).* \'

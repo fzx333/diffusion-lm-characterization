@@ -1,0 +1,129 @@
+diff --git a/jetengine/engine/model_runner.py b/jetengine/engine/model_runner.py
+index 6d7b469..58bd563 100644
+--- a/jetengine/engine/model_runner.py
++++ b/jetengine/engine/model_runner.py
+@@ -68,7 +68,8 @@ class ModelRunner:
+         model_kwargs = {"config": hf_config,
+                         "process_group": self.dist_manager.tp_group}
+         if "sdar" in hf_config.model_type and "moe" in hf_config.model_type:
+-            raise ValueError(f"MoE not supported for dp tp hybrid yet")
++            if dist_manager.dp_size > 1:
++                raise ValueError(f"MoE not supported for dp tp hybrid yet")
+             self.ModelClass = SDARMoeForCausalLM
+         elif "sdar" in hf_config.model_type:
+             self.ModelClass = SDARForCausalLM
+diff --git a/jetengine/models/sdar_moe.py b/jetengine/models/sdar_moe.py
+index ad4abf9..21bc714 100644
+--- a/jetengine/models/sdar_moe.py
++++ b/jetengine/models/sdar_moe.py
+@@ -20,17 +20,19 @@ from jetengine.models.sdar import SDARAttention as SDARMoeAttention
+ class SDARMoeMLP(nn.Module):
+     """The dense MLP used inside both experts and non-MoE layers."""
+ 
+-    def __init__(self, hidden_size: int, intermediate_size: int) -> None:
++    def __init__(self, hidden_size: int, intermediate_size: int, process_group: dist.ProcessGroup) -> None:
+         super().__init__()
+         # gate + up projection fused
+         self.gate_up_proj = MergedColumnParallelLinear(
+             hidden_size,
+             [intermediate_size] * 2,
++            process_group,
+             bias=False,
+         )
+         self.down_proj = RowParallelLinear(
+             intermediate_size,
+             hidden_size,
++            process_group,
+             bias=False,
+         )
+         self.act_fn = SiluAndMul()
+@@ -51,14 +53,16 @@ class SDARMoeSparseMoeBlock(nn.Module):
+         num_experts: int,
+         top_k: int,
+         rms_norm_eps: float,
++        process_group: dist.ProcessGroup,
+     ) -> None:
+         super().__init__()
+         self.num_experts = num_experts
+         self.top_k = top_k
++        self.process_group = process_group
+         # Gating must see the full hidden dimension on every rank, so replicate instead of RowParallel
+-        self.gate = ReplicatedLinear(hidden_size, num_experts, bias=False)
++        self.gate = ReplicatedLinear(hidden_size, num_experts, process_group, bias=False)
+         self.experts = nn.ModuleList(
+-            [SDARMoeMLP(hidden_size, intermediate_size) for _ in range(num_experts)]
++            [SDARMoeMLP(hidden_size, intermediate_size, process_group) for _ in range(num_experts)]
+         )
+         # Cache for fused weights - will be populated on first forward pass
+         # self._w1 = None
+@@ -81,8 +85,8 @@ class SDARMoeSparseMoeBlock(nn.Module):
+         top_p, top_i = torch.topk(probs, self.top_k, dim=-1)
+         top_p = top_p / top_p.sum(dim=-1, keepdim=True)
+         out = fused_moe(hidden_states=hidden_states, w1=self._w1, w2=self._w2, topk_weights=top_p, topk_ids=top_i, inplace=False)
+-        if dist.is_available() and dist.is_initialized() and dist.get_world_size() > 1:
+-            dist.all_reduce(out)
++        if dist.is_available() and dist.is_initialized() and dist.get_world_size(group=self.process_group) > 1:
++            dist.all_reduce(out, group=self.process_group)
+         return out.view(S, H), router_logits
+ 
+ 
+@@ -95,7 +99,7 @@ class SDARMoeSparseMoeBlock(nn.Module):
+ class SDARMoeDecoderLayer(nn.Module):
+     """Decoder layer that can be either dense or MoE depending on config."""
+ 
+-    def __init__(self, config, layer_idx: int) -> None:
++    def __init__(self, config, layer_idx: int, process_group: dist.ProcessGroup) -> None:
+         super().__init__()
+         self.self_attn = SDARMoeAttention(
+             hidden_size=config.hidden_size,
+@@ -107,6 +111,7 @@ class SDARMoeDecoderLayer(nn.Module):
+             qkv_bias=getattr(config, "attention_bias", False),
+             rope_theta=getattr(config, "rope_theta", 10000),
+             rope_scaling=getattr(config, "rope_scaling", None),
++            process_group=process_group,
+         )
+ 
+         is_moe_layer = (
+@@ -120,11 +125,13 @@ class SDARMoeDecoderLayer(nn.Module):
+                 num_experts=config.num_experts,
+                 top_k=config.num_experts_per_tok,
+                 rms_norm_eps=config.rms_norm_eps,
++                process_group=process_group,
+             )
+         else:
+             self.mlp = SDARMoeMLP(
+                 hidden_size=config.hidden_size,
+                 intermediate_size=config.intermediate_size,
++                process_group=process_group,
+             )
+ 
+         self.input_layernorm = RMSNorm(config.hidden_size, eps=config.rms_norm_eps)
+@@ -162,11 +169,11 @@ class SDARMoeDecoderLayer(nn.Module):
+ #                                 FULL MODEL                                  #
+ # --------------------------------------------------------------------------- #
+ class SDARMoeModel(nn.Module):
+-    def __init__(self, config) -> None:
++    def __init__(self, config, process_group: dist.ProcessGroup) -> None:
+         super().__init__()
+-        self.embed_tokens = VocabParallelEmbedding(config.vocab_size, config.hidden_size)
++        self.embed_tokens = VocabParallelEmbedding(config.vocab_size, config.hidden_size, process_group)
+         self.layers = nn.ModuleList(
+-            [SDARMoeDecoderLayer(config, i) for i in range(config.num_hidden_layers)]
++            [SDARMoeDecoderLayer(config, i, process_group) for i in range(config.num_hidden_layers)]
+         )
+         self.norm = RMSNorm(config.hidden_size, eps=config.rms_norm_eps)
+ 
+@@ -197,10 +204,10 @@ class SDARMoeForCausalLM(nn.Module):
+         "up_proj": ("gate_up_proj", 1),
+     }
+ 
+-    def __init__(self, config) -> None:
++    def __init__(self, config, process_group: dist.ProcessGroup) -> None:
+         super().__init__()
+-        self.model = SDARMoeModel(config)
+-        self.lm_head = ParallelLMHead(config.vocab_size, config.hidden_size)
++        self.model = SDARMoeModel(config, process_group)
++        self.lm_head = ParallelLMHead(config.vocab_size, config.hidden_size, process_group)
+         if config.tie_word_embeddings:
+             self.lm_head.weight.data = self.model.embed_tokens.weight.data
+ 

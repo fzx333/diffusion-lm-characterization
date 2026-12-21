@@ -1,0 +1,18 @@
+[profile] llada21-mini b=1 in=32 out=4064 block=64
+[error] output-len (4064) must be divisible by block-length (64).
+==ERROR== The application returned an error code (1).
+[profile] llada21-mini b=1 in=32 out=4064 block=128
+[error] output-len (4064) must be divisible by block-length (128).
+==ERROR== The application returned an error code (1).
+[profile] llada21-mini b=1 in=32 out=4064 block=256
+[error] output-len (4064) must be divisible by block-length (256).
+==ERROR== The application returned an error code (1).
+[profile] llada21-mini b=1 in=32 out=4064 block=512
+[error] output-len (4064) must be divisible by block-length (512).
+==ERROR== The application returned an error code (1).
+[profile] llada21-mini b=1 in=32 out=4064 block=1024
+[error] output-len (4064) must be divisible by block-length (1024).
+==ERROR== The application returned an error code (1).
+[profile] llada21-mini b=1 in=32 out=4064 block=2048
+[error] output-len (4064) must be divisible by block-length (2048).
+==ERROR== The application returned an error code (1).

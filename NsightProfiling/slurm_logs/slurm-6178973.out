@@ -1,0 +1,14 @@
+[profile] llada b=1 in=32 out=0 steps=8
+==ERROR== Unable to write to file llada_profile_b1_in32_out0_steps8_block0_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llada b=1 in=32 out=32 steps=8
+==ERROR== Unable to write to file llada_profile_b1_in32_out32_steps8_block32_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llada b=1 in=32 out=96 steps=8
+==ERROR== Unable to write to file llada_profile_b1_in32_out96_steps8_block96_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llada b=1 in=32 out=224 steps=8
+==ERROR== Unable to write to file llada_profile_b1_in32_out224_steps8_block224_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llada b=1 in=32 out=480 steps=8
+==ERROR== Unable to write to file llada_profile_b1_in32_out480_steps8_block480_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llada b=1 in=32 out=992 steps=8
+==ERROR== Unable to write to file llada_profile_b1_in32_out992_steps8_block992_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.
+[profile] llada b=1 in=32 out=2016 steps=8
+==ERROR== Unable to write to file llada_profile_b1_in32_out2016_steps8_block2016_roofline_memory.ncu-rep. Please verify this file is not locked, and writable.

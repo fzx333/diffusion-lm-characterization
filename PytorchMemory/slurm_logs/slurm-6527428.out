@@ -1,0 +1,16 @@
+/u/fjy3ws/.conda/envs/diffusion_model/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[info] model=llada_fastdllm_prefixcache hf_id=GSAI-ML/LLaDA-8B-Base dtype=bf16 device=cuda batch_size=1 cache_mode=prefix
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  17%|█▋        | 1/6 [03:09<15:47, 189.47s/it]Fetching 6 files:  50%|█████     | 3/6 [03:09<02:27, 49.17s/it] Fetching 6 files: 100%|██████████| 6/6 [03:09<00:00, 31.60s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:00<00:02,  1.70it/s]Loading checkpoint shards:  33%|███▎      | 2/6 [00:01<00:02,  1.66it/s]Loading checkpoint shards:  50%|█████     | 3/6 [00:01<00:02,  1.47it/s]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:02<00:01,  1.24it/s]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:03<00:00,  1.39it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:04<00:00,  1.43it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:04<00:00,  1.43it/s]
+[info] weights allocated: 14.930 GB (snapshot of cur_alloc post-load minus pre-load)
+[info] warming up...
+[info] warmup done. baseline_residual=0.0352 GB (persistent above-weights footprint after warmup)
+[info] starting sequence-length sweep over 4 (in, out) pairs
+[sweep] in=32 out=32 peak=15.133 GB weights=14.930 kv=0.031 act=0.172
+[sweep] in=32 out=96 peak=15.300 GB weights=14.930 kv=0.063 act=0.307
+[sweep] in=32 out=224 peak=15.635 GB weights=14.930 kv=0.125 act=0.580
+[sweep] in=32 out=480 peak=16.356 GB weights=14.930 kv=0.251 act=1.175
+[info] wrote profile_out/llada_fastdllm_prefixcache_seq_sweep.csv
+[info] done.
